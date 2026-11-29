@@ -262,6 +262,31 @@ Lettura del 28/11 (Genova, carosello DZsLjv9jPMm, 19 tag su 25 studi: altri 6 so
 
 Scartati il 28/11: @rpbw_architects (317K). Letta Genova (28/11). Prossimo lotto: Venezia. Scartati al follow il 28/11: @oppsarchitettura (ultimo post 9/2025), @ceresagrandisarchitetti (ultimo post 1/2026).
 
+Lettura del 29/11 (Venezia, carosello DZ9y4q8DJXB, 19 profili tra tag e didascalia; follower al 29/11; data dell'ultimo post da controllare al follow):
+
+| Città | Profilo | Follower | Fascia | Note |
+|---|---|---|---|---|
+| Venezia | @kanz_architetti | 4,9K | A | KANZ, 1.391 post |
+| Venezia | @alberto.torsello | 751 | A | 15 post, forse singolo professionista |
+| Venezia | @apml_architetti | 1,7K | A | 19 post |
+| Venezia | @barmanarchitects | 854 | A | 156 post |
+| Venezia | @mapstudio__magnani_pelzel | 1,9K | A | MAP Studio, 209 post |
+| Venezia | @ai.progetti | 3,3K | A | 348 post |
+| Venezia | @planum_srl | 7,6K | A | 349 post |
+| Venezia | @tamassociati | 4,0K | A | solo 7 post |
+| Venezia | @ha_associati | 4,3K | A | 50 post |
+| Venezia | @apiuarchitetti | 172 | A | 7 post, profilo molto piccolo |
+| Venezia | @mammut_architetti | 548 | A | 24 post |
+| Venezia | @studioarzere | 79 | A | 337 post, profilo molto piccolo |
+| Venezia | @czstudioassociati | 3,9K | A | 17 post |
+| Venezia | @magmarchitetti | 202 | A | 62 post |
+| Venezia | @studiomar.eu | 2,1K | A | 57 post |
+| Venezia | @dialogo_ad | 1,1K | A | 90 post |
+| Venezia | @sga.architettura | 477 | A | 50 post |
+| Venezia | @caprioglio_architects | 13K | B | 219 post |
+
+Scartati il 29/11: @amaa_office (45K). Letta Venezia (29/11). Prossimo lotto: Catania. Scartati al follow il 29/11: @biro_studio (fermo da 6/2026), @dodi.moss (6/2026), @caarpa_ (8/2026), @superlunastudio (fermo dal 2024); @negozio.blu.architetti pubblica solo nel 2022 (seguito, niente da commentare).
+
 Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, interni, nuova generazione), a lotti.
 
 ## Messaggio · fascia A
