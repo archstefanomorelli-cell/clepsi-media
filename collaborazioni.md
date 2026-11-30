@@ -71,6 +71,7 @@ Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 | @midearchitetti | Ha risposto «Assolutamente si!» al nostro commento sul portico (19/11), nostra risposta 26/11 sera, like il 27/11; 38K follower, proposta voluta da Stefano | il reel della 245_House lungo il Graticolato romano, a proposito del portico | 27/11 (OK di Stefano; verificato, una volta sola) | |
 | @vulcanicaarchitettura | Seguito dal 25/11, ha risposto al nostro commento sul concorso di Harbin («i tempi lunghi italiani sono insuperabili»), like alla nostra risposta | il post sulla scala per il concorso di Harbin e i tempi lunghi tra enti e committenza | 28/11 (OK di Stefano; verificato, una volta sola) | |
 | @esterrivaingegnere | Seguito dal 18/11, ha risposto due volte sotto il post sui VOC («indichiamo lo specifico prodotto», poi 🔥); 24K follower, OK di Stefano | il post sui VOC e i materiali nascosti, a proposito del capitolato | 29/11 (OK di Stefano; verificato, una volta sola) | |
+| @xzlabarchitettura | Seguito dal 27/10, nostri commenti il 3/11 e il 13/11, like al nostro commento sulla formazione Rockfon il 30/11 | il post sulla formazione interna con Rockfon e l'acustica | 30/11 (OK di Stefano; verificato, una volta sola) | |
 | Dopo l'autopsia: @arch_danilo_carella, @robertaplumari_architetto | Collaborazione in corso | i numeri della loro commessa | | |
 
 ## Obiettivi · studi della rubrica Archi&Interiors (22/11, proposta di Stefano)
@@ -287,6 +288,29 @@ Lettura del 29/11 (Venezia, carosello DZ9y4q8DJXB, 19 profili tra tag e didascal
 | Venezia | @caprioglio_architects | 13K | B | 219 post |
 
 Scartati il 29/11: @amaa_office (45K). Letta Venezia (29/11). Prossimo lotto: Catania. Scartati al follow il 29/11: @biro_studio (fermo da 6/2026), @dodi.moss (6/2026), @caarpa_ (8/2026), @superlunastudio (fermo dal 2024); @negozio.blu.architetti pubblica solo nel 2022 (seguito, niente da commentare).
+
+Lettura del 30/11 (Catania, carosello DaiTlA-jPS8, 19 profili taggati; follower al 30/11):
+
+| Città | Profilo | Follower | Fascia | Note |
+|---|---|---|---|---|
+| Catania | @acaamorecampionearchitettura | 7,9K | A | Amore Campione Architettura, Noto; seguito 30/11 |
+| Catania | @costaarchitetti | 3,8K | A | COSTA architetti; seguito 30/11 |
+| Catania | @fortearchitetti | 3,3K | A | Forte Architetti, sedi Catania, Milano, Città del Capo, Lagos; seguito 30/11 |
+| Catania | @lineatstudio | 2,6K | A | lineaTstudio; ultimo post 27/11; seguito 30/11 |
+| Catania | @scaustudio | 1,2K | A | Scau Studio; ultimo post 5/10; seguito 30/11 |
+| Catania | @ballacalvagna | 1,3K | A | BALLA / CALVAGNA, architettura e paesaggio; controllare data ultimo post |
+| Catania | @evolutive_studio | 1,1K | A | Evolutive, studio di architettura |
+| Catania | @bureau69_architects | 1,2K | A | Bureau69 architects, Max Strano; 1.426 seguiti |
+| Catania | @sebastianoadragnaarchitetti | 2,9K | A | Sebastiano Adragna Architetti |
+| Catania | @galaticasmirogiorno | 644 | A | GALATI CASMIRO GIORNO Architecture |
+| Catania | @mrcarch | 1,4K | A | Marco Alì, 39 post, probabile singolo professionista |
+| Catania | @indice_creativo | 941 | A | Eva Grillo, singola professionista |
+| Catania | @fabrizio_russo_studiofra | 523 | A | 16 post, singolo |
+| Catania | @analogique_studio | 3,3K | A | analogique, 4.438 seguiti |
+| Catania | @arch.annapolisano | 7,5K | A | Anna Polisano, singola professionista, 8.213 seguiti |
+| Catania | @puleoarchitettura | 19K | B | Puleo architettura |
+
+Scartati il 30/11: @pellitteri.architetti (ultimo post 6/2026), @atelieriraciarchitetti (20K, struttura grande), @francescofinocchiaro_21 (non uno studio). Letta Catania (30/11). Prossimo lotto: Lecce e Salento (poi Bergamo, Padova).
 
 Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, interni, nuova generazione), a lotti.
 
