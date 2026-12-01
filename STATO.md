@@ -26,7 +26,7 @@ Aggiornato il 1/12/2026. È il file che i controlli leggono sempre. Il resto si 
 - Gruppi Facebook: la pagina Clepsi è iscritta a 16 gruppi (elenco in PIANO.md, sezione Facebook). Si commenta solo come Clepsi, prima si controlla che non ci sia già un nostro commento; niente commenti in "Ingegneria e dintorni" finché Stefano non dice diversamente.
 
 ## Calendario vicino
-- Lun 30/11 9:00: LinkedIn PDF «Uffici Lambrate: ci abbiamo guadagnato?» uscito; primo commento con il link fatto il 30/11 pomeriggio. Prossimo LinkedIn: gio 3/12 (sondaggio ancora da programmare al 1/12 mattina). 1/12: promemoria inviti della pagina LinkedIn dato a Stefano.
+- Lun 30/11 9:00: LinkedIn PDF «Uffici Lambrate: ci abbiamo guadagnato?» uscito; primo commento con il link fatto il 30/11 pomeriggio. Prossimo LinkedIn: gio 3/12 9:00 sondaggio di fine anno, programmato il 1/12 (primo commento con il link dopo le 9). 1/12: promemoria inviti della pagina LinkedIn dato a Stefano.
 - Lun 23/11: autopsia con Danilo uscita su LinkedIn (PDF, tag a Danilo), primo commento fatto.
 - Mer 25/11: reel "La commessa chiusa" uscito alle 14:50 (il programmato Metricool risulta in errore per il limite del piano gratuito); Stefano lo condivide in storia.
 - Gio 26/11 9:00: LinkedIn video "La commessa chiusa" uscito; primo commento come Clepsi fatto e verificato.
