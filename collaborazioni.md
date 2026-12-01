@@ -298,11 +298,11 @@ Lettura del 30/11 (Catania, carosello DaiTlA-jPS8, 19 profili taggati; follower 
 | Catania | @fortearchitetti | 3,3K | A | Forte Architetti, sedi Catania, Milano, Città del Capo, Lagos; seguito 30/11 |
 | Catania | @lineatstudio | 2,6K | A | lineaTstudio; ultimo post 27/11; seguito 30/11 |
 | Catania | @scaustudio | 1,2K | A | Scau Studio; ultimo post 5/10; seguito 30/11 |
-| Catania | @ballacalvagna | 1,3K | A | BALLA / CALVAGNA, architettura e paesaggio; controllare data ultimo post |
-| Catania | @evolutive_studio | 1,1K | A | Evolutive, studio di architettura |
-| Catania | @bureau69_architects | 1,2K | A | Bureau69 architects, Max Strano; 1.426 seguiti |
-| Catania | @sebastianoadragnaarchitetti | 2,9K | A | Sebastiano Adragna Architetti |
-| Catania | @galaticasmirogiorno | 644 | A | GALATI CASMIRO GIORNO Architecture |
+| Catania | @ballacalvagna | 1,3K | A | BALLA / CALVAGNA, architettura e paesaggio; scartato 1/12 (ultimo post 1/2024) |
+| Catania | @evolutive_studio | 1,1K | A | Evolutive, studio di architettura; seguito 1/12 |
+| Catania | @bureau69_architects | 1,2K | A | Bureau69 architects, Max Strano; 1.426 seguiti; seguito 1/12 |
+| Catania | @sebastianoadragnaarchitetti | 2,9K | A | Sebastiano Adragna Architetti; seguito 1/12 |
+| Catania | @galaticasmirogiorno | 644 | A | GALATI CASMIRO GIORNO Architecture; seguito 1/12 |
 | Catania | @mrcarch | 1,4K | A | Marco Alì, 39 post, probabile singolo professionista |
 | Catania | @indice_creativo | 941 | A | Eva Grillo, singola professionista |
 | Catania | @fabrizio_russo_studiofra | 523 | A | 16 post, singolo |
@@ -311,6 +311,29 @@ Lettura del 30/11 (Catania, carosello DaiTlA-jPS8, 19 profili taggati; follower 
 | Catania | @puleoarchitettura | 19K | B | Puleo architettura |
 
 Scartati il 30/11: @pellitteri.architetti (ultimo post 6/2026), @atelieriraciarchitetti (20K, struttura grande), @francescofinocchiaro_21 (non uno studio). Letta Catania (30/11). Prossimo lotto: Lecce e Salento (poi Bergamo, Padova).
+
+Lettura del 1/12 (Lecce e Salento, carosello Dbp3CGJjAhT, 18 profili taggati su 25 studi citati; gli altri 7 solo in didascalia; follower al 1/12):
+
+| Città | Profilo | Follower | Fascia | Note |
+|---|---|---|---|---|
+| Lecce | @ilprisma_ | 5,9K | A | 825 post |
+| Lecce | @metamor_partners | 1,3K | A | 64 post |
+| Lecce | @archistart_studio | 3,8K | A | 617 post |
+| Lecce | @fiore.spagnolo.architetti | 1,6K | A | 332 post |
+| Lecce | @studioalami | 1,4K | A | 147 post |
+| Lecce | @filoticoandpartners | 3,6K | A | 434 post |
+| Lecce | @baparchitetti | 911 | A | 112 post |
+| Lecce | @stefano_ghiretti_architetto | 1,5K | A | 389 post |
+| Lecce | @marcodeluca_architetto | 1,0K | A | 136 post |
+| Lecce | @studiomacagnano | 1,1K | A | 122 post |
+| Lecce | @massimoaccotoarchitetto | 628 | A | 63 post |
+| Lecce | @flavio.decarlo_ | 994 | A | 340 post |
+| Lecce | @cossutoniarchitetti | 664 | A | 87 post |
+| Lecce | @marginestudio | 10K | B | 159 post |
+| Lecce | @ghisellini_architetti | 12K | B | 226 post |
+| Lecce | @valari.studio | 19K | B | 483 post, segue 4.222 |
+
+Scartati il 1/12: @marcogiovinazzo_architect (28K), @tomas_ghisellini (143K, profilo personale). Letta Lecce e Salento (1/12). Prossimo lotto: Bergamo (carosello DfXOWTcDaNU), poi Padova.
 
 Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, interni, nuova generazione), a lotti.
 
