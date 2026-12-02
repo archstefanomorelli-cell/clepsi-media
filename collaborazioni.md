@@ -123,7 +123,7 @@ Primo lotto letto il 22/11 (43 profili: Roma, Napoli, inizio di Torino). Followe
 | Torino | @pat.architettiassociati | 1,9K | A | PAT. architetti associati |
 | Torino | @2mix_architetti | 2,9K | A | 2MIX architetti |
 | Torino | @gaarchitetti | 5,4K | A | G*AA Architetti Associati |
-| Torino | @duelinee_architettura | 4,3K | A | Due Linee Architettura |
+| Torino | @duelinee_architettura | 4,3K | A | Due Linee Architettura · commentato il 1/12 mattina (DgXR6lPI5AC), ha risposto il 2/12 («organizzazione e Google calendar»); nostra risposta del 2/12 sera uscita fuori thread |
 | Torino | @archisbang_architettura | 11K | B | archisbang architettura |
 | Milano | @__aoumm__ | 4,2K | A | AOUMM (letto il 23/11) |
 | Milano | @barrecalavarra | 6,2K | A | Barreca & La Varra |
@@ -379,7 +379,7 @@ Come si interagisce, sempre come pagina Clepsi (deciso con Stefano il 28/11): il
 | Società | Città | Pagina LinkedIn | Pagina |
 |---|---|---|---|
 | CED Ingegneria | Gorle (BG) | linkedin.com/company/ced-ingegneria-s-r-l- | attiva |
-| Architecna Engineering | Firenze | linkedin.com/company/architecna-engineering | attiva |
+| Architecna Engineering | Firenze | linkedin.com/company/architecna-engineering | attiva · commentata il 2/12 sera, con like |
 | EngUp Engineering | Cesano Maderno (MB) | linkedin.com/company/engup | attiva |
 | SINPRO · Rete di ingegneria | Vigonovo (VE) | linkedin.com/company/sinproretedingegneria | attiva |
 | MTS Engineering | Lecco | linkedin.com/company/mts-engineering-srl | attiva |
