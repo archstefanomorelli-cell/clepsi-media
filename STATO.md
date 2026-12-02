@@ -13,9 +13,10 @@ Aggiornato il 1/12/2026. È il file che i controlli leggono sempre. Il resto si 
 - Niente esce senza l'OK esplicito di Stefano (pubblicare, programmare, commentare, mettere like, seguire, scrivere). Un OK per pacchetto va bene. Mai password o codici.
 - Si scrive come "Clepsi", al plurale. Il fondatore non compare mai; nessun volto, nessuna voce fuori campo. Su LinkedIn e Facebook sempre come pagina Clepsi, mai come Stefano.
 - Parole: "Ogni sera / due tap" (mai "due tocchi"); mai "lista d'attesa", mai "per sempre"; "beta" solo per spiegare perché l'app non è sugli store. Tempo in giornate e mezze giornate, mai ore. Al "tu" con gli studi.
-- Chiusura Instagram (fasi 3 e 4): "Prova l'app: link in bio. I primi 100 studi pagano la metà il primo anno." Fasi 1 e 2: richiesta del post + "Clepsi · link in bio". Niente post sui prezzi.
+- Niente sconti nei social (deciso da Stefano il 2/12): in post, didascalie, reel, commenti, DM e LinkedIn non si scrive più che i primi studi hanno sconti o altri vantaggi (via "I primi 100 studi pagano la metà il primo anno"). L'offerta resta solo sul sito.
+- Chiusura Instagram (fasi 3 e 4): "Prova l'app: link in bio." Fasi 1 e 2: richiesta del post + "Clepsi · link in bio". Niente post sui prezzi.
 - Reel: al massimo 5 hashtag, musica "Aura" di cloud cover, reel normali. LinkedIn: link solo nel primo commento ("Prova l'app gratis: www.clepsi.it/installa"), massimo 3 hashtag.
-- Nei DM sulla prova dell'app: "Per ora è gratis; quando partiranno gli abbonamenti, i primi 100 studi pagheranno la metà il primo anno." Niente date né prezzi.
+- Nei DM sulla prova dell'app: "Per ora è gratis." Niente sconti, date né prezzi.
 - Clepsi non pianifica il lavoro del team: mai prometterlo.
 
 ## Come si pubblica (novembre 2026)

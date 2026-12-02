@@ -252,7 +252,7 @@ Documento completo: "Strategia Instagram Clepsi: far emergere il bisogno" (doc n
 | 3. Lo misura sul suo studio | "Vediamo la mia ultima commessa" | **Il tuo numero** | domanda lime A/B/C; autopsia gratuita | sì, come chi offre il conto | scrivi AUTOPSIA in DM, rispondi A/B/C (il calcolatore citato nel testo, non come invito) |
 | 4. Cerca come rimediare | "Come senza timesheet?" | **Due tap** | reel con l'app vera, scelta tra senza strumento (A) e con Clepsi (B) | sì | Prova l'app |
 
-**Chiusure delle didascalie:** fasi 1 e 2 finiscono con la richiesta del post (commenta / salva / mandalo a un collega) e poi la riga breve "Clepsi · link in bio". Fasi 3 e 4 con la chiusura completa: "Prova l'app: link in bio. I primi 100 studi pagano la metà il primo anno."
+**Chiusure delle didascalie** (dal 2/12, decisione di Stefano: niente sconti né vantaggi per i primi studi nei social, l'offerta resta solo sul sito): fasi 1 e 2 finiscono con la richiesta del post (commenta / salva / mandalo a un collega) e poi la riga breve "Clepsi · link in bio". Fasi 3 e 4 con "Prova l'app: link in bio."
 **Voce:** niente voci fuori campo, solo sottotitoli grandi (deciso il 4/11).
 **Notizie** (es. soglia del forfettario, questionari del MEF): entrano nel pilastro "Il conto" tradotte in giornate, ma vanno verificate il giorno in cui si usano; mai presentare come approvato ciò che non lo è.
 **Storia delle 19 con una domanda ogni sera:** dal secondo periodo, programmata su Metricool.
