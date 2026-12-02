@@ -40,7 +40,7 @@ Pubblico più ampio ma fatto soprattutto di committenti: l'autopsia va proposta 
 
 ## Prova dell'app · studi "caldi" (deciso con Stefano il 6/11)
 
-Proporre di provare l'app solo a chi ha già un rapporto con noi (ci segue, ci ha risposto, ha scambiato commenti). Mai a freddo. Un messaggio scritto per quello studio, al massimo 2-3 al giorno, sempre con OK di Stefano. Tono: chiediamo un parere, non vendiamo. Per l'offerta usare "Per ora è gratis; quando partiranno gli abbonamenti, i primi 100 studi pagheranno la metà il primo anno." (niente date né prezzi). Non mescolare con l'autopsia: a chi la sta facendo (Danilo, Roberta) si propone l'app dopo la consegna dell'autopsia. Il controllo del mattino propone da qui i messaggi del giorno e segna sotto data e risposta.
+Proporre di provare l'app solo a chi ha già un rapporto con noi (ci segue, ci ha risposto, ha scambiato commenti). Mai a freddo. Un messaggio scritto per quello studio, al massimo 2-3 al giorno, sempre con OK di Stefano. Tono: chiediamo un parere, non vendiamo. Per l'offerta usare solo "Per ora è gratis." (niente sconti, date né prezzi, dal 2/12). Non mescolare con l'autopsia: a chi la sta facendo (Danilo, Roberta) si propone l'app dopo la consegna dell'autopsia. Il controllo del mattino propone da qui i messaggi del giorno e segna sotto data e risposta.
 
 Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 > Ciao [nome]! Siamo Clepsi, ci siamo scritti sotto [post o tema].
