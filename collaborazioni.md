@@ -316,16 +316,16 @@ Lettura del 1/12 (Lecce e Salento, carosello Dbp3CGJjAhT, 18 profili taggati su 
 
 | Città | Profilo | Follower | Fascia | Note |
 |---|---|---|---|---|
-| Lecce | @ilprisma_ | 5,9K | A | 825 post |
-| Lecce | @metamor_partners | 1,3K | A | 64 post |
-| Lecce | @archistart_studio | 3,8K | A | 617 post |
-| Lecce | @fiore.spagnolo.architetti | 1,6K | A | 332 post |
-| Lecce | @studioalami | 1,4K | A | 147 post |
-| Lecce | @filoticoandpartners | 3,6K | A | 434 post |
-| Lecce | @baparchitetti | 911 | A | 112 post |
+| Lecce | @ilprisma_ | 5,9K | A | 825 post; seguito 2/12 |
+| Lecce | @metamor_partners | 1,3K | A | 64 post; seguito 2/12 |
+| Lecce | @archistart_studio | 3,8K | A | 617 post; seguito 2/12 |
+| Lecce | @fiore.spagnolo.architetti | 1,6K | A | 332 post; scartato 2/12 (ultimo post 1/9) |
+| Lecce | @studioalami | 1,4K | A | 147 post; scartato 2/12 (ultimo post 6/2025) |
+| Lecce | @filoticoandpartners | 3,6K | A | 434 post; seguito 2/12 (ultimo post 12/10) |
+| Lecce | @baparchitetti | 911 | A | 112 post; scartato 2/12 (ultimo post 22/9) |
 | Lecce | @stefano_ghiretti_architetto | 1,5K | A | 389 post |
 | Lecce | @marcodeluca_architetto | 1,0K | A | 136 post |
-| Lecce | @studiomacagnano | 1,1K | A | 122 post |
+| Lecce | @studiomacagnano | 1,1K | A | 122 post; scartato 2/12 (ultimo post 17/9) |
 | Lecce | @massimoaccotoarchitetto | 628 | A | 63 post |
 | Lecce | @flavio.decarlo_ | 994 | A | 340 post |
 | Lecce | @cossutoniarchitetti | 664 | A | 87 post |
@@ -334,6 +334,21 @@ Lettura del 1/12 (Lecce e Salento, carosello Dbp3CGJjAhT, 18 profili taggati su 
 | Lecce | @valari.studio | 19K | B | 483 post, segue 4.222 |
 
 Scartati il 1/12: @marcogiovinazzo_architect (28K), @tomas_ghisellini (143K, profilo personale). Letta Lecce e Salento (1/12). Prossimo lotto: Bergamo (carosello DfXOWTcDaNU), poi Padova.
+
+Lettura del 2/12 (Bergamo, carosello DfXOWTcDaNU, 9 profili taggati; follower al 2/12; date degli ultimi post da controllare al follow):
+
+| Città | Profilo | Follower | Fascia | Note |
+|---|---|---|---|---|
+| Bergamo | @marco_acerbis_architetto | 6,2K | A | 1.241 post |
+| Bergamo | @fpenterprise | 5,0K | A | Francesca Perani Enterprise, 7.261 seguiti, 2.884 post |
+| Bergamo | @edoardomilesi_archos | 3,6K | A | Edoardo Milesi & Archos, 582 post |
+| Bergamo | @manzoniarchitetti | 3,3K | A | Manzoni Architetti, 127 post |
+| Bergamo | @okam_studio | 2,0K | A | OKAMstudio, 389 post |
+| Bergamo | @studiocapitanioarchitetti | 1,5K | A | 319 post |
+| Bergamo | @de8_architetti | 1,3K | A | 115 post, segue 23 |
+| Bergamo | @cn10architetti | 13K | B | 544 post |
+
+Scartati il 2/12: @officina_magisafi (24K, struttura probabilmente grande). Letta Bergamo (2/12). Prossimo lotto: Padova.
 
 Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, interni, nuova generazione), a lotti.
 
