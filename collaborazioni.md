@@ -72,6 +72,7 @@ Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 | @vulcanicaarchitettura | Seguito dal 25/11, ha risposto al nostro commento sul concorso di Harbin («i tempi lunghi italiani sono insuperabili»), like alla nostra risposta | il post sulla scala per il concorso di Harbin e i tempi lunghi tra enti e committenza | 28/11 (OK di Stefano; verificato, una volta sola) | |
 | @esterrivaingegnere | Seguito dal 18/11, ha risposto due volte sotto il post sui VOC («indichiamo lo specifico prodotto», poi 🔥); 24K follower, OK di Stefano | il post sui VOC e i materiali nascosti, a proposito del capitolato | 29/11 (OK di Stefano; verificato, una volta sola) | |
 | @xzlabarchitettura | Seguito dal 27/10, nostri commenti il 3/11 e il 13/11, like al nostro commento sulla formazione Rockfon il 30/11 | il post sulla formazione interna con Rockfon e l'acustica | 30/11 (OK di Stefano; verificato, una volta sola) | |
+| @duelinee_architettura | Seguita dal 27/11, ha risposto il 2/12 al nostro commento del 1/12 («organizzazione e Google calendar»), like | il post sul mese di cambiamenti e cantieri che partono | 3/12 mattina (OK di Stefano; verificato, una volta sola) | |
 | Dopo l'autopsia: @arch_danilo_carella, @robertaplumari_architetto | Collaborazione in corso | i numeri della loro commessa | | |
 
 ## Obiettivi · studi della rubrica Archi&Interiors (22/11, proposta di Stefano)
@@ -123,7 +124,7 @@ Primo lotto letto il 22/11 (43 profili: Roma, Napoli, inizio di Torino). Followe
 | Torino | @pat.architettiassociati | 1,9K | A | PAT. architetti associati |
 | Torino | @2mix_architetti | 2,9K | A | 2MIX architetti |
 | Torino | @gaarchitetti | 5,4K | A | G*AA Architetti Associati |
-| Torino | @duelinee_architettura | 4,3K | A | Due Linee Architettura · commentato il 1/12 mattina (DgXR6lPI5AC), ha risposto il 2/12 («organizzazione e Google calendar»); nostra risposta del 2/12 sera uscita fuori thread |
+| Torino | @duelinee_architettura | 4,3K | A | Due Linee Architettura · commentato il 1/12 mattina (DgXR6lPI5AC), ha risposto il 2/12 («organizzazione e Google calendar»); nostra risposta del 2/12 sera uscita fuori thread; commentato il 3/12 (DgclDC6iD33), prova dell'app proposta il 3/12 |
 | Torino | @archisbang_architettura | 11K | B | archisbang architettura |
 | Milano | @__aoumm__ | 4,2K | A | AOUMM (letto il 23/11) |
 | Milano | @barrecalavarra | 6,2K | A | Barreca & La Varra |
@@ -295,14 +296,14 @@ Lettura del 30/11 (Catania, carosello DaiTlA-jPS8, 19 profili taggati; follower 
 |---|---|---|---|---|
 | Catania | @acaamorecampionearchitettura | 7,9K | A | Amore Campione Architettura, Noto; seguito 30/11 |
 | Catania | @costaarchitetti | 3,8K | A | COSTA architetti; seguito 30/11 |
-| Catania | @fortearchitetti | 3,3K | A | Forte Architetti, sedi Catania, Milano, Città del Capo, Lagos; seguito 30/11 |
+| Catania | @fortearchitetti | 3,3K | A | Forte Architetti, sedi Catania, Milano, Città del Capo, Lagos; seguito 30/11; commentato il 3/12 (DgaZM5SiD9T) |
 | Catania | @lineatstudio | 2,6K | A | lineaTstudio; ultimo post 27/11; seguito 30/11 |
 | Catania | @scaustudio | 1,2K | A | Scau Studio; ultimo post 5/10; seguito 30/11 |
 | Catania | @ballacalvagna | 1,3K | A | BALLA / CALVAGNA, architettura e paesaggio; scartato 1/12 (ultimo post 1/2024) |
 | Catania | @evolutive_studio | 1,1K | A | Evolutive, studio di architettura; seguito 1/12 |
 | Catania | @bureau69_architects | 1,2K | A | Bureau69 architects, Max Strano; 1.426 seguiti; seguito 1/12 |
 | Catania | @sebastianoadragnaarchitetti | 2,9K | A | Sebastiano Adragna Architetti; seguito 1/12 |
-| Catania | @galaticasmirogiorno | 644 | A | GALATI CASMIRO GIORNO Architecture; seguito 1/12 |
+| Catania | @galaticasmirogiorno | 644 | A | GALATI CASMIRO GIORNO Architecture; seguito 1/12; commentato il 3/12 (DfC6ygnl5DL) |
 | Catania | @mrcarch | 1,4K | A | Marco Alì, 39 post, probabile singolo professionista |
 | Catania | @indice_creativo | 941 | A | Eva Grillo, singola professionista |
 | Catania | @fabrizio_russo_studiofra | 523 | A | 16 post, singolo |
@@ -316,9 +317,9 @@ Lettura del 1/12 (Lecce e Salento, carosello Dbp3CGJjAhT, 18 profili taggati su 
 
 | Città | Profilo | Follower | Fascia | Note |
 |---|---|---|---|---|
-| Lecce | @ilprisma_ | 5,9K | A | 825 post; seguito 2/12 |
+| Lecce | @ilprisma_ | 5,9K | A | 825 post; seguito 2/12; commentato il 3/12 (DgIU5YtgbYN) |
 | Lecce | @metamor_partners | 1,3K | A | 64 post; seguito 2/12 |
-| Lecce | @archistart_studio | 3,8K | A | 617 post; seguito 2/12 |
+| Lecce | @archistart_studio | 3,8K | A | 617 post; seguito 2/12; commentato il 3/12 (DfZ5Ouzjcnc) |
 | Lecce | @fiore.spagnolo.architetti | 1,6K | A | 332 post; scartato 2/12 (ultimo post 1/9) |
 | Lecce | @studioalami | 1,4K | A | 147 post; scartato 2/12 (ultimo post 6/2025) |
 | Lecce | @filoticoandpartners | 3,6K | A | 434 post; seguito 2/12 (ultimo post 12/10) |
@@ -350,7 +351,23 @@ Lettura del 2/12 (Bergamo, carosello DfXOWTcDaNU, 9 profili taggati; follower al
 
 Scartati il 2/12: @officina_magisafi (24K, struttura probabilmente grande). Letta Bergamo (2/12). Prossimo lotto: Padova.
 
-Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, interni, nuova generazione), a lotti.
+Lettura del 3/12 (Padova, carosello Dfpb4k8DSuD, 10 profili taggati; follower al 3/12):
+
+| Città | Profilo | Follower | Fascia | Note |
+|---|---|---|---|---|
+| Padova | @vianellogasparin | 5,8K | A | Serena e Tommaso, 90 post, ultimo 14/11; seguito 3/12 |
+| Padova | @aacm_studio | 6,0K | A | AACM, 56 post, ultimo 30/11; seguito 3/12 |
+| Padova | @bongianaarchitetture | 3,8K | A | 494 post, ultimo 9/10 (fermo) |
+| Padova | @locatellipepato | 7,4K | A | 445 post, ultimo 4/10 (fermo) |
+| Padova | @3ndystudio | 8,4K | B | 150 post, ultimo 28/10; seguito 3/12 |
+| Padova | @parisottoformenton | 8,9K | B | Parisotto + Formenton & partners, 1.708 post, ultimo 2/12; seguito 3/12 |
+| Padova | @depaolidefranceschibaldan | 16K | B | 494 post, segue 7,5K |
+| Padova | @filippocoltroarchitetto | 13K | B | 313 post |
+| Padova | @architettura_tommasi | 20K | B | 341 post |
+
+Scartati il 3/12 al follow: @bongianaarchitetture (fermo dal 9/10), @locatellipepato (fermo dal 4/10); @midearchitetti già seguito. Nota: @sebastianoadragnaarchitetti (seguito il 1/12) non pubblica post propri da luglio. Letta Padova (3/12). Prossimo lotto: Brescia (carosello DfzlE_0jWf0).
+
+Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, Brescia, interni, nuova generazione), a lotti.
 
 ## Messaggio · fascia A
 
