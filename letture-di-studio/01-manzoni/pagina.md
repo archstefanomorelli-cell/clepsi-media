@@ -1,5 +1,7 @@
 ---
 numero: 1
+slug: "lo-studio-e-un-impresa"
+bozza: false
 data: 2026-12-16
 minuti: 6
 titolo: "Lo studio è un'impresa, anche se non ci piace dirlo."
@@ -30,7 +32,42 @@ parola_domanda: "guadagnare"
 domanda_lettori: "Quando una commessa sfora, ve ne accorgete durante il lavoro o alla fine?"
 link_linkedin: ""
 link_instagram: ""
+fonti:
+  - { testo: "Università Bocconi, scheda del libro «L'architetto» (2014)", url: "https://www.unibocconi.it/it/news/larchitetto-sette-sfide-manageriali-la-crescita-professionale" }
+  - { testo: "Indice della prima edizione (IBS)", url: "https://www.ibs.it/pdf/9788823834071.pdf" }
+  - { testo: "Caporarello e Manzoni, «Un solo studio, ma due emisferi al lavoro» (Bocconi, 2011)", url: "https://www.unibocconi.it/it/news/un-solo-studio-ma-due-emisferi-al-lavoro" }
+  - { testo: "CNAPPC, «Pari opportunità tra presente e futuro» (2025)", url: "https://www.awn.it/attachments/article/10023/CNAPPC_Pari-opportunita-tra-presente-e-futuro_rapporto-di-ricerca_1.pdf" }
+  - { testo: "Inarcassa in Cifre 2025", url: "https://www.inarcassa.it/sites/default/files/legacy/documents/2025-06/Inarcassa_in_Cifre_2025.pdf" }
+  - { testo: "Fondazione Inarcassa, Ref Ricerche e Cbesu, ripreso nella rassegna CNI (anno d'imposta 2023)", url: "https://www.cni.it/images/Rassegna_stampa/2026/MI32TT.pdf" }
 prossima: { data: "2027-01-13", tema: "La professione, raccontata da chi la insegna." }
 ---
 
-Il corpo è il testo di articolo.md dalla scena d'apertura alla fine della sezione "La domanda più semplice": capolettera sulla prima lettera, sezioni con ## (diventano l'indice), l'elenco e i numeri nei punti in cui il testo li annuncia, la domanda semplice come citazione. Fonti: quelle in fondo ad articolo.md.
+Nel 2011 Rem Koolhaas aprì un intervento in Bocconi, davanti a circa ottocento architetti, con una slide bianca: la parola «management», barrata da una croce rossa. L'episodio lo raccontavano Leonardo Caporarello e Beatrice Manzoni, docenti della SDA Bocconi, in un articolo di quello stesso anno.
+
+Con un'osservazione: lo studio di Koolhaas, OMA, le competenze manageriali le aveva adottate eccome, adattandole al proprio modo di lavorare.
+
+Tre anni dopo, insieme a Francesco Andrea Saviozzi, hanno scritto *L'architetto. Sette sfide manageriali per la crescita professionale* (Egea, 2014, seconda edizione 2019). La tesi è semplice e un po' scomoda: uno studio di architettura è un'impresa di servizi professionali creativi, e il modo in cui è gestito pesa su quanto valore crea, economico e simbolico.
+
+## Sette sfide, due che si vedono ogni giorno
+
+Il libro nasce da una serie di workshop con architetti, designer e ingegneri, e mette in fila sette sfide.
+
+<!-- elenco -->
+
+Due sono quelle che uno studio incontra ogni settimana, anche senza chiamarle così: seguire la commessa mentre è aperta, non solo a consuntivo, e sapere quali lavori pagano e quali no.
+
+## Cosa è cambiato in quindici anni
+
+<!-- numeri -->
+
+Non è un rapporto di causa ed effetto, e la ricerca lo dice chiaramente, ma la distanza fa pensare. In quindici anni la struttura è cambiata poco: siamo ancora tantissimi, e quasi tutti piccoli.
+
+## La domanda più semplice
+
+La prima domanda da impresa non riguarda la strategia o la crescita. È questa:
+
+<!-- domanda-semplice -->
+
+In molti studi la risposta arriva a fine lavoro, quando non si può più cambiare niente: la variante non fatturata è già stata disegnata, le visite in cantiere sono già state fatte. Non è una questione di cattiva volontà. È che misurare il tempo a ore, con un foglio da compilare, in uno studio piccolo regge qualche settimana e poi si ferma.
+
+Già nel 2011 Caporarello e Manzoni sostenevano che essere piccoli non è per forza un limite. Il primo passo non è un gestionale. È sapere, mentre la commessa è aperta, quante giornate ci sono andate rispetto a quelle che il compenso può pagare. Per accorgersene in tempo non serve la precisione al quarto d'ora: basta sapere su cosa si è lavorato la mattina e il pomeriggio.
