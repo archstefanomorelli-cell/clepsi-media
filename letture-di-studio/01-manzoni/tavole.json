@@ -1,0 +1,116 @@
+{
+  "numero": 1,
+  "data": "16/12/2026",
+  "tavole": [
+    {
+      "tipo": "copertina",
+      "nome": "copertina",
+      "etichetta": "Una lettura per lo studio",
+      "titolo": "Lo studio è un’<span class=\"o\">impresa</span>.",
+      "sottotitolo": "Anche se non ci piace dirlo.",
+      "piede": "Da «L’architetto» di Manzoni, Caporarello e Saviozzi (SDA Bocconi).",
+      "px": 176
+    },
+    {
+      "tipo": "testo",
+      "nome": "koolhaas",
+      "etichetta": "Bocconi, 2011",
+      "grande": "<s>management</s>",
+      "px": 150,
+      "paragrafi": [
+        "Rem Koolhaas apre così un intervento davanti a circa ottocento architetti: una slide bianca, una parola barrata.",
+        "Eppure il suo studio, OMA, le competenze manageriali le usava eccome."
+      ],
+      "piede": "Lo raccontano Caporarello e Manzoni in un articolo Bocconi del 2011."
+    },
+    {
+      "tipo": "elenco",
+      "nome": "sette-sfide",
+      "etichetta": "Il libro",
+      "titolo": "Sette sfide per chi guida uno studio.",
+      "voci": [
+        "Imprenditoriale",
+        "I clienti",
+        "Le persone",
+        "Il team",
+        "I progetti",
+        "I numeri",
+        "La crescita"
+      ],
+      "evidenza": [
+        5,
+        6
+      ],
+      "nota": "Due si incontrano ogni settimana: seguire la commessa mentre è aperta, e sapere quali lavori pagano.",
+      "piede": "«L’architetto. Sette sfide manageriali per la crescita professionale», Egea, 2014 (2ª ed. 2019)."
+    },
+    {
+      "tipo": "numeri",
+      "nome": "allora",
+      "etichetta": "Allora · 2011",
+      "righe": [
+        {
+          "valore": "1 ogni 470",
+          "testo": "architetti per abitanti in Italia. In Europa, 1 ogni 1.235.",
+          "px": 118
+        },
+        {
+          "valore": "1,4",
+          "testo": "addetti in media per impresa di progettazione.",
+          "px": 118
+        },
+        {
+          "valore": "108.000 €",
+          "testo": "di fatturato medio per impresa.",
+          "px": 118
+        }
+      ],
+      "piede": "Dati citati da Caporarello e Manzoni (Bocconi, 2011)."
+    },
+    {
+      "tipo": "numeri",
+      "nome": "oggi",
+      "etichetta": "Oggi",
+      "righe": [
+        {
+          "valore": "154.118",
+          "testo": "architetti iscritti all’Albo (giugno 2025).",
+          "px": 118
+        },
+        {
+          "valore": "38.000 €",
+          "testo": "circa il reddito medio di un architetto iscritto a Inarcassa. Un ingegnere: circa 64.000 €.",
+          "px": 118
+        },
+        {
+          "valore": "0,8%",
+          "colore": "#4A5A00",
+          "testo": "gli iscritti a Inarcassa che lavorano in società tra professionisti. Dichiarano in media 2,1 volte il reddito di chi lavora da solo.",
+          "px": 118
+        }
+      ],
+      "piede": "Fonti: CNAPPC 2025, Inarcassa in Cifre 2025, Fondazione Inarcassa (anno d’imposta 2023). Non è un rapporto di causa ed effetto."
+    },
+    {
+      "tipo": "testo",
+      "nome": "domanda-semplice",
+      "etichetta": "La domanda più semplice",
+      "grande": "Questa commessa ci sta facendo <span class=\"o\">guadagnare</span>?",
+      "px": 92,
+      "paragrafi": [
+        "In molti studi la risposta arriva a fine lavoro, quando non si può più cambiare niente.",
+        "Per accorgersene in tempo non serve il quarto d’ora: basta sapere su cosa si è lavorato la mattina e il pomeriggio."
+      ],
+      "piede": "Essere piccoli non è per forza un limite. Non sapere i numeri, sì."
+    },
+    {
+      "tipo": "domanda",
+      "nome": "domanda",
+      "sopra": "E nel tuo studio?",
+      "domanda": "Quando una commessa sfora, te ne accorgi durante il lavoro o alla fine?",
+      "px": 92,
+      "sotto": "Rispondi nei commenti. Ci interessano le risposte vere, anche quelle scomode.",
+      "piede": "L’articolo completo è su LinkedIn: link in bio."
+    }
+  ]
+}

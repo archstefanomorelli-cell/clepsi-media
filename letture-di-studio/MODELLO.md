@@ -1,0 +1,74 @@
+# Letture di studio · modello della rubrica
+
+Rubrica di Clepsi decisa con Stefano il 5/12/2026. Ogni uscita parte dal lavoro di una persona riconosciuta da architetti e ingegneri (un libro, un'intervista, una ricerca, un progetto), lo collega a un problema concreto dello studio (tempo, commesse, compensi, organizzazione) e chiude con una domanda ai lettori. Serve a dare spessore culturale a Clepsi e a creare un gancio: dopo l'uscita Stefano scrive di persona alla persona citata, con il link. Collegata al percorso con tre studi riconosciuti (STATO.md, sezione "Percorso con tre studi riconosciuti").
+
+L'uscita n. 1 (cartella `01-manzoni/`) è il modello per tono, struttura, lunghezza, tavole e controlli. Prima di preparare un'uscita nuova si rileggono `01-manzoni/articolo.md`, `01-manzoni/tavole.json` e `01-manzoni/didascalia.md`.
+
+## Calendario
+
+Ogni due settimane, il mercoledì. Si salta la settimana tra Natale e Capodanno.
+
+| N. | Uscita | Persona / opera | Gancio per | Stato |
+|---|---|---|---|---|
+| 1 | mer 16/12/2026 | Beatrice Manzoni, Caporarello, Saviozzi · "L'architetto. Sette sfide manageriali" (Egea 2014, 2ª ed. 2019) | Beatrice Manzoni (nome A) | pronta |
+| 2 | mer 13/1/2027 | Filippo Bricolo intervistato da Emilio Faroldi · "La professione dell'architetto" (https://re.public.polimi.it/retrieve/e0c31c11-44d9-4599-e053-1705fe0aef77/La%20professione%20dell%e2%80%99architetto.%20Emilio%20Faroldi%20intervista%20Filippo%20Bricolo.pdf) | Bricolo Falsarella (nome A) | da preparare |
+| 3 | mer 27/1/2027 | Emilio Faroldi · l'architetto come "direttore d'orchestra" (EQUILIBRI 1/2018, https://re.public.polimi.it/bitstream/11311/1055458/1/emilio%20faroldi_EQUILIBRI.pdf) | Faroldi (nome C) e, di riflesso, Bricolo | da preparare |
+| 4 | mer 10/2/2027 | TAMassociati · un loro scritto o intervento sul progetto e sullo studio (da cercare) | TAMassociati (nome A) | da preparare |
+| 5 | mer 24/2/2027 | ifdesign o C+S Architects · un'intervista o un testo sulla professione (da cercare) | ifdesign / C+S (nomi A) | da preparare |
+
+Se per un nome non si trova un testo adatto, si sceglie un'altra persona riconosciuta (docenti, Ordini, CNAPPC, CNI, ricerche Cresme o Inarcassa) e si scrive il motivo nella colonna. Lo stato passa a "pronta" quando i file sono nell'archivio, a "uscita" quando Stefano conferma la pubblicazione.
+
+## Cosa contiene ogni uscita
+
+Una cartella `NN-cognome/` con:
+- `articolo.md`: l'articolo per LinkedIn, con le fonti in fondo.
+- `tavole.json` e le tavole `01-...jpg` … `07-...jpg`, generate con `python3 strumenti/tavole_letture.py letture-di-studio/NN-cognome` (font in `strumenti/fonts/`, serve Playwright con Chromium).
+- `didascalia.md`: testo Instagram, titolo e anteprima LinkedIn.
+- `messaggio.md`: il messaggio di Stefano alla persona citata, più cosa leggere prima di mandarlo.
+- Una bozza con note in Claude Docs (se il connettore c'è), con le sezioni: Prima di pubblicare (checklist), L'articolo, L'opera in breve, Fonti. Link in fondo ad `articolo.md`.
+
+## L'articolo
+
+- 600-900 parole. Titolo che è una tesi, non una domanda. Firma: *Clepsi*. Sottotitolo: *Letture di studio · n. N*.
+- Apre con una scena o un fatto preciso preso dall'opera o dalla persona (n. 1: Koolhaas e la slide barrata).
+- Poi l'opera: autori, anno, editore o testata, la tesi in parole nostre.
+- Poi i numeri: com'era allora e com'è oggi, ogni numero con la sua fonte ufficiale (CNAPPC, Inarcassa, Cresme, CNI, ISTAT). Se un dato non è verificabile su una fonte aperta, non si usa.
+- Poi il punto pratico: la domanda semplice dello studio (la commessa ci fa guadagnare? quante giornate ci sono andate?). Clepsi non si nomina mai nel testo, solo come firma. Si parla di giornate e mezze giornate, mai di ore come metodo.
+- Chiude con una domanda ai lettori, al voi su LinkedIn.
+- Mai citare più di una frase breve (sotto le 15 parole) per fonte: si parafrasa. Mai dire cosa contiene un libro oltre quello che risulta da indice, scheda dell'editore, recensioni o articoli degli autori. Mai inventare citazioni.
+- Niente sconti, niente prezzi, niente link all'app nel testo. Il fondatore non compare.
+
+## Le tavole Instagram (7, formato 1080x1350)
+
+Stessa sequenza della n. 1:
+1. `copertina`: la tesi in grande, una parola in oliva, sottotitolo; piede con l'opera e gli autori.
+2. `testo`: la scena d'apertura (una parola o frase in grande, due paragrafi brevi).
+3. `elenco` oppure `testo`: l'opera (titolo, editore, anno) e i suoi punti, con in evidenza quelli vicini al tempo e alle commesse.
+4. `numeri`: allora.
+5. `numeri`: oggi, con le fonti nel piede.
+6. `testo`: la domanda semplice.
+7. `domanda` (lime): la domanda ai lettori al tu, piede "L'articolo completo è su LinkedIn: link in bio."
+
+Testi brevi: in una tavola al massimo 45 parole oltre al titolo. Dopo la generazione si guarda un foglio di prova con tutte le tavole e si sistema ciò che va a capo male o resta troppo vuoto (campo `px`).
+
+## La didascalia Instagram
+
+Al tu. Prima riga "Letture di studio · n. N", poi 2-3 paragrafi brevi (scena, tesi, domanda semplice), la domanda per i commenti, "L'articolo completo, con le fonti, è su LinkedIn: link in bio.", 3 hashtag. Niente sconti.
+
+## Il messaggio alla persona citata
+
+Lo manda Stefano in persona, dal suo profilo LinkedIn o per email, al lei, 2-3 giorni dopo l'uscita. Tre righe al massimo: chi è, che con Clepsi abbiamo scritto un articolo che parte dal suo lavoro, il link, e la richiesta di un parere ("se le sembra una lettura corretta"). Nessuna proposta dell'app. In `messaggio.md` si scrive anche cosa Stefano deve leggere prima di mandarlo.
+
+## Pubblicazione
+
+- LinkedIn: articolo dalla pagina Clepsi il mercoledì dell'uscita alle 9. Lo pubblica Stefano, oppure Claude dalla sessione principale se Stefano lo chiede.
+- Instagram: carosello il mercoledì alle 13, pubblicato a mano da Stefano (non da Metricool). Stefano aggiunge in bio il link all'articolo LinkedIn finché non c'è la pagina "Letture di studio" sul sito.
+- Il controllo del mattino del giorno dopo segnala commenti e risposte sotto l'articolo e il carosello.
+
+## Controlli prima di consegnare
+
+- Ogni numero, data, nome, titolo e ruolo controllato sulla pagina della fonte (aperta davvero, non solo lo snippet di ricerca).
+- Nessuna affermazione sull'opera oltre quello che le fonti dicono.
+- Nessuna frase citata oltre le 15 parole, al massimo una per fonte.
+- Tavole guardate una per una: nessun testo tagliato, font giusti (lo script stampa "font ok").
+- Data della tavola uguale alla data di uscita del calendario.
