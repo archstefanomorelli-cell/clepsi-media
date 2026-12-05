@@ -27,6 +27,7 @@ Una cartella `NN-cognome/` con:
 - `tavole.json` e le tavole `01-...jpg` … `07-...jpg`, generate con `python3 strumenti/tavole_letture.py letture-di-studio/NN-cognome` (font in `strumenti/fonts/`, serve Playwright con Chromium).
 - `didascalia.md`: testo Instagram, titolo e anteprima LinkedIn.
 - `messaggio.md`: il messaggio di Stefano alla persona citata, più cosa leggere prima di mandarlo.
+- `pagina.md`: i dati per la pagina sul sito, con lo stesso frontmatter di `01-manzoni/pagina.md` (vedi "La pagina sul sito").
 - Una bozza con note in Claude Docs (se il connettore c'è), con le sezioni: Prima di pubblicare (checklist), L'articolo, L'opera in breve, Fonti. Link in fondo ad `articolo.md`.
 
 ## L'articolo
@@ -74,3 +75,11 @@ Lo manda Stefano in persona, dal suo profilo LinkedIn o per email, al lei, 2-3 g
 - Nessuna frase citata oltre le 15 parole, al massimo una per fonte.
 - Tavole guardate una per una: nessun testo tagliato, font giusti (lo script stampa "font ok").
 - Data della tavola uguale alla data di uscita del calendario.
+
+## La pagina sul sito
+
+Mockup e modello: https://claude.ai/artifact/Lxrmm9Vb3dkxPjHZoVJ4nh (tavole "indice", "articolo n. 1" e "Modello della lettura"). Ogni lettura usa lo stesso layout, a blocchi fissi:
+
+A · Testata a riquadri (n., data, minuti di lettura, stato) · B · Titolo con una parola in oliva e attacco di una o due frasi · C · Scheda della fonte (Dal libro / Dall'intervista / Dalla ricerca, titolo, autori, editore o testata e anno) · D · Indice generato dai titoli `##` · E · Apertura con capolettera · F · Sezioni `##`, da 3 a 4 · G · Elenco dell'opera con 1-2 punti in evidenza (facoltativo) · H · I numeri, allora e oggi, 3 + 3 con fonte · I · La domanda semplice in corsivo, con una parola sottolineata in lime · L · La domanda ai lettori su fondo lime, con "Rispondi su LinkedIn" · M · Fonti con link · N · Prossima lettura (solo il tema, niente nomi finché non è uscita) · O · Copertina per l'indice generata dai dati: numero a contorno lime, titolo breve con una parola in lime, fonte breve. Nessuna immagine del carosello sul sito.
+
+I dati di ogni blocco stanno nel frontmatter di `pagina.md` (esempio completo: `01-manzoni/pagina.md`). Il sito li legge da lì: chi costruisce la pagina (Claude Code) fa un solo componente e una pagina indice che si riempiono da questi file.
