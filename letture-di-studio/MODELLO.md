@@ -16,6 +16,8 @@ Ogni due settimane, il mercoledì. Si salta la settimana tra Natale e Capodanno.
 | 4 | mer 10/2/2027 | TAMassociati · un loro scritto o intervento sul progetto e sullo studio (da cercare) | TAMassociati (nome A) | da preparare |
 | 5 | mer 24/2/2027 | ifdesign o C+S Architects · un'intervista o un testo sulla professione (da cercare) | ifdesign / C+S (nomi A) | da preparare |
 
+Riserva, dal percorso con tre studi riconosciuti (doc: https://claude.ai/artifact/9xhcSj4dSPceWq5V2UaaFu), da usare dopo la n. 5 o al posto di un nome senza testo adatto: Labics (Roma; Maria Claudia Clemente insegna alla Sapienza), Studio Albori (Milano), Andrea Barocci (ingegnere strutturista, autore su Ingenio, già presidente ISI · Ingegneria Sismica Italiana), Lorenzo Jurina (Politecnico di Milano, Tecnica delle costruzioni), Studio de Miranda Associati (Mario de Miranda, IUAV), Emilio Faroldi Associati, Archistrategy (consulenza e podcast per studi). Prima di scegliere un nome si ricontrollano ruoli e dati sulle fonti. I nomi A sono anche seguiti da Stefano su LinkedIn e commentati dal controllo del lunedì (STATO.md): l'uscita su di loro va coordinata con quei commenti, non deve sembrare un assedio.
+
 Se per un nome non si trova un testo adatto, si sceglie un'altra persona riconosciuta (docenti, Ordini, CNAPPC, CNI, ricerche Cresme o Inarcassa) e si scrive il motivo nella colonna. Lo stato passa a "pronta" quando i file sono nell'archivio, a "uscita" quando Stefano conferma la pubblicazione.
 
 ## Cosa contiene ogni uscita
