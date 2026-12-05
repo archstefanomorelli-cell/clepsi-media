@@ -64,9 +64,10 @@ Lo manda Stefano in persona, dal suo profilo LinkedIn o per email, al lei, 2-3 g
 
 ## Pubblicazione
 
+- Ordine del mercoledì (deciso da Stefano il 5/12/2026): prima il sito (8:30), poi LinkedIn (9:00), poi Instagram (13:00). Così per Google l'originale è clepsi.it, e i social possono portare alla pagina della lettura.
 - LinkedIn: articolo dalla pagina Clepsi il mercoledì dell'uscita alle 9. Lo pubblica Stefano, oppure Claude dalla sessione principale se Stefano lo chiede.
-- Instagram: carosello il mercoledì alle 13, pubblicato a mano da Stefano (non da Metricool). Stefano aggiunge in bio il link all'articolo LinkedIn finché non c'è la pagina "Letture di studio" sul sito.
-- Sito: la pagina della lettura si pubblica da Claude Code sul PC di Stefano (lì c'è il progetto del sito): il mercoledì Stefano gli dice "pubblica la lettura n. N" e Claude Code copia `pagina.md` dall'archivio, genera il sito e lo pubblica (istruzioni in `sito/letture-di-studio-claude-code.md`). Il sito mostra solo letture con `bozza: false` e data già arrivata: l'attività mette `bozza: false` dopo l'OK di Stefano.
+- Instagram: carosello il mercoledì alle 13, pubblicato a mano da Stefano (non da Metricool). In bio va il link alla pagina della lettura sul sito (clepsi.it/letture-di-studio/<slug>).
+- Sito: esce da solo. Sul PC di Stefano l'attività programmata «Letture di studio: pubblica sul sito (ogni mattina)» gira ogni giorno alle 8:30. Pubblica le letture con `bozza: false` e data arrivata che non sono ancora online, e ripubblica quelle già online quando il loro `pagina.md` cambia. Per esempio, quando arrivano `link_linkedin` e `link_instagram`, i link compaiono sul sito il mattino dopo. Non serve dire niente a Claude Code. L'attività del giovedì mette `bozza: false` dopo l'OK di Stefano e, dopo l'uscita, scrive i link in `pagina.md`. Se il PC è spento, la pubblicazione parte alla prima accensione con Claude aperto; a mano basta dire a Claude Code, nella cartella CLEPSI, «pubblica la lettura n. N».
 - Il controllo del mattino del giorno dopo segnala commenti e risposte sotto l'articolo e il carosello.
 
 ## Controlli prima di consegnare
