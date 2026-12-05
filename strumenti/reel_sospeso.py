@@ -36,6 +36,13 @@ REEL = {
         'passi': [('1', 'lunedì sera · mezza giornata'), ('2', 'martedì sera · mezze giornate'), ('3', 'mercoledì sera · mezze giornate')],
         'passo': 2.6, 'rivela': ('480 € di lavoro.', 'Fatturati: 0 €.', 'Esempio: 320 € a giornata.'), 'rivela_d': 3.4,
     },
+    # lunedì 7/12 · È proprio così (piano del 3-5/12)
+    'reel-sospeso-4-guadagnassimo': {
+        'tipo': 'scena', 'clip': ('s4-sabbia.mp4', 0, 8.2, 640), 'lento': 2.0,
+        'gancio': '«Pensavo ci *guadagnassimo*.» Preventivo: 27 giornate.',
+        'passi': [('9', 'giornate · progetto'), ('18', 'giornate · pratiche'), ('27', 'giornate · qui doveva finire'), ('31', 'giornate · cantiere e varianti')],
+        'passo': 2.6, 'rivela': ('34 giornate.', 'Ne avevi previste 27.', 'Esempio: Uffici Lambrate.'), 'rivela_d': 3.4,
+    },
     # venerdì 13/11 · Due tap
     'reel-sospeso-3-quale': {
         'tipo': 'app',

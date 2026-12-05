@@ -27,6 +27,8 @@ COPERTINE = {
     'reel-sera-4-divano': ('Venerdì, ore 21:15', 'Due tap *dal divano*.', 'scena', 'sorgenti/serate/dopo-le-19-4x5.mp4', 25.1),
     'reel-sospeso-1-cantiere': ('Il sopralluogo', '«Passo un *attimo*»', 'scena', 'sorgenti/racconto/s3-porta.mp4', 2.5),
     'reel-sospeso-2-modifica': ('Le varianti', 'Solo una *piccola* modifica', 'scena', 'sorgenti/racconto/s6-tavole.mp4', 3.0),
+    'reel-guadagnassimo': ('Il margine', 'Pensavo ci *guadagnassimo*', 'scena', 'sorgenti/racconto/s4-sabbia.mp4', 2.0),
+    'reel-venerdi-tocco': ('Il venerdì alle 18', 'Un tocco, *quanto cambia*?', 'finestra', 'reel/reel-venerdi.mp4', 8.2),
     'reel-sospeso-3-quale': ('Studio di esempio', 'Quale è *in perdita*?', 'app', 'lavoro/sospeso/reel-sospeso-3-quale.mp4', 8.9),
 }
 LOGO = ("<svg width='46' height='46' viewBox='0 0 22 22'><circle cx='11' cy='11' r='9.5' fill='none' stroke='#D4FF3A' stroke-width='1.6'/>"
@@ -34,7 +36,7 @@ LOGO = ("<svg width='46' height='46' viewBox='0 0 22 22'><circle cx='11' cy='11'
 
 def fotogramma(nome, tipo, src, t):
     f = W / f'{nome}.jpg'
-    vf = f'crop={PW}:{PH}:{PX}:{PY}' if tipo == 'app' else 'null'
+    vf = f'crop={PW}:{PH}:{PX}:{PY}' if tipo == 'app' else ('crop=860:1000:110:440' if tipo == 'finestra' else 'null')   # finestra: reel a elenco (reel_quattro)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', str(ROOT / src), '-frames:v', '1', '-vf', vf, '-q:v', '2', str(f)], check=True)
     return 'data:image/jpeg;base64,' + base64.b64encode(f.read_bytes()).decode()
 
