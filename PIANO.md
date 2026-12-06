@@ -69,12 +69,12 @@ Reel da condividere in storia dal telefono la sera stessa: 7/12, 11/12.
 Video Kling: nessuna clip nuova.
 Dati al 5/12: reel senza condivisioni né commenti; visione media Tre passi 17 s (4/12) 5,4/17 s (32%, 9 visualizzazioni), Ti sei dimenticato (2/12) 8,7/25 (35%, 38% oltre 3 s), Venerdì 10,1/27 (37%), Commessa chiusa 5,2/32 (16%). Carosello «Piccola modifica» 13 visualizzazioni, 0 salvataggi; Collab Danilo 791. Parcelle dal calcolatore: 8 dal 27/11. Studi (esclusi esempio e Stefano): 9, 21 persone; 3 nuovi da 4 persone il 3-5/12, studi veri (Stefano, 5/12: né prove sue né lo studio di Cuffaro); 2 studi rispondono in almeno 5 giorni su 7 (Officina Abitare e quello del 5/12), gli altri due del 3/12 in 4 giorni su 7. Instagram 28 follower, 150 seguiti; LinkedIn 12 follower, sondaggio del 3/12 0 voti. Facebook: i reel non arrivano da soli.
 
-LinkedIn settimana 7–13/12 (testi approvati da Stefano il 5/12). **Da programmare**: in questa sessione (cloud, 5/12) non c'erano gli strumenti del browser; basta scrivere «programma i post LinkedIn» nella chat principale di Clepsi.
+LinkedIn settimana 7–13/12 (testi approvati da Stefano il 5/12). **Programmati il 6/12** (lun 7/12 e gio 10/12 alle 9, confermati nei post programmati della pagina).
 
 | Quando | Post | File | Titolo documento | Pagine da taggare | Stato |
 |---|---|---|---|---|---|
-| Lun 7/12, 9:00 | Il conto di fine anno (PDF, le 5 tavole del carosello) | linkedin/clepsi-conto-fine-anno.pdf | Il conto di fine anno: quanto ti ha reso ogni commessa (54 caratteri) | — | Da programmare |
-| Gio 10/12, 9:00 | Il venerdì, un minuto (video, versione completa 27 s), per le società strutturate | reel/reel-venerdi.mp4 | — | — | Da programmare |
+| Lun 7/12, 9:00 | Il conto di fine anno (PDF, le 5 tavole del carosello) | linkedin/clepsi-conto-fine-anno.pdf | Il conto di fine anno: quanto ti ha reso ogni commessa (54 caratteri) | — | **Programmato il 6/12** da Claude (Claude in Chrome, pagina Clepsi, OK di Stefano «vai»): PDF allegato, titolo come a sinistra, testo approvato a paragrafi con i 3 hashtag; «Pubblicazione: lun, 7 dic - 09:00» confermato nei post programmati. Primo commento con il link: controllo del mattino del 7/12 dopo le 9. |
+| Gio 10/12, 9:00 | Il venerdì, un minuto (video, versione completa 27 s), per le società strutturate | reel/reel-venerdi.mp4 | — | — | **Programmato il 6/12** da Claude (Claude in Chrome, pagina Clepsi, OK di Stefano «vai»): video caricato, testo approvato a paragrafi con i 3 hashtag; «Pubblicazione: gio, 10 dic - 09:00» confermato nei post programmati. Primo commento con il link: controllo del mattino del 10/12 dopo le 9. |
 
 Primo commento di entrambi, come Clepsi subito dopo l'uscita (controllo del mattino): "Prova l'app gratis: www.clepsi.it/installa".
 
