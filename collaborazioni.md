@@ -73,6 +73,7 @@ Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 | @esterrivaingegnere | Seguito dal 18/11, ha risposto due volte sotto il post sui VOC («indichiamo lo specifico prodotto», poi 🔥); 24K follower, OK di Stefano | il post sui VOC e i materiali nascosti, a proposito del capitolato | 29/11 (OK di Stefano; verificato, una volta sola) | |
 | @xzlabarchitettura | Seguito dal 27/10, nostri commenti il 3/11 e il 13/11, like al nostro commento sulla formazione Rockfon il 30/11 | il post sulla formazione interna con Rockfon e l'acustica | 30/11 (OK di Stefano; verificato, una volta sola) | |
 | @duelinee_architettura | Seguita dal 27/11, ha risposto il 2/12 al nostro commento del 1/12 («organizzazione e Google calendar»), like | il post sul mese di cambiamenti e cantieri che partono | 3/12 mattina (OK di Stefano; verificato, una volta sola) | |
+| @cn10architetti | Seguito dal 7/11, like a due nostri commenti il 7/12, nostro commento del 7/12 su CASA RZ | il corridoio come elemento generatore, con la betulla e la volta | 7/12 sera (OK di Stefano; verificato, una volta sola) | |
 | Dopo l'autopsia: @arch_danilo_carella, @robertaplumari_architetto | Collaborazione in corso | i numeri della loro commessa | | |
 
 ## Obiettivi · studi della rubrica Archi&Interiors (22/11, proposta di Stefano)
@@ -347,7 +348,7 @@ Lettura del 2/12 (Bergamo, carosello DfXOWTcDaNU, 9 profili taggati; follower al
 | Bergamo | @okam_studio | 2,0K | A | OKAMstudio, 389 post |
 | Bergamo | @studiocapitanioarchitetti | 1,5K | A | 319 post |
 | Bergamo | @de8_architetti | 1,3K | A | 115 post, segue 23 |
-| Bergamo | @cn10architetti | 13K | B | 544 post |
+| Bergamo | @cn10architetti | 13K | B | 544 post · commentato il 7/12 (CASA RZ, DgnZYyUn4A6), DM prova app il 7/12 |
 
 Scartati il 2/12: @officina_magisafi (24K, struttura probabilmente grande). Letta Bergamo (2/12). Prossimo lotto: Padova.
 
