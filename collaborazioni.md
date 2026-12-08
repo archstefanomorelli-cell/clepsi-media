@@ -58,7 +58,7 @@ Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 | @dejanafiamma | Walter (@walterdejana) ha risposto sotto Casa Diagonale e messo like a 3 nostri commenti | il sand-casting della Sala dei Giganti e le prove fino al modello 1:1 | 10/11 (OK di Stefano; verificato, una volta sola) | |
 | @icona_architetti_associati | Like ai nostri commenti (corridoio di 25 m), anche il 9/11 | il corridoio di 25 metri "stanza srotolata" | 10/11 (OK di Stefano; verificato, una volta sola) | |
 | @alessiapaulliarchitetto | Ha risposto 3 volte, like ai commenti | i bonus edilizi 2027 | 10/11 (OK di Stefano, al "tu"; verificato, una volta sola) | 10/11 solo messaggio automatico di benvenuto · 5/12 proposta l'autopsia (vedi riga fascia B) |
-| @studiocrp | Ci segue dall'11/11 (follow reciproco, nessun commento scambiato: contatto tiepido, approvato da Stefano su sua richiesta di scrivere ai nuovi follower) | il cantiere di Mozzo, dalla demolizione della villa del '64 alla nuova costruzione | 11/11 (OK di Stefano; verificato, una volta sola) | |
+| @studiocrp | Ci segue dall'11/11 (follow reciproco, nessun commento scambiato: contatto tiepido, approvato da Stefano su sua richiesta di scrivere ai nuovi follower) | il cantiere di Mozzo, dalla demolizione della villa del '64 alla nuova costruzione | 11/11 (OK di Stefano; verificato, una volta sola) | 7/12 like al nostro commento sul rifacimento del tetto; 8/12 messaggio di partecipazione (dialogo) |
 | @matteo_pozza_architetto | Ha risposto sotto "Tre showroom, tre cucine", like ai nostri commenti (messaggio di collaborazione del 5/11 senza risposta) | il reel dei tre showroom e delle tre cucine | 13/11 (OK di Stefano, al "tu"; verificato, una volta sola) | |
 | @pilar.architetti | Ha risposto il 7/11 sotto lo showroom Rossella Creazioni | lo showroom Rossella Creazioni | 13/11 (OK di Stefano; verificato, una volta sola) | |
 | @gb_progetti | Ci ha menzionato e ha risposto due volte (solai, fessure dopo la ristrutturazione) | i post sui solai e sulle fessure | 18/11 (OK di Stefano, al "tu"; verificato, una volta sola) | 18/11 sera: lavora da solo, "non posso esservi d'aiuto", forse più avanti potrà consigliarci · risposto (OK di Stefano) che Clepsi funziona anche per chi lavora da solo, link a /installa senza insistere; inviato una volta |
@@ -73,7 +73,7 @@ Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 | @esterrivaingegnere | Seguito dal 18/11, ha risposto due volte sotto il post sui VOC («indichiamo lo specifico prodotto», poi 🔥); 24K follower, OK di Stefano | il post sui VOC e i materiali nascosti, a proposito del capitolato | 29/11 (OK di Stefano; verificato, una volta sola) | |
 | @xzlabarchitettura | Seguito dal 27/10, nostri commenti il 3/11 e il 13/11, like al nostro commento sulla formazione Rockfon il 30/11 | il post sulla formazione interna con Rockfon e l'acustica | 30/11 (OK di Stefano; verificato, una volta sola) | |
 | @duelinee_architettura | Seguita dal 27/11, ha risposto il 2/12 al nostro commento del 1/12 («organizzazione e Google calendar»), like | il post sul mese di cambiamenti e cantieri che partono | 3/12 mattina (OK di Stefano; verificato, una volta sola) | |
-| @cn10architetti | Seguito dal 7/11, like a due nostri commenti il 7/12, nostro commento del 7/12 su CASA RZ | il corridoio come elemento generatore, con la betulla e la volta | 7/12 sera (OK di Stefano; verificato, una volta sola) | |
+| @cn10architetti | Seguito dal 7/11, like a due nostri commenti il 7/12, nostro commento del 7/12 su CASA RZ | il corridoio come elemento generatore, con la betulla e la volta | 7/12 sera (OK di Stefano; verificato, una volta sola) | 7/12 19:51 risponde al nostro commento su CASA RZ («molto molto..»; risposta nel thread dal telefono di Stefano); 8/12 nessuna risposta al DM |
 | Dopo l'autopsia: @arch_danilo_carella, @robertaplumari_architetto | Collaborazione in corso | i numeri della loro commessa | | |
 
 ## Obiettivi · studi della rubrica Archi&Interiors (22/11, proposta di Stefano)
@@ -373,7 +373,7 @@ Lettura del 4/12 (Brescia, carosello DfzlE_0jWf0, 9 profili taggati; follower al
 | Città | Profilo | Follower | Fascia | Note |
 |---|---|---|---|---|
 | Brescia | @quarzo.studio | 5,2K | A | Quarzo, bioarchitettura e ristrutturazioni, 455 post, ultimo 3/12; seguito 4/12 |
-| Brescia | @giuliadeappolonia | 4,7K | A | GDA officina di architettura, 274 post, ultimo 2/12; seguito 4/12 |
+| Brescia | @giuliadeappolonia | 4,7K | A | GDA officina di architettura, 274 post, ultimo 2/12; seguito 4/12; 8/12 messaggio di partecipazione sulla menzione IN/ARCHITETTURA (dialogo) |
 | Brescia | @gsa_architetti | 1,9K | A | Gianfranco Sangalli Architetti, 148 post |
 | Brescia | @studio_d73 | 1,8K | A | 264 post |
 | Brescia | @cadeoarchitettura | 1,6K | A | CADEOarchitettura, 135 post |
@@ -410,7 +410,7 @@ Come si interagisce, sempre come pagina Clepsi (deciso con Stefano il 28/11): il
 
 | Società | Città | Pagina LinkedIn | Pagina |
 |---|---|---|---|
-| CED Ingegneria | Gorle (BG) | linkedin.com/company/ced-ingegneria-s-r-l- | attiva |
+| CED Ingegneria | Gorle (BG) | linkedin.com/company/ced-ingegneria-s-r-l- | attiva; commentata come Clepsi l'8/12 (PGT Oltre il Colle) |
 | Architecna Engineering | Firenze | linkedin.com/company/architecna-engineering | attiva · commentata il 2/12 sera, con like |
 | EngUp Engineering | Cesano Maderno (MB) | linkedin.com/company/engup | attiva |
 | SINPRO · Rete di ingegneria | Vigonovo (VE) | linkedin.com/company/sinproretedingegneria | attiva |
