@@ -263,6 +263,14 @@ Reel tipografico come l'intestazione della home: fondo nero, "NIENTE" bianco fer
 - **Dal 12/11 sera (deciso da Stefano): tutti i reel con "Aura" di cloud cover, pubblicati in automatico.** Stefano ha collegato @clepsi.official alla pagina Facebook e ricollegato Instagram in Metricool passando da Facebook (nel brand risultano collegati Facebook 1439871045879673 e Instagram clepsi.official): ora il catalogo audio risponde. Su Metricool: `instagramData.audioConfiguration = {"audioId": "1369509361952542", "audioVolume": 40, "videoVolume": 100}` (brano di 77 s, basta per tutti i reel) e `autoPublish: true`. Impostato su tutti i reel programmati dal 13 al 27/11 (anche Niente 2 e 3). Le storie restano senza musica. Su Metricool la pagina Facebook resta collegata solo per questo: i post hanno come destinazione solo Instagram.
 - Se il catalogo torna a dare errore 403: controllare che nel brand ci siano ancora sia Facebook sia Instagram e che l'account sia aziendale (non creator).
 
+## Reel: video veri, non demo dell'app (9/12, deciso con Stefano)
+Dati Metricool 24/10–7/12: i reel con scene vere (tennis 56 visualizzazioni, «piccola modifica» 45, aperitivo 32, cena 25) fanno in media circa 40 visualizzazioni; gli 11 reel con l'app sullo schermo circa 20, in calo (12 il 2/12, 10 il 4/12). Numeri piccoli e le scene erano dei primi giorni, ma la differenza è doppia e costante.
+- Dalla settimana del 14/12 i reel del feed sono scene vere (studio, cantiere, sera, cliente), girate con Kling come le serate: niente volti, solo mani e oggetti, camera ferma. Gancio al fotogramma zero e struttura in sospeso restano.
+- L'app compare solo negli ultimi 2-3 secondi, come risposta alla scena (i due tap o una schermata), mai come protagonista.
+- Le demo dell'app escono dal feed: storie, pagina del sito, messaggi a chi chiede, studi del percorso. I reel dell'app già fatti si usano lì.
+- Finché non ci sono clip nuove si usano quelle libere: serata 4 divano, racconto sabbia e orologio.
+- Le idee di scene e i prompt Kling stanno in `reel/scene-kling.md` (quando Stefano sceglie quali girare).
+
 ## Regole dei reel (30/10, dai dati della prima settimana)
 - **Hashtag (12/11, deciso da Stefano):** nei reel al massimo 5 hashtag. Tolto il sesto dai reel già programmati.
 - I primi reel: 7–8 persone su 10 scorrono via prima dei 3 secondi; chi resta ne guarda circa metà. Il problema è il primo secondo.

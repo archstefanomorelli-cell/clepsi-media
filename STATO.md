@@ -76,6 +76,9 @@ Dal 19/11 i controlli hanno smesso di proporre autopsie e messaggi di dialogo: q
 - Messaggi di partecipazione: 2-3 al giorno, non di vendita: risposta a una storia di uno studio seguito (un progetto, un cantiere, un premio), complimenti precisi con una domanda vera su un progetto, un grazie a chi ha messo più like ai nostri post. Clepsi non si nomina e niente link; servono ad aprire una conversazione da cui poi può nascere l'autopsia o la prova dell'app.
 - Ogni proposta di questa sezione esce solo dopo l'OK di Stefano, come il resto del pacchetto, e si registra nel registro del mese con "(dialogo)".
 
+## Reel (deciso con Stefano il 9/12)
+Dalla settimana del 14/12 i reel del feed sono scene vere girate con Kling (circa il doppio delle visualizzazioni delle demo); l'app solo negli ultimi 2-3 secondi; le demo dell'app vanno in storie, sito e messaggi. Dettagli in PIANO.md, sezione "Reel: video veri, non demo dell'app".
+
 ## Percorso con tre studi riconosciuti (deciso con Stefano il 5/12)
 Doc: https://claude.ai/artifact/9xhcSj4dSPceWq5V2UaaFu (riassunto nel progetto: claude/percorso-studi-riconosciuti.md). Nomi A confermati da Stefano: Beatrice Manzoni (SDA Bocconi), Bricolo Falsarella (Verona), TAMassociati (Venezia), ifdesign (Milano, IG @ifdesign.if), C+S Architects (Treviso). Fase zero: per 4-6 settimane contatto senza parlare di Clepsi, poi la proposta del setup fatto da noi.
 - Ascolto dalla settimana dell'8/12. Il lunedì mattina il pacchetto ha una voce "Ascolto nomi A": per ogni nome A con un post nuovo (LinkedIn della persona o dello studio, Instagram), un commento scritto su misura su un progetto o un'idea precisa. Al massimo uno a settimana per nome; se non c'è niente di nuovo si scrive "nulla di nuovo".
