@@ -120,13 +120,13 @@ Didascalia ven 18/12:
 > #varianti #architetti #studiodiarchitettura #gestionecommesse #ingegneri
 Dati al 10/12: reel senza condivisioni né commenti; «Pensavo ci guadagnassimo» 23 visualizzazioni, 6,8/15,8 s (43%, 31% oltre 3 s); «Ti sei dimenticato ieri?» 12, 8,2/25 s (33%); «Tre passi» 10, 5,1/17 s (30%). Caroselli: «Il conto di fine anno» 22, «Piccola modifica» 14 visualizzazioni, 0 salvataggi. Domanda del 9/12: 0 risposte; nessun DM AUTOPSIA. Parcelle: 7 dal 3/12 (69 in tutto, 1 aperta in app). Studi veri 7 con 11 persone (uno nuovo l'8/12); 2 con risposte negli ultimi 7 giorni, 1 (Officina Abitare) in almeno 5 giorni da oltre una settimana. Instagram 28 follower; LinkedIn 12. Facebook: nessun reel arrivato.
 
-LinkedIn settimana 14–20/12 (testi approvati da Stefano il 10/12). **Da programmare**: il 10/12 la sessione del piano non aveva Claude in Chrome; basta scrivere «programma i post LinkedIn» nella chat principale di Clepsi.
+LinkedIn settimana 14–20/12 (testi approvati da Stefano il 10/12). **Programmati il 10/12 sera** (OK di Stefano «programma anche i post di linkedin futuri»), come pagina Clepsi, confermati una volta ciascuno nei post programmati.
 
 | Quando | Post | File | Titolo documento | Pagine da taggare | Stato |
 |---|---|---|---|---|---|
-| Lun 14/12, 9:00 | Quanto costa una giornata del tuo studio (PDF, le 5 tavole del carosello) | linkedin/clepsi-costo-giornata.pdf | Quanto costa una giornata del tuo studio: la tabella (52 caratteri) | — | da programmare |
+| Lun 14/12, 9:00 | Quanto costa una giornata del tuo studio (PDF, le 5 tavole del carosello) | linkedin/clepsi-costo-giornata.pdf | Quanto costa una giornata del tuo studio: la tabella (52 caratteri) | — | **Programmato il 10/12** (Claude in Chrome, Browser 1): «Pubblicazione: lun, 14 dic - 09:00», PDF di 5 pagine, testo approvato a paragrafi con i 3 hashtag |
 | Mer 16/12, 9:00 | Letture di studio n. 1, articolo (lo pubblica Stefano) | letture-di-studio/01-manzoni/articolo.md | — | — | Stefano |
-| Gio 17/12, 9:00 | Sondaggio nativo, 7 giorni (società strutturate) | — | — | — | da programmare |
+| Gio 17/12, 9:00 | Sondaggio nativo, 7 giorni (società strutturate) | — | — | — | **Programmato il 10/12** (browser integrato): «Pubblicazione: gio, 17 dic - 09:00», domanda e 4 opzioni come sotto, durata 1 settimana |
 
 Primo commento dei due post, come Clepsi subito dopo l'uscita (controllo del mattino): "Prova l'app gratis: www.clepsi.it/installa".
 

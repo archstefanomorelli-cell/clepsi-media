@@ -23,7 +23,7 @@ Pubblico più ampio ma fatto soprattutto di committenti: l'autopsia va proposta 
 
 | Profilo | Follower | Di cosa parla | Contattato | Risposta |
 |---|---|---|---|---|
-| @gici_arch | 13K | Giorgia Congiu, architetta di interni, racconta il suo lavoro | 31/10 (DM fascia B, tema: errori di chi ristruttura, il portico "lo fanno tutti") | 31/10 risposta automatica ManyChat con la sua guida PDF; attendere risposta vera |
+| @gici_arch | 13K | Giorgia Congiu, architetta di interni, racconta il suo lavoro | 31/10 (DM fascia B, tema: errori di chi ristruttura, il portico "lo fanno tutti") | 31/10 risposta automatica ManyChat con la sua guida PDF; attendere risposta vera. 10/12: ha risposto al nostro commento sul suo albero di Natale («non pesa, serve 😊»); risposta nel thread dal telefono di Stefano (testo nel registro del 10/12 sera) |
 | @lucia_guarinoarchitetto | 13K | Architetto e interior designer, rapporto con i clienti ("l'architetto tra i piedi") | 31/10 (DM fascia B, tema: cosa c'è dietro una planimetria) | 6/11: il profilo dà "Pagina non trovata" (nome cambiato o account chiuso) |
 | @architetto_elisa_nicoletti | 9K | Ristrutturazioni chiavi in mano, racconta il mestiere e il cantiere | | |
 | @lorena.calo.architetto | 5K | Ristrutturazioni a Taranto, l'ordine delle decisioni di progetto | 2/11 (DM fascia B) | 2/11 e 3/11: declina due volte (mancano dati e tempo; progetti in corso). Chiuso cordiali il 3/11, non insistere |
