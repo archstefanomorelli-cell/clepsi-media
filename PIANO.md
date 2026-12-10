@@ -96,6 +96,56 @@ Testo gio 10/12 (video):
 
 Newsletter "Il conto" n. 1: stato da confermare con Stefano (chiesto il 3 e il 5/12); se non è uscita, esce questa settimana con il testo della settimana 30/11–6/12.
 
+## Settimana 14–20/12 · piano del 10/12 (OK di Stefano il 10/12: «ok») · periodo 2
+Non è settimana di collaborazione: i numeri di @robertaplumari_architetto non sono arrivati entro il 9/12 (autopsia a gennaio). Prossimo martedì da collaborazione 29/12, in mezzo alle feste: proposto di saltarlo e puntare al 12/1 (bozza per @officinaabitare nel piano del 10/12, da mandare da Stefano). Primi reel di scena (PIANO, "Reel: video veri, non demo dell'app"). Formato cambiato per Il conto (non il tema): tabella già in copertina. File in `settimana-8/`, `reel/`, `copertine/`, `linkedin/`; tavole da `strumenti/tavole_costo_giornata.py` (sorgenti `grafiche/costo-giornata-*.dc.html`, `grafiche/domanda-costo-giornata.dc.html`); media su Metricool dal commit 5dfd904 (tavole) e 61f382c (reel).
+
+| Quando | Pilastro · fase | Contenuto | Tipo | Metricool | IA |
+|---|---|---|---|---|---|
+| Lun 14/12, 19:00 | È proprio così · 1 | Reel di scena 1 «Passo un attimo in cantiere» (`reel/scena-1-cantiere.mp4`, 17,7 s, copertina `copertine/scena-1-cantiere.jpg`, script `strumenti/reel_scena.py scena-1-cantiere`). 0–1,6 s gancio; 1,6–7,6 s auto al tramonto, orologio 18:30 → 20:15 («passo un attimo» · «due parole» con l'impresa · ancora qui); 7,6–10,2 s «Mezza giornata. Su quale commessa?»; 10,2–15,7 s i due tap delle 19; 15,7–17,7 s chiusura, loop | reel normale, Aura | 462850176 | sì |
+| Mar 15/12, 13:00 | Il conto · 2 | Carosello crema «Quanto costa una giornata del tuo studio», documento n. 4 (`settimana-8/01…05-costo-giornata-*.jpg`): tabella RAL → giornata/mezza (20.000 → 160/80 € … 40.000 → 291/146 €; ipotesi RAL × 1,38 + 6.000 € di spese, 210 giornate), come si conta (226 €), titolare 219 · dipendente 226 · collaboratrice 143 · media 196 € (esempio del sito), 10.000 € coprono 51 giornate, «Salva la tabella» | carosello 5, automatico | 462850213 | no |
+| Mer 16/12, 13:00 | Letture di studio | Letture di studio n. 1 (Manzoni), pubblicata a mano da Stefano (fuori da Metricool) | carosello 7, a mano | — | no |
+| Mer 16/12, 19:00 | Il tuo numero · 3 | Tavola lime «Quanto ti costa una giornata di lavoro?» A lo so all'euro · B a spanne · C non l'ho mai calcolato (`settimana-8/06-domanda-costo-giornata.jpg`) | post singolo, automatico | 462850241 | no |
+| Ven 18/12, 19:00 | Due tap · 4 | Reel di scena 2 «Una modifica veloce» (clip Kling da Stefano, prompt in `reel/scene-kling.md` n. 2): 0–1,6 s «Venerdì, 22:47. «Una modifica veloce.»»; 1,6–8 s matita sul lucido, telefono che si illumina, sere che salgono (lunedì · mercoledì · venerdì sera); 8–10,6 s «Tre sere. 480 € che nessuno fattura.» (esempio 3 mezze giornate a 320 €); 10,6–13,5 s app vera, varianti segnate il venerdì (pezzo di reel-venerdi); chiusura, loop. Didascalia approvata nel piano del 10/12 (chiusura «Prova l'app: link in bio.», #varianti #architetti #studiodiarchitettura #gestionecommesse #ingegneri). **Da montare e programmare quando arriva la clip** | reel normale, Aura | da programmare | sì |
+
+Conteggio Metricool al 10/12: dicembre 10 non in bozza (1, 2, 4, 7, 8, 9, 11, 14, 15, 16/12); con il reel del 18/12 saranno 11, ne restano 7 sotto il tetto di 18.
+Reel da condividere in storia dal telefono la sera stessa: 14/12, 18/12.
+Video Kling: scena 2 (per il 18/12); se possibile anche 5 e 4 per la settimana del 21/12.
+Didascalia ven 18/12:
+> Varianti non fatturate nello studio di architettura: «una modifica veloce».
+> Venerdì, 22:47. È la terza sera sulla stessa «piccola modifica». Tre mezze giornate, a 320 € di costo a giornata, fanno 480 €. In fattura: zero.
+> In Clepsi il venerdì chi segue la commessa segna le varianti con un tocco, e il riepilogo per il cliente è pronto da copiare.
+> Le tue «modifiche veloci», quante sere durano? Scrivilo qui sotto.
+> Esempio con tempi tipici; app vera, studio di esempio.
+> Prova l'app: link in bio.
+> #varianti #architetti #studiodiarchitettura #gestionecommesse #ingegneri
+Dati al 10/12: reel senza condivisioni né commenti; «Pensavo ci guadagnassimo» 23 visualizzazioni, 6,8/15,8 s (43%, 31% oltre 3 s); «Ti sei dimenticato ieri?» 12, 8,2/25 s (33%); «Tre passi» 10, 5,1/17 s (30%). Caroselli: «Il conto di fine anno» 22, «Piccola modifica» 14 visualizzazioni, 0 salvataggi. Domanda del 9/12: 0 risposte; nessun DM AUTOPSIA. Parcelle: 7 dal 3/12 (69 in tutto, 1 aperta in app). Studi veri 7 con 11 persone (uno nuovo l'8/12); 2 con risposte negli ultimi 7 giorni, 1 (Officina Abitare) in almeno 5 giorni da oltre una settimana. Instagram 28 follower; LinkedIn 12. Facebook: nessun reel arrivato.
+
+LinkedIn settimana 14–20/12 (testi approvati da Stefano il 10/12). **Da programmare**: il 10/12 la sessione del piano non aveva Claude in Chrome; basta scrivere «programma i post LinkedIn» nella chat principale di Clepsi.
+
+| Quando | Post | File | Titolo documento | Pagine da taggare | Stato |
+|---|---|---|---|---|---|
+| Lun 14/12, 9:00 | Quanto costa una giornata del tuo studio (PDF, le 5 tavole del carosello) | linkedin/clepsi-costo-giornata.pdf | Quanto costa una giornata del tuo studio: la tabella (52 caratteri) | — | da programmare |
+| Mer 16/12, 9:00 | Letture di studio n. 1, articolo (lo pubblica Stefano) | letture-di-studio/01-manzoni/articolo.md | — | — | Stefano |
+| Gio 17/12, 9:00 | Sondaggio nativo, 7 giorni (società strutturate) | — | — | — | da programmare |
+
+Primo commento dei due post, come Clepsi subito dopo l'uscita (controllo del mattino): "Prova l'app gratis: www.clepsi.it/installa".
+
+Testo lun 14/12 (PDF):
+> Prima dei preventivi 2027 serve un numero che pochi studi conoscono: quanto costa una giornata di lavoro.
+> Non è lo stipendio diviso 365. Una RAL da 30.000 € allo studio costa circa 41.400 € tra contributi, TFR e INAIL (coefficiente 1,38, una stima da verificare con il consulente). Con la quota di affitto, software e commercialista, 6.000 € a persona nell'esempio, divisa per 210 giornate l'anno, fanno 226 € a giornata.
+> Nel documento la tabella da 20.000 a 40.000 € di RAL, il conto per titolari e collaboratori a partita IVA, e perché una commessa che rende meno di questo numero è in perdita anche quando il fatturato cresce.
+> Il link per provare l'app è nel primo commento.
+> #architetti #ingegneri #gestionestudio
+
+Testo gio 17/12 (sondaggio):
+> Quando su una commessa lavorano quattro o cinque persone, il margine dipende da una cosa che di solito nessuno scrive: a che punto sono le fasi.
+> Le giornate si possono contare. Ma senza sapere quanto manca alla fine del definitivo o dell'esecutivo, il conto arriva solo alla consegna, quando non si può più correggere.
+> Il link per provare l'app è nel primo commento.
+> #ingegneria #gestionecommesse #architetti
+Domanda: «Nelle vostre commesse con più persone, chi sa a che punto sono le fasi?» Opzioni: «Il capo commessa» · «Il titolare, a sensazione» · «Un gestionale aggiornato» · «Lo scopriamo alla consegna». Durata 7 giorni.
+
+Newsletter "Il conto" n. 1: stato chiesto di nuovo a Stefano il 10/12; se non è uscita, esce questa settimana (testo nella settimana 30/11–6/12).
+
 ## Collaborazioni come uscita fissa (14/11, deciso con Stefano)
 Il carosello Collab con @arch_danilo_carella (14/11, Dft8ipen4R0), condiviso da Danilo, ha superato le 400 visualizzazioni in 12 ore, contro le 12-15 dei nostri reel: arriva ai follower di un architetto, cioè al pubblico giusto, e su Metricool conta come un solo post. Quindi:
 - **Una collaborazione ogni due settimane, il martedì alle 13** al posto del carosello crema (pilastro "Il conto", fase 2): l'autopsia di una commessa chiusa di un collega, in giornate, pubblicata come post Collab. Rientra nei 18 post del mese.
@@ -205,7 +255,7 @@ Newsletter "Il conto" n. 1 (dicembre), titolo «Quante giornate ci sono dentro 8
 > Hai una commessa chiusa di cui vuoi conoscere il numero? Scrivici: l'autopsia la facciamo gratis e i dati restano tuoi. Per provare l'app: www.clepsi.it/installa
 Bozza per Stefano (non inviata) a @arch_danilo_carella: «Ciao Danilo! Il post su LinkedIn è andato bene: possiamo citare la tua autopsia anche nella prima newsletter della pagina, con il tuo nome? Se preferisci di no, nessun problema.» Senza il suo OK la sezione "autopsia del mese" usa Uffici Lambrate (dati di esempio).
 
-## Reel disponibili (in `reel/`; usati il 7 e l'11/12: reel-guadagnassimo, reel-venerdi-tocco)
+## Reel disponibili (in `reel/`; usati il 7 e l'11/12: reel-guadagnassimo, reel-venerdi-tocco; il 14/12 scena-1-cantiere)
 - Serate (14 s): aperitivo, tennis, cena, divano. In alto giorno/ora e situazione, scena con la schermata di Clepsi, dissolvenza, tabella della settimana che si riempie, dissolvenza, chiusura "Ogni sera / due tap." + logo + Clepsi + clepsi.it. Niente scritte veloci in apertura (tolte su richiesta).
 - Racconto (9 s): meridiana, strappo, porta, sabbia, orologio, tavole. In alto un caso concreto fisso fino alla chiusura; in basso latino (Seneca, Lettere a Lucilio I) + italiano. Stessa chiusura.
 - Già usati o programmati: serata 1 (24/10), racconto 1 (27/10), racconto 2 strappo (28/10 sera, pubblicato a mano da Stefano come reel normale), serata 2 tennis (30/10 sera, pubblicato da Stefano come reel normale con copertina), serata 3 cena (spostata a sab 7/11 11:00, reel normale con notifica, id 412416803). Da usare: serata 4, racconto 3–6.
@@ -235,7 +285,8 @@ Reel tipografico come l'intestazione della home: fondo nero, "NIENTE" bianco fer
 - **Dal 22/11 (deciso con Stefano): fonte principale dei follow e dei commenti sono gli studi della rubrica Archi&Interiors** (sezione "Obiettivi" di collaborazioni.md, prima la fascia A), con lo stesso percorso di Officina Abitare: follow, 1-2 commenti veri, poi il messaggio di prova dell'app quando rispondono. Il controllo del mattino legge anche una città nuova al giorno (massimo 30 profili). Tetto: sotto 150 seguiti finché non si superano 100 follower; a 150 si chiede a Stefano.
 - Fonte dei follow (deciso il 2/11): dopo collaborazioni e chi interagisce con noi, il pubblico dei software per studi: chi commenta o mette like a @accasoftware (9K, italiano), @wethod.app (2K, italiano, solo studi tecnici) e @monographhq (18K, USA: solo italiani). Prima chi commenta, poi poche decine di follower al giorno. Mai commentare sotto i loro post.
 
-## Cosa dice il sito (controllato il 5/12) · i contenuti devono restare allineati
+## Cosa dice il sito (controllato il 10/12) · i contenuti devono restare allineati
+- **10/12:** nessun cambio di sostanza; il 6/12 tolta dalla home una riga ripetuta «Gratis, senza carta.» (restano «Oggi è gratis.» e «Senza carta e senza limiti»). Pagina /costo-giornata-studio: esempio titolare 219 €, dipendente 226 € (RAL 30.000 × 1,38 + 6.000 € di spese ÷ 210), collaboratrice 143 €, media 196 € (usati nel documento n. 4).
 - **Cambi visti il 2/12 e il 5/12 (rispetto al 26/11):** tolti dal sito i prezzi e l'offerta "I primi 100 studi pagano la metà il primo anno". Ora: «Gratis, senza carta.»; «Senza carta e senza limiti: tutto il team, tutte le commesse.»; «Adesso Clepsi è gratis, senza carta, con tutte le funzioni. Prima che arrivi un abbonamento lo diciamo per tempo a ogni studio.» (anche su /installa: «Per ora è gratis, con tutte le funzioni.»). Il 5/12 solo il piè di pagina (titolare, indirizzo, email) e la pagina Termini. Nei social niente prezzi né offerte; si può dire «gratis, con tutte le funzioni».
 - **Cambi visti il 26/11 (rispetto al 19/11):** pagina nuova /chi-siamo (25/11): «Nasce dentro uno studio di architettura», «Così abbiamo costruito lo strumento che ci mancava: una domanda la sera, due tap, e ogni mattina la previsione»; i calcolatori seguono il D.M. 17/06/2016 e l'allegato I.13 del Codice dei contratti, «Ultima verifica: 25 novembre 2026» (nel piè di pagina "Chi siamo" e la partita IVA; nei post il fondatore non compare comunque). /funzioni/senza-timesheet: «Divisione avanzata», una mezza giornata divisa a quarti (¾ su una commessa, ¼ sull'altra), «Niente ore, solo quarti di mattina»; «Assente» (o «Attività di studio») anche insieme a una commessa nella stessa mezza giornata (/funzioni/settimana-studio). /installa: «È gratis, senza carta: crei lo studio dal computer, e la sera la domanda arriva sul telefono» (tolto "su iPhone e Android"). In home un link "Il gestionale per studi di architettura, in una pagina"; nella pagina Margine i link a "Quanto costa una giornata del tuo studio" e "Parti dalla parcella".
 - **Cambi visti il 19/11 (rispetto al 7/11):** menu "Funzioni" con sei pagine (/funzioni/previsione-margine-commessa "Margine", /funzioni/budget-commessa-giornate "Budget", /funzioni/varianti-commessa "Varianti", /funzioni/settimana-studio "Settimana", /funzioni/bilancio-commessa "Bilancio", /funzioni/senza-timesheet "Zero timesheet") e "Risorse" (Calcola la parcella, Costo della giornata). Clepsi si usa **anche dal computer** per chi amministra lo studio o segue una commessa (app.clepsi.it nel browser); la domanda della sera arriva sul telefono (tolto "Per ora Clepsi funziona solo sul telefono"). "Puoi iniziare da solo e invitare il team quando ti ha convinto." "Stasera la prima domanda. Tra una settimana, la prima previsione." Home: sezione "Succede in ogni studio" con «Passo un attimo in cantiere» (mezza giornata su nessuna commessa), «È solo una piccola modifica» (tre mezze giornate, fatturate zero), «Pensavo ci guadagnassimo» (34 giornate, ne avevi previste 27); "Il timesheet negli studi non ha mai funzionato… Si compila il venerdì, a memoria… tre ore o tre ore e venti"; "Perché fidarti: Nata in uno studio di architettura, usata ogni sera". /installa: titolo SEO senza "community", video "Lo studio pronto in tre passi" ("In due minuti"), lo studio si crea anche partendo da una parcella calcolata sul sito; FAQ "Sulla beta". Prezzi visibili in home (nei post non si usano).
