@@ -39,7 +39,7 @@ fonti:
   - { testo: "CNAPPC, «Pari opportunità tra presente e futuro» (2025)", url: "https://www.awn.it/attachments/article/10023/CNAPPC_Pari-opportunita-tra-presente-e-futuro_rapporto-di-ricerca_1.pdf" }
   - { testo: "Inarcassa in Cifre 2025", url: "https://www.inarcassa.it/sites/default/files/legacy/documents/2025-06/Inarcassa_in_Cifre_2025.pdf" }
   - { testo: "Fondazione Inarcassa, Ref Ricerche e Cbesu, ripreso nella rassegna CNI (anno d'imposta 2023)", url: "https://www.cni.it/images/Rassegna_stampa/2026/MI32TT.pdf" }
-prossima: { data: "2027-01-13", tema: "La professione, raccontata da chi la insegna." }
+prossima: { data: "2027-01-13", tema: "Difendere i margini: progettare lo studio, non solo gli edifici." }
 ---
 
 Nel 2011 Rem Koolhaas aprì un intervento in Bocconi, davanti a circa ottocento architetti, con una slide bianca: la parola «management», barrata da una croce rossa. L'episodio lo raccontavano Leonardo Caporarello e Beatrice Manzoni, docenti della SDA Bocconi, in un articolo di quello stesso anno.
