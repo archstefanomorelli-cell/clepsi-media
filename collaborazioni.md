@@ -70,7 +70,7 @@ Messaggio tipo (personalizzare la prima riga; rivisto con Stefano il 6/11):
 | @studio_napoli_ingegneria | Seguito dal 30/10, ha risposto il 24/11 al nostro commento (Autorizzazione Unica con la ZES), noi il 25/11 | il post sull'opificio di Atena Lucana e l'Autorizzazione Unica ottenuta con la ZES | 27/11 (OK di Stefano; verificato, una volta sola) | 3/12 11:35 ha risposto al nostro commento del 2/12 su DgPoVQjiX2W (varianti significative: compenso concordato a parte); risposta proposta a Stefano per il telefono · 4/12 proposta l'autopsia (OK di Stefano, dialogo); verificato, una volta sola |
 | @midearchitetti | Ha risposto «Assolutamente si!» al nostro commento sul portico (19/11), nostra risposta 26/11 sera, like il 27/11; 38K follower, proposta voluta da Stefano | il reel della 245_House lungo il Graticolato romano, a proposito del portico | 27/11 (OK di Stefano; verificato, una volta sola) | |
 | @vulcanicaarchitettura | Seguito dal 25/11, ha risposto al nostro commento sul concorso di Harbin («i tempi lunghi italiani sono insuperabili»), like alla nostra risposta | il post sulla scala per il concorso di Harbin e i tempi lunghi tra enti e committenza | 28/11 (OK di Stefano; verificato, una volta sola) | |
-| @esterrivaingegnere | Seguito dal 18/11, ha risposto due volte sotto il post sui VOC («indichiamo lo specifico prodotto», poi 🔥); 24K follower, OK di Stefano | il post sui VOC e i materiali nascosti, a proposito del capitolato | 29/11 (OK di Stefano; verificato, una volta sola) | |
+| @esterrivaingegnere | Seguito dal 18/11, ha risposto due volte sotto il post sui VOC («indichiamo lo specifico prodotto», poi 🔥); 24K follower, OK di Stefano | il post sui VOC e i materiali nascosti, a proposito del capitolato | 29/11 (OK di Stefano; verificato, una volta sola) | 11/12 sera ha risposto al nostro commento sul post della VMC («siamo noi i progettisti dell'involucro»): risposta nel thread dal telefono di Stefano (testo nel registro del 12/12 sera) |
 | @xzlabarchitettura | Seguito dal 27/10, nostri commenti il 3/11 e il 13/11, like al nostro commento sulla formazione Rockfon il 30/11 | il post sulla formazione interna con Rockfon e l'acustica | 30/11 (OK di Stefano; verificato, una volta sola) | |
 | @duelinee_architettura | Seguita dal 27/11, ha risposto il 2/12 al nostro commento del 1/12 («organizzazione e Google calendar»), like | il post sul mese di cambiamenti e cantieri che partono | 3/12 mattina (OK di Stefano; verificato, una volta sola) | |
 | @cn10architetti | Seguito dal 7/11, like a due nostri commenti il 7/12, nostro commento del 7/12 su CASA RZ | il corridoio come elemento generatore, con la betulla e la volta | 7/12 sera (OK di Stefano; verificato, una volta sola) | 7/12 19:51 risponde al nostro commento su CASA RZ («molto molto..»; risposta nel thread dal telefono di Stefano); 8/12 nessuna risposta al DM |
@@ -412,10 +412,10 @@ Come si interagisce, sempre come pagina Clepsi (deciso con Stefano il 28/11): il
 |---|---|---|---|
 | CED Ingegneria | Gorle (BG) | linkedin.com/company/ced-ingegneria-s-r-l- | attiva; commentata come Clepsi l'8/12 (PGT Oltre il Colle) |
 | Architecna Engineering | Firenze | linkedin.com/company/architecna-engineering | attiva · commentata il 2/12 sera, con like |
-| EngUp Engineering | Cesano Maderno (MB) | linkedin.com/company/engup | attiva |
+| EngUp Engineering | Cesano Maderno (MB) | linkedin.com/company/engup | attiva; commentata come Clepsi il 12/12 sera (Leader della Crescita), con like |
 | SINPRO · Rete di ingegneria | Vigonovo (VE) | linkedin.com/company/sinproretedingegneria | attiva |
 | MTS Engineering | Lecco | linkedin.com/company/mts-engineering-srl | attiva |
-| IGS | Trieste | linkedin.com/company/igs-srl | attiva |
+| IGS | Trieste | linkedin.com/company/igs-srl | attiva; commentata come Clepsi il 12/12 sera (monitoraggio in cantiere), con like |
 | eos | Milano | linkedin.com/company/eos-progettazione-civile-ambiente-sicurezza | attiva |
 | Perillo Ingegneria | Palo del Colle (BA) | linkedin.com/company/perillo-ingegneria | attiva |
 | Urti Group | Salerno | linkedin.com/company/urtigroup | attiva |
