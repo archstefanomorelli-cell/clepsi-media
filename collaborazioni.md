@@ -497,3 +497,16 @@ Aggiunti il 28/11 su richiesta di Stefano: studi di architettura con 5-15 person
 
 Il registro di follow, commenti e messaggi, i commenti LinkedIn della pagina e i commenti nei gruppi Facebook stanno in `registro/AAAA-MM.md` (un file al mese; ottobre e novembre fino al 23/11 in `registro/2026-11.md`). I controlli ne leggono solo la coda (`tail -n 150 registro/2026-11.md`) e scrivono lì le righe nuove, in fondo alla sezione giusta.
 
+
+## Partner possibili · formatori e consulenti per studi (12/12, ricerca di Claude)
+Stesso pubblico di ArchPrime ma senza un prodotto concorrente: per loro Clepsi è uno strumento da consigliare ai clienti. ArchPrime (@archprime.io) escluso: la loro piattaforma Lovarch promette "sai cosa guadagni su ogni progetto". Nessuna sponsorizzazione a pagamento: si offre valore (contenuto insieme, setup gratuito per i loro clienti, più avanti una percentuale sulle segnalazioni). Profili Instagram e LinkedIn, follower e attività recente da verificare con il browser prima di qualsiasi contatto.
+
+| Nome | Chi è | Perché | Priorità |
+|---|---|---|---|
+| Archistrategy | Società di consulenza per strutturare in modo imprenditoriale gli studi di architetti, ingegneri, geometri; podcast settimanale "Sviluppa il tuo studio di Progettazione" (31 episodi) | Parlano di studio come impresa: Clepsi è il loro "come" sul tempo e i margini. Gancio: un episodio sul margine delle commesse | A |
+| Distinctive Mark | Formazione e coaching fondati da professionisti dell'architettura; oltre 3.000 professionisti; corso con l'Ordine di Verona su fatturato, margine, niente sconti in parcella (2021) | Il loro tema è il margine. Verificare che siano ancora attivi | A |
+| Docenti del corso "Gestire uno studio professionale – controllo di gestione e pianificazione strategica" (Centoform, FSE, 28 CFP, Federazione Ordini Architetti Emilia-Romagna) | Corso gratuito per architetti sul controllo di gestione | Chi lo insegna è la voce più vicina a Clepsi; nomi da trovare sul programma del corso | A |
+| Luca Onniboni · Marketing for Architects | Dal 2016, podcast e guide in italiano su comunicazione, crescita e business per architetti; fondatore di Archiobjects | Pubblico ampio e attento al business; più marketing che gestione | B |
+| Spazioumano | Formazione "Architettura e vendita dei servizi" con l'Ordine di Bologna | Vendita dei servizi e compensi | B |
+| Marina Sciarrino | Coaching per architetti e designer | Pubblico giusto, tema più personale | C |
+| Roberto Marin · SNAP Architettura Imperfetta | Podcast su tecnologia e strumenti digitali per la professione (BIM, IA) | Recensisce strumenti: possibile prova di Clepsi | C |
