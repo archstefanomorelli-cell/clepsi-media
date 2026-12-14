@@ -101,16 +101,18 @@ Non è settimana di collaborazione: i numeri di @robertaplumari_architetto non s
 
 | Quando | Pilastro · fase | Contenuto | Tipo | Metricool | IA |
 |---|---|---|---|---|---|
-| Lun 14/12, 19:00 | È proprio così · 1 | Reel di scena 1 «Passo un attimo in cantiere» (`reel/scena-1-cantiere.mp4`, 17,7 s, copertina `copertine/scena-1-cantiere.jpg`, script `strumenti/reel_scena.py scena-1-cantiere`). 0–1,6 s gancio; 1,6–7,6 s auto al tramonto, orologio 18:30 → 20:15 («passo un attimo» · «due parole» con l'impresa · ancora qui); 7,6–10,2 s «Mezza giornata. Su quale commessa?»; 10,2–15,7 s i due tap delle 19; 15,7–17,7 s chiusura, loop | reel normale, Aura | 462850176 | sì |
+| Dom 13/12, 14:52 | Due numeri · fuori piano | Reel «Due numeri» in prima persona (`reel/reel-due-numeri.mp4`, 44 s), pubblicato a mano da Stefano: **164 visualizzazioni**, record del profilo; metà degli spettatori se ne va entro 2 s, chi supera 6–7 s resta fino alla fine; 6 s di media, 1 mi piace, 0 commenti | reel normale, Aura | a mano | no |
+| Lun 14/12, 13:56 | Due numeri · prova | Versione corta (`reel/reel-due-numeri-corto.mp4`, 25,5 s, apertura luminosa con avanti veloce, suoni del nastro) pubblicata a mano da Stefano come reel normale (il reel di prova non è disponibile per l'account): **5 visualizzazioni** in 7 ore. Stesso girato del 13/12 il giorno dopo: Instagram probabilmente lo ha trattato come ripetizione. Bozza Metricool 467299272 non usata | reel normale, Aura | a mano | sì |
+| Lun 14/12, 19:00 | È proprio così · 1 | Reel di scena 1 «Passo un attimo in cantiere» (`reel/scena-1-cantiere.mp4`, 17,7 s, copertina `copertine/scena-1-cantiere.jpg`, script `strumenti/reel_scena.py scena-1-cantiere`). 0–1,6 s gancio; 1,6–7,6 s auto al tramonto, orologio 18:30 → 20:15 («passo un attimo» · «due parole» con l'impresa · ancora qui); 7,6–10,2 s «Mezza giornata. Su quale commessa?»; 10,2–15,7 s i due tap delle 19; 15,7–17,7 s chiusura, loop | reel normale, Aura | 462850176 · **uscito** (4 visualizzazioni alle 21) | sì |
 | Mar 15/12, 13:00 | Il conto · 2 | Carosello crema «Quanto costa una giornata del tuo studio», documento n. 4 (`settimana-8/01…05-costo-giornata-*.jpg`): tabella RAL → giornata/mezza (20.000 → 160/80 € … 40.000 → 291/146 €; ipotesi RAL × 1,38 + 6.000 € di spese, 210 giornate), come si conta (226 €), titolare 219 · dipendente 226 · collaboratrice 143 · media 196 € (esempio del sito), 10.000 € coprono 51 giornate, «Salva la tabella» | carosello 5, automatico | 462850213 | no |
 | Mer 16/12, 13:00 | Letture di studio | Letture di studio n. 1 (Manzoni), pubblicata a mano da Stefano (fuori da Metricool) | carosello 7, a mano | — | no |
 | Mer 16/12, 19:00 | Il tuo numero · 3 | Tavola lime «Quanto ti costa una giornata di lavoro?» A lo so all'euro · B a spanne · C non l'ho mai calcolato (`settimana-8/06-domanda-costo-giornata.jpg`) | post singolo, automatico | 462850241 | no |
-| Ven 18/12, 19:00 | Due tap · 4 | Reel di scena 2 «Una modifica veloce» (clip Kling da Stefano, prompt in `reel/scene-kling.md` n. 2): 0–1,6 s «Venerdì, 22:47. «Una modifica veloce.»»; 1,6–8 s matita sul lucido, telefono che si illumina, sere che salgono (lunedì · mercoledì · venerdì sera); 8–10,6 s «Tre sere. 480 € che nessuno fattura.» (esempio 3 mezze giornate a 320 €); 10,6–13,5 s app vera, varianti segnate il venerdì (pezzo di reel-venerdi); chiusura, loop. Didascalia approvata nel piano del 10/12 (chiusura «Prova l'app: link in bio.», #varianti #architetti #studiodiarchitettura #gestionecommesse #ingegneri). **Da montare e programmare quando arriva la clip** | reel normale, Aura | da programmare | sì |
+| Ven 18/12, 19:00 | Due numeri · 2 | **Cambiato il 14/12 (proposto in chat, Stefano: «Si aggiorna anche il piano settimanale»):** reel «Due numeri · 2: la commessa» (prompt e montaggio in `reel/scene-kling.md` n. 8): una commessa in prima persona, previste 40 / lavorate 58, «18 giornate regalate», scheda dell'app, domanda nei commenti. Girato tutto nuovo. **Da montare quando arrivano le 8 clip Kling (entro gio 17/12 sera)**; se non arrivano, il 18/12 non esce nessun reel. «Una modifica veloce» passa a gennaio | reel normale, Aura, etichetta IA | da programmare | sì |
 
-Conteggio Metricool al 10/12: dicembre 10 non in bozza (1, 2, 4, 7, 8, 9, 11, 14, 15, 16/12); con il reel del 18/12 saranno 11, ne restano 7 sotto il tetto di 18.
-Reel da condividere in storia dal telefono la sera stessa: 14/12, 18/12.
-Video Kling: scena 2 (per il 18/12); se possibile anche 5 e 4 per la settimana del 21/12.
-Didascalia ven 18/12:
+Conteggio Metricool al 14/12: dicembre 10 non in bozza (1, 2, 4, 7, 8, 9, 11, 14, 15, 16/12; la bozza 467299272 non conta); con il reel del 18/12 e i due post del 22–23/12 saranno 13, sotto il tetto di 18.
+Reel da condividere in storia dal telefono la sera stessa: 18/12. Storie del 15/12 dal telefono: sondaggio «Il tuo secondo numero lo conosci?» (Sì · Più o meno · Preferisco non saperlo), con il reel del 13/12.
+Video Kling: le 8 scene di «Due numeri · 2» (n. 8 in `reel/scene-kling.md`) entro gio 17/12; la scena 2 «Una modifica veloce» per gennaio.
+Didascalia di «Una modifica veloce» (spostato a gennaio, resta valida):
 > Varianti non fatturate nello studio di architettura: «una modifica veloce».
 > Venerdì, 22:47. È la terza sera sulla stessa «piccola modifica». Tre mezze giornate, a 320 € di costo a giornata, fanno 480 €. In fattura: zero.
 > In Clepsi il venerdì chi segue la commessa segna le varianti con un tocco, e il riepilogo per il cliente è pronto da copiare.
@@ -145,6 +147,28 @@ Testo gio 17/12 (sondaggio):
 Domanda: «Nelle vostre commesse con più persone, chi sa a che punto sono le fasi?» Opzioni: «Il capo commessa» · «Il titolare, a sensazione» · «Un gestionale aggiornato» · «Lo scopriamo alla consegna». Durata 7 giorni.
 
 Newsletter "Il conto" n. 1: stato chiesto di nuovo a Stefano il 10/12; se non è uscita, esce questa settimana (testo nella settimana 30/11–6/12).
+
+## Settimana 21–27/12 e gennaio · proposta del 14/12, da confermare con Stefano contenuto per contenuto · periodo 2
+Un reel ogni due o tre giorni al massimo, mai due reel lo stesso giorno, mai lo stesso girato due volte. Durante le feste pochi post e nessun reel. Contenuti dal documento «Clepsi · nuovo tono» (12/12).
+
+| Quando | Contenuto | Tipo | Metricool |
+|---|---|---|---|
+| Mar 22/12, 13:00 | Carosello «Dizionario dello studio» (Un'idea veloce: tre giornate · Cinque minuti in cantiere: mezza giornata · …) | carosello 7, automatico | da preparare |
+| Mer 23/12, 19:00 | Post «Frasi da cliente #1»: «È solo una piccola modifica.» · «Mezza giornata. Poi un'altra. Poi un'altra.» Apre la rubrica: le frasi dei commenti diventano i post successivi | post singolo, automatico | da preparare |
+| 24/12 – 6/1 | Pausa: solo storie dal telefono con le frasi arrivate e i risultati del sondaggio | storie | — |
+| Gio 7/1, 19:00 | Post «Il mio cliente non ha fretta» (frase attribuita a Gaudí) · «Il tuo sì.» | post singolo | da preparare |
+| Ven 8/1, 13:00 | Carosello «Autopsia di una commessa famosa: l'Opera House di Sydney» (fonti nel documento del 12/12) | carosello 7 | da preparare |
+| Mar 12/1 | Collaborazione con @officinaabitare, se confermata (vedi sopra) | carosello | — |
+| Mer 13/1, 19:00 | Reel «Una modifica veloce» (scena 2) con le nuove regole dell'apertura | reel, Aura, etichetta IA | clip da Stefano |
+| Ven 15/1, 13:00 | Carosello di prodotto «La mattina dopo» (schermate vere dell'app) | carosello 4 | da preparare |
+
+## Reel: cosa ci hanno insegnato il 13 e il 14/12 (dai dati di Instagram)
+- Il formato «Due numeri» (prima persona, due contatori che si separano, riavvolgimento) ha fatto 164 visualizzazioni contro una media di ~20: Instagram lo ha mostrato molto di più a chi non ci segue (scheda Reels 76%, Esplora 16%).
+- La curva: ~75% dopo 1 s, ~50% dopo 2 s, ~15–20% a 6 s, poi quasi piatta fino alla fine. Il problema è il primo secondo e mezzo, non la lunghezza.
+- Apertura da qui in poi: fotogramma zero luminoso e già in movimento, nessun velo scuro, una sola riga grande, suono subito (il file ha il suo audio; «Aura» al 35%).
+- Mai lo stesso girato in due reel ravvicinati: la versione corta del 14/12, con le stesse clip del 13/12, ha fatto 5 visualizzazioni.
+- Il reel di prova di Instagram non è disponibile per l'account (pochi follower): le prove si fanno con girato nuovo.
+- Le clip Kling sono realistiche: etichetta IA sempre attiva.
 
 ## Collaborazioni come uscita fissa (14/11, deciso con Stefano)
 Il carosello Collab con @arch_danilo_carella (14/11, Dft8ipen4R0), condiviso da Danilo, ha superato le 400 visualizzazioni in 12 ore, contro le 12-15 dei nostri reel: arriva ai follower di un architetto, cioè al pubblico giusto, e su Metricool conta come un solo post. Quindi:

@@ -107,6 +107,134 @@ Static camera at ground level. Light rain falls and drops splash into the muddy 
 
 ---
 
+## 8 · «Due numeri · 2: la commessa» (`dn2-1.mp4` … `dn2-8.mp4`)
+
+Seconda puntata del formato «Due numeri» (13/12: 164 visualizzazioni, il reel più visto del profilo). Una commessa in prima persona, dall'incarico alla chiusura: «Giornate previste» resta fermo a 40, «Giornate lavorate» sale fino a 58. Girato tutto nuovo: niente clip del primo reel.
+
+**Regole dell'apertura (dai dati del 13–14/12):** metà degli spettatori se ne va entro 2 secondi, chi supera i 6–7 secondi resta fino alla fine. Quindi al fotogramma zero: immagine luminosa, già in movimento, una sola riga grande, nessun velo scuro, suono subito.
+
+**Montaggio (circa 26 s):**
+
+| Tempo | Cosa si vede | Testo | Previste / Lavorate |
+|---|---|---|---|
+| 0–1,8 s | Avanti veloce su tutte le otto scene, effetto videocassetta, «▶▶ FF», fruscio del nastro | «Una commessa da 40 giornate.» · «Quante ne hai lavorate?» (lime) | 40 / da 0 a 58 di corsa |
+| 1,8–2,3 s | Fermo, scatto di stop | stessa riga | 40 / ? |
+| 2,3–3,1 s | «◀◀ REW» fino all'incarico, poi «PLAY ▶» | — | i contatori volano nell'angolo |
+| 3,1–4,8 s | 1 · L'incarico | «L'incarico.» | 40 / 0 |
+| 4,8–6,5 s | 2 · Il rilievo | «Il rilievo.» | 40 / 3 |
+| 6,5–8,2 s | 3 · Il progetto | «Il progetto.» | 40 / 9 |
+| 8,2–9,9 s | 4 · La prima variante | «"Spostiamo la cucina?"» | 40 / 17 |
+| 9,9–11,6 s | 5 · La pratica | «La pratica in Comune.» | 40 / 26 |
+| 11,6–13,3 s | 6 · Il cantiere | «Il cantiere.» | 40 / 38 |
+| 13,3–15,0 s | 7 · La seconda variante | «"Già che ci siamo…"» | 40 / 49: superato il 40 il numero diventa rosa e lampeggia |
+| 15,0–16,7 s | 8 · Commessa chiusa | «Commessa chiusa.» | 40 / 58 |
+| 16,7–19,2 s | Scena 8 scurita | «18 giornate» · «regalate.» (lime) | — |
+| 19,2–21,7 s | Scheda dell'app sopra la scena: «Casa Via Roma · In perdita», «previsione: 58 giornate su 40» | «Con Clepsi lo vedi mentre succede.» | — |
+| 21,7–24,1 s | Fondo nero | «Nella tua ultima commessa, quante giornate hai regalato?» · «Scrivilo nei commenti.» | — |
+| 24,1–26,5 s | Fondo nero | logo «Clepsi.» · «Ogni sera / due tap.» | — |
+
+Audio: fruscio di avanti veloce e riavvolgimento, scatti di stop e play, un accordo «Due metà» quando compare la scheda dell'app. «Aura» al 35%, audio del video al 100%. Etichetta IA attiva.
+
+**Didascalia:**
+
+> Una commessa da 40 giornate. Quante ne hai lavorate?
+>
+> Nell'esempio ne sono servite 58: 18 giornate regalate, tra varianti, pratiche e «già che ci siamo». E di solito lo scopri solo a commessa chiusa.
+>
+> Nella tua ultima commessa, quante giornate hai regalato? Scrivi un numero qui sotto.
+>
+> Esempio con numeri di fantasia. Clepsi · link in bio
+>
+> #architettura #architetti #studiodiarchitettura #vitadaarchitetto #clepsi
+
+**Prompt Kling.** Metodo di sempre: prima l'immagine 9:16, poi il video da quell'immagine con Kling 3.0, 5–8 s, senza audio. Le mani sono sempre le stesse: anello d'argento sottile all'indice destro, fede d'oro alla sinistra. La scena 1 è la più importante: è il primo fotogramma del reel, deve essere luminosa.
+
+Prompt negativo (per tutte):
+
+```
+visible faces, faces of people, third-person view, readable text, letters, numbers, clock digits, logos, brand names, watermark, extra fingers, deformed fingers, distorted hands, more than two hands of the protagonist, lifting the phone, rotating the phone, visible screen content, fast camera shake, zoom, flicker, cartoon, 3D render
+```
+
+**1 · L'incarico**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view at a light oak table by a large window in a bright modern architecture studio, late morning sun. The right hand, with a thin silver ring on the index finger, holds a black fountain pen over a printed contract lying on the table, no readable text. The left hand with a gold wedding band rests on the table. Across the table the hands of a client in a light blue shirt, face out of frame, push the paper forward. A small white architectural model and an espresso cup nearby. Bright natural light, warm tones, 35mm film look.
+```
+
+```
+Video: First-person point of view, static camera. The right hand signs the bottom of the paper with a quick flowing signature, then puts the pen down. The client's hands slide the paper back across the table. Bright daylight, nothing else moves.
+```
+
+**2 · Il rilievo**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view in an empty old Italian apartment with a herringbone wooden floor, bare white walls and tall windows, bright daylight. The left hand, with a gold wedding band, holds a yellow laser distance meter aimed at the far wall, a small red dot on the wall. The right hand, with a thin silver ring on the index finger, holds a small open notebook with a pencil sketch of a floor plan, no readable numbers. 35mm film look.
+```
+
+```
+Video: First-person point of view, static camera. The laser meter stays aimed at the wall while the red dot moves slightly; the right hand draws a quick pencil line in the notebook. Dust floats in the sunlight.
+```
+
+**3 · Il progetto**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view looking down at a drafting table. Yellow tracing paper over a printed floor plan, a scale ruler and a few markers nearby. The right hand, with a thin silver ring on the index finger, holds a soft black pencil; the left hand with a gold wedding band keeps the paper flat. Warm afternoon light from the left, no readable text. 35mm film look.
+```
+
+```
+Video: First-person point of view looking down, static camera. The right hand sketches a new wall on the tracing paper with confident strokes, then adds a short door arc. The left hand holds the paper still.
+```
+
+**4 · La prima variante**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view at a studio desk in the afternoon. Printed drawings spread on the desk. A black smartphone lies flat on the desk, screen facing up and dark, seen at a low angle so its content is never visible. The right hand, with a thin silver ring on the index finger, holds a pencil over a drawing. 35mm film look.
+```
+
+```
+Video: First-person point of view, static camera. The phone lies flat and never moves; it vibrates and its screen lights up with a soft glow, seen edge-on, content never visible. The hand holding the pencil stops, then drops the pencil on the drawing.
+```
+
+**5 · La pratica in Comune**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view at the counter of an Italian municipal office, cold fluorescent light. The hands hold a thick folder of printed drawings tied with a cloth band. Behind the glass counter the hands of a clerk, face out of frame. In the background people waiting, seen from behind and out of focus. No readable text or numbers. 35mm film look.
+```
+
+```
+Video: First-person point of view, static camera. The hands place the folder on the counter and slide it forward under the glass; the clerk's hands take it and set it on a tall pile of other folders.
+```
+
+**6 · Il cantiere**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view inside a home renovation site, bare brick walls, new pipes on the floor, dust in the air, daylight from a window. The hands hold an unfolded A3 drawing against the wall next to a pencil mark; a gold wedding band on the left hand, a thin silver ring on the right index finger. A worker in a dusty t-shirt seen from behind, out of focus. No readable text. 35mm film look.
+```
+
+```
+Video: First-person point of view, static camera. The right hand points at a spot on the drawing, then at the wall. The worker in the background turns his head slightly, face never visible, and shrugs.
+```
+
+**7 · La seconda variante**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view at a home desk late at night, only a desk lamp on. A printed floor plan covered with red pen corrections, a closed laptop, a glass of water. The right hand, with a thin silver ring on the index finger, holds a red pen; the left hand with a gold wedding band rests on the paper. Dark warm tones, no readable text. 35mm film look.
+```
+
+```
+Video: First-person point of view looking down, static camera. The right hand crosses out a wall with the red pen and draws a new one next to it, slowly. The lamp light stays steady.
+```
+
+**8 · Commessa chiusa**
+
+```
+Immagine: Vertical 9:16 cinematic photograph, first-person point of view at a desk in an empty architecture studio at dusk, warm last light through the window. The hands hold a set of rolled drawings next to a black cardboard drawing tube with a blank white label. A gold wedding band on the left hand, a thin silver ring on the right index finger. 35mm film look.
+```
+
+```
+Video: First-person point of view, static camera. The hands slide the rolled drawings into the tube and press the cap on. The hands rest on the tube for a moment.
+```
+
 ## Ordine di uscita proposto
 
 Due reel di scena a settimana dal 14/12, il lunedì e il venerdì alle 19: 1 e 2 (settimana del 14/12), 5 e 4 (settimana del 21/12, con 5 per il conto di fine anno), poi 6, 3 e 7 a gennaio. Il mercoledì resta per la rubrica Letture di studio.
