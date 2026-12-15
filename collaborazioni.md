@@ -382,6 +382,28 @@ Lettura del 4/12 (Brescia, carosello DfzlE_0jWf0, 9 profili taggati; follower al
 
 Scartati il 4/12: @pelizzaristudio (37K), @personaldesigners_interiors (31K). Letta Brescia (4/12). Con i due follow del 4/12 i seguiti sono 150: tetto raggiunto, niente follow finché non si superano 100 follower. Prossimo lotto: da individuare tra i caroselli salvati rimasti (interni, nuova generazione, resto delle città).
 
+Lettura del 15/12 (20 profili: Roma · interni, carosello DaLVUBdjB-x; solo follower e numero di post, l'attività negli ultimi 2 mesi si controlla al momento del follow):
+
+| Città | Profilo | Follower | Fascia | Note |
+|---|---|---|---|---|
+| Roma (interni) | @martina.stancati | 1,1K | A | Martina S. interior design, 215 post |
+| Roma (interni) | @invidiabenedetto_architetti | 2,1K | A | 97 post |
+| Roma (interni) | @ilaria_miani_studio | 3,0K | A | 261 post |
+| Roma (interni) | @mariaadelesavioli_architettura | 5,4K | A | 195 post |
+| Roma (interni) | @manuela_tognoli | 5,5K | A | 102 post |
+| Roma (interni) | @lotoadproject | 7,1K | A | LotoADProject, 1.125 post |
+| Roma (interni) | @arabellaroccadesign | 8,2K | B | 442 post |
+| Roma (interni) | @collidanielarchitetto | 9,1K | B | 465 post |
+| Roma (interni) | @blacktie_homedecor | 9,8K | B | Black Tie, arredo, forse negozio |
+| Roma (interni) | @fabio_mazzeo_architects | 16K | B | 683 post |
+| Roma (interni) | @puntozero_architetti | 17K | B | Punto Zero |
+| Roma (interni) | @mirtaottaviani | 18K | B | 758 post |
+| Roma (interni) | @mob.architects | 22K | B | Mob Architects, 248 post |
+| Roma (interni) | @carolavannini | 24K | B | Carola Vannini |
+| Roma (interni) | @tommasoziffer | 24K | B | Tommaso Ziffer, 4.365 post, forse personale |
+
+Scartati il 15/12: @02astudio (28K), @massimoadarioarchitetto (39K), @atelierachillesalvagni (42K), @mariellapaciolla.architetto (132K), @mamestudio.architettura (86 follower, 2 post). Letta Roma · interni (15/12). Seguiti 153: niente follow. Prossimo lotto: Napoli interni (Da7_VzhjNNC), Torino interni (DclEjhjjMu_), nuova generazione (Db2s7iKDKDG), resto di Milano (DY6ai9sjHp0).
+
 Da leggere: gli altri ~270 profili (resto di Torino, Firenze, Bari, Bologna, Milano, Genova, Venezia, Catania, Lecce e Salento, Bergamo, Padova, Brescia, interni, nuova generazione), a lotti.
 
 ## Messaggio · fascia A
@@ -503,7 +525,7 @@ Stesso pubblico di ArchPrime ma senza un prodotto concorrente: per loro Clepsi �
 
 | Nome | Chi è | Perché | Priorità |
 |---|---|---|---|
-| Archistrategy | Società di consulenza per strutturare in modo imprenditoriale gli studi di architetti, ingegneri, geometri; podcast settimanale "Sviluppa il tuo studio di Progettazione" (31 episodi) | Parlano di studio come impresa: Clepsi è il loro "come" sul tempo e i margini. Gancio: un episodio sul margine delle commesse | A |
+| Archistrategy | Società di consulenza per strutturare in modo imprenditoriale gli studi di architetti, ingegneri, geometri; podcast settimanale "Sviluppa il tuo studio di Progettazione" (31 episodi) | Parlano di studio come impresa: Clepsi è il loro "come" sul tempo e i margini. Gancio: un episodio sul margine delle commesse | A 15/12: @archi_strategy ha risposto al nostro commento sul calcolo del fatturato necessario («Certo che rientra nei calcoli!»); risposta nel thread dal telefono di Stefano. |
 | Distinctive Mark | Formazione e coaching fondati da professionisti dell'architettura; oltre 3.000 professionisti; corso con l'Ordine di Verona su fatturato, margine, niente sconti in parcella (2021) | Il loro tema è il margine. Verificare che siano ancora attivi | A |
 | Docenti del corso "Gestire uno studio professionale – controllo di gestione e pianificazione strategica" (Centoform, FSE, 28 CFP, Federazione Ordini Architetti Emilia-Romagna) | Corso gratuito per architetti sul controllo di gestione | Chi lo insegna è la voce più vicina a Clepsi; nomi da trovare sul programma del corso | A |
 | Luca Onniboni · Marketing for Architects | Dal 2016, podcast e guide in italiano su comunicazione, crescita e business per architetti; fondatore di Archiobjects | Pubblico ampio e attento al business; più marketing che gestione | B |
