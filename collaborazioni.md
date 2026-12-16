@@ -360,7 +360,7 @@ Lettura del 3/12 (Padova, carosello Dfpb4k8DSuD, 10 profili taggati; follower al
 | Padova | @aacm_studio | 6,0K | A | AACM, 56 post, ultimo 30/11; seguito 3/12; 11/12 messaggio di partecipazione (dialogo, menzione Oderzo) |
 | Padova | @bongianaarchitetture | 3,8K | A | 494 post, ultimo 9/10 (fermo) |
 | Padova | @locatellipepato | 7,4K | A | 445 post, ultimo 4/10 (fermo) |
-| Padova | @3ndystudio | 8,4K | B | 150 post, ultimo 28/10; seguito 3/12 |
+| Padova | @3ndystudio | 8,4K | B | 150 post, ultimo 28/10; seguito 3/12; primo commento il 16/12 (chalet sul pendio, Dg-g_NfDcsY) |
 | Padova | @parisottoformenton | 8,9K | B | Parisotto + Formenton & partners, 1.708 post, ultimo 2/12; seguito 3/12 |
 | Padova | @depaolidefranceschibaldan | 16K | B | 494 post, segue 7,5K |
 | Padova | @filippocoltroarchitetto | 13K | B | 313 post |
@@ -440,11 +440,11 @@ Come si interagisce, sempre come pagina Clepsi (deciso con Stefano il 28/11): il
 | IGS | Trieste | linkedin.com/company/igs-srl | attiva; commentata come Clepsi il 12/12 sera (monitoraggio in cantiere), con like |
 | eos | Milano | linkedin.com/company/eos-progettazione-civile-ambiente-sicurezza | attiva |
 | Perillo Ingegneria | Palo del Colle (BA) | linkedin.com/company/perillo-ingegneria | attiva |
-| Urti Group | Salerno | linkedin.com/company/urtigroup | attiva |
+| Urti Group | Salerno | linkedin.com/company/urtigroup | attiva; commentata come Clepsi il 16/12 (deroga acustica) |
 | Abacus | Perugia | linkedin.com/company/abacus-s-r-l | attiva |
 | Astra Engineering | Galatina (LE) | linkedin.com/company/astra-engineering-srl | attiva |
 | Steel Project Engineering | Livorno | linkedin.com/company/steel-project-engineering | attiva |
-| Faces Engineering | Milano | linkedin.com/company/faces-engineering | attiva |
+| Faces Engineering | Milano | linkedin.com/company/faces-engineering | attiva; commentata come Clepsi il 16/12 (facciata di Torre Faro) |
 | Cooprogetti | Pordenone | linkedin.com/company/cooprogetti-scrl | attiva |
 | Studio Martini Ingegneria | Mogliano Veneto (TV) | linkedin.com/company/studio-martini-ingegneria-s.r.l | attiva |
 | Studio Calvi Beam | Pavia | linkedin.com/company/studio-calvi | attiva |
@@ -474,7 +474,7 @@ Aggiunti il 28/11 su richiesta di Stefano: studi di architettura con 5-15 person
 | Giuseppe Tortato Architetti | Milano | linkedin.com/company/giuseppe-tortato-architetti | 10 | attiva |
 | MIDE architetti | Fiesso d'Artico (VE) | linkedin.com/company/mide_architetti | 9 | attiva |
 | Forte Architetti | Catania | linkedin.com/company/forte-architetti | 9 | attiva |
-| OKS Architetti | Firenze | linkedin.com/company/oks-architetti | 10 | attiva |
+| OKS Architetti | Firenze | linkedin.com/company/oks-architetti | 10 | attiva; commentata come Clepsi il 16/12 (greenway di Grosseto) |
 | Abad Architetti | Milano | linkedin.com/company/abad-architetti-srl | 11 | attiva |
 | RS2 Architetti | Carpi (MO) | linkedin.com/company/rs2-architetti | 18 | attiva |
 | AMA · Albera Monti Architetti | Milano | linkedin.com/company/albera-monti-architetti | 15 | attiva |
@@ -525,7 +525,7 @@ Stesso pubblico di ArchPrime ma senza un prodotto concorrente: per loro Clepsi �
 
 | Nome | Chi è | Perché | Priorità |
 |---|---|---|---|
-| Archistrategy | Società di consulenza per strutturare in modo imprenditoriale gli studi di architetti, ingegneri, geometri; podcast settimanale "Sviluppa il tuo studio di Progettazione" (31 episodi) | Parlano di studio come impresa: Clepsi è il loro "come" sul tempo e i margini. Gancio: un episodio sul margine delle commesse | A 15/12: @archi_strategy ha risposto al nostro commento sul calcolo del fatturato necessario («Certo che rientra nei calcoli!»); risposta nel thread dal telefono di Stefano. |
+| Archistrategy | Società di consulenza per strutturare in modo imprenditoriale gli studi di architetti, ingegneri, geometri; podcast settimanale "Sviluppa il tuo studio di Progettazione" (31 episodi) | Parlano di studio come impresa: Clepsi è il loro "come" sul tempo e i margini. Gancio: un episodio sul margine delle commesse | A 15/12: @archi_strategy ha risposto al nostro commento sul calcolo del fatturato necessario («Certo che rientra nei calcoli!»); risposta nel thread dal telefono di Stefano. 15/12 sera (21:49) risponde al nostro commento su DgzoCbiDqtE proponendo i loro corsi sui preventivi e una call gratuita in privato: decide Stefano se rispondere (testo proposto nel registro del 16/12). |
 | Distinctive Mark | Formazione e coaching fondati da professionisti dell'architettura; oltre 3.000 professionisti; corso con l'Ordine di Verona su fatturato, margine, niente sconti in parcella (2021) | Il loro tema è il margine. Verificare che siano ancora attivi | A |
 | Docenti del corso "Gestire uno studio professionale – controllo di gestione e pianificazione strategica" (Centoform, FSE, 28 CFP, Federazione Ordini Architetti Emilia-Romagna) | Corso gratuito per architetti sul controllo di gestione | Chi lo insegna è la voce più vicina a Clepsi; nomi da trovare sul programma del corso | A |
 | Luca Onniboni · Marketing for Architects | Dal 2016, podcast e guide in italiano su comunicazione, crescita e business per architetti; fondatore di Archiobjects | Pubblico ampio e attento al business; più marketing che gestione | B |
