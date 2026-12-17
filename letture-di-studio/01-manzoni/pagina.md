@@ -3,7 +3,7 @@ numero: 1
 slug: "lo-studio-e-un-impresa"
 bozza: false
 data: 2026-12-17
-minuti: 6
+minuti: 3
 titolo: "Lo studio è un'impresa, anche se non ci piace dirlo."
 parola_evidenziata: "impresa"
 titolo_breve: "Lo studio è un'impresa."
@@ -33,8 +33,7 @@ domanda_lettori: "Quando una commessa sfora, ve ne accorgete durante il lavoro o
 link_linkedin: ""
 link_instagram: ""
 fonti:
-  - { testo: "Università Bocconi, scheda del libro «L'architetto» (2014)", url: "https://www.unibocconi.it/it/news/larchitetto-sette-sfide-manageriali-la-crescita-professionale" }
-  - { testo: "Indice della prima edizione (IBS)", url: "https://www.ibs.it/pdf/9788823834071.pdf" }
+  - { testo: "Manzoni, Caporarello e Saviozzi, «L'architetto. Sette sfide manageriali per la crescita professionale» (Egea, 2014, 2ª ed. 2019)", url: "https://iris.unibocconi.it/handle/11565/3880118" }
   - { testo: "Caporarello e Manzoni, «Un solo studio, ma due emisferi al lavoro» (Bocconi, 2011)", url: "https://www.unibocconi.it/it/news/un-solo-studio-ma-due-emisferi-al-lavoro" }
   - { testo: "CNAPPC, «Pari opportunità tra presente e futuro» (2025)", url: "https://www.awn.it/attachments/article/10023/CNAPPC_Pari-opportunita-tra-presente-e-futuro_rapporto-di-ricerca_1.pdf" }
   - { testo: "Inarcassa in Cifre 2025", url: "https://www.inarcassa.it/sites/default/files/legacy/documents/2025-06/Inarcassa_in_Cifre_2025.pdf" }
