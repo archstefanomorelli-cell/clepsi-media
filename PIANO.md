@@ -148,14 +148,44 @@ Domanda: «Nelle vostre commesse con più persone, chi sa a che punto sono le fa
 
 Newsletter "Il conto" n. 1: stato chiesto di nuovo a Stefano il 10/12; se non è uscita, esce questa settimana (testo nella settimana 30/11–6/12).
 
-## Settimana 21–27/12 e gennaio · proposta del 14/12, da confermare con Stefano contenuto per contenuto · periodo 2
+## Settimana 21–27/12 · piano del 17/12 (OK di Stefano il 17/12: «ok») · periodo 2
+Non è settimana di collaborazione (prossima 12/1, Officina Abitare se confermata). Niente reel per le feste; martedì e mercoledì escono contenuti «È proprio così» del nuovo tono al posto di Il conto e Il tuo numero (deciso il 14/12). Tavole da `strumenti/tavole_dizionario.py` (sorgenti `grafiche/dizionario-1…7.dc.html`, `grafiche/frasi-cliente-1.dc.html`), file in `settimana-9/`, media su Metricool dal commit aa1e2a6.
+
+| Quando | Pilastro · fase | Contenuto | Tipo | Metricool | IA |
+|---|---|---|---|---|---|
+| Dom 20/12, 15:00 | Due numeri · 2 | **Spostato dal 18/12 (Stefano, 17/12):** reel «Due numeri · 2: la commessa» (`reel/scene-kling.md` n. 8), clip Kling fatte da Stefano nel fine settimana; domenica pomeriggio come «Due numeri» del 13/12. Da montare e programmare quando arrivano le clip | reel normale, Aura 35%, etichetta IA | da programmare | sì |
+| Mar 22/12, 13:00 | È proprio così · 1 | Carosello «Dizionario dello studio» (`settimana-9/01…07-dizionario-*.jpg`): Un'idea veloce tre giornate · Cinque minuti in cantiere mezza giornata · Tanto è solo una variante due giornate · Preventivo di massima una giornata · Te lo pago alla fine «vedi alla voce fine» · Manca una voce? | carosello 7, automatico | 472834898 | no |
+| Mer 23/12, 19:00 | È proprio così · 1 | Post «Frasi da cliente #1» (`settimana-9/08-frasi-cliente-1.jpg`): «È solo una piccola modifica.» · Mezza giornata. Poi un'altra. Poi un'altra. Apre la rubrica | post singolo, automatico | 472834937 | no |
+| 24/12 – 6/1 | — | Pausa: solo storie dal telefono di Stefano con le frasi arrivate e i risultati del sondaggio | storie | — | — |
+
+Conteggio Metricool al 17/12: dicembre 12 non in bozza (1, 2, 4, 7, 8, 9, 11, 14, 15, 16, 22, 23/12); con il reel del 20/12 saranno 13, sotto il tetto di 18.
+Reel da condividere in storia dal telefono la sera stessa: dom 20/12.
+Dati al 17/12: «Passo un attimo in cantiere» 10 visualizzazioni, 8,9/17,7 s (50%), 29% oltre 3 s, 0 condivisioni e commenti; «Due numeri» 122 su Metricool (164 su Instagram), ~6/44 s, 35% oltre 3 s (Metricool dà un tempo medio di 425 s: dato sbagliato); carosello costo giornata 17 visualizzazioni, 0 salvataggi (Il conto a 0 salvataggi da tre settimane: proposto per gennaio il formato «scontrino» di «Ha un prezzo»); domanda 16/12 4 visualizzazioni, 0 risposte; nessun DM AUTOPSIA. Parcelle 12 dal 10/12 (81 in tutto). Studi veri 9 con 13 persone (nuovi l'11 e il 16/12), solo Officina Abitare risponde in almeno 5 giorni. Instagram 30 follower, LinkedIn 19. Facebook: arrivati solo i reel pubblicati a mano dal telefono (13 e 14/12), non quelli di Metricool.
+
+LinkedIn settimana 21–27/12 (testi approvati da Stefano il 17/12). Il PDF del 24/12 **non è ancora programmato**: la sessione del 17/12 era nel cloud, senza Claude in Chrome; si programma scrivendo «programma i post LinkedIn» nella chat principale di Clepsi.
+
+| Quando | Post | File | Titolo documento | Pagine da taggare | Stato |
+|---|---|---|---|---|---|
+| Lun 21/12, 9:00 | Sondaggio «fasi» (testo nella settimana 14–20/12) | — | — | — | Programmato (spostato dal 17/12 il 17/12 mattina) |
+| Gio 24/12, 9:00 | Dizionario dello studio (PDF, le 7 tavole del carosello) | linkedin/clepsi-dizionario-studio.pdf | Dizionario dello studio, edizione aggiornata | — | **Da programmare** |
+
+Primo commento dei due post, come Clepsi subito dopo l'uscita (controllo del mattino): "Prova l'app gratis: www.clepsi.it/installa".
+
+Testo gio 24/12 (PDF):
+> Ogni studio ha il suo vocabolario. Alcune parole, tradotte in giornate, cambiano significato.
+> «Un'idea veloce»: tre giornate. «Cinque minuti in cantiere»: mezza giornata, più il traffico. «Tanto è solo una variante»: due giornate, che di solito nessuno fattura.
+> Sono durate indicative, scritte per sorridere alla vigilia delle feste. Ma ogni voce è una giornata che entra nel conto di una commessa senza essere entrata nel preventivo.
+> Quale voce aggiungeresti? Scrivila nei commenti. Buone feste da Clepsi.
+> Il link per provare l'app è nel primo commento.
+> #architetti #ingegneri #gestionestudio
+
+Newsletter "Il conto" n. 1: nessuna traccia dell'uscita al 17/12; chiesto a Stefano se la carica entro il 23/12 o se slitta a gennaio.
+
+## Gennaio · proposta del 14/12, da confermare con Stefano contenuto per contenuto · periodo 3
 Un reel ogni due o tre giorni al massimo, mai due reel lo stesso giorno, mai lo stesso girato due volte. Durante le feste pochi post e nessun reel. Contenuti dal documento «Clepsi · nuovo tono» (12/12).
 
 | Quando | Contenuto | Tipo | Metricool |
 |---|---|---|---|
-| Mar 22/12, 13:00 | Carosello «Dizionario dello studio» (Un'idea veloce: tre giornate · Cinque minuti in cantiere: mezza giornata · …) | carosello 7, automatico | da preparare |
-| Mer 23/12, 19:00 | Post «Frasi da cliente #1»: «È solo una piccola modifica.» · «Mezza giornata. Poi un'altra. Poi un'altra.» Apre la rubrica: le frasi dei commenti diventano i post successivi | post singolo, automatico | da preparare |
-| 24/12 – 6/1 | Pausa: solo storie dal telefono con le frasi arrivate e i risultati del sondaggio | storie | — |
 | Gio 7/1, 19:00 | Post «Il mio cliente non ha fretta» (frase attribuita a Gaudí) · «Il tuo sì.» | post singolo | da preparare |
 | Ven 8/1, 13:00 | Carosello «Autopsia di una commessa famosa: l'Opera House di Sydney» (fonti nel documento del 12/12) | carosello 7 | da preparare |
 | Mar 12/1 | Collaborazione con @officinaabitare, se confermata (vedi sopra) | carosello | — |
@@ -309,7 +339,8 @@ Reel tipografico come l'intestazione della home: fondo nero, "NIENTE" bianco fer
 - **Dal 22/11 (deciso con Stefano): fonte principale dei follow e dei commenti sono gli studi della rubrica Archi&Interiors** (sezione "Obiettivi" di collaborazioni.md, prima la fascia A), con lo stesso percorso di Officina Abitare: follow, 1-2 commenti veri, poi il messaggio di prova dell'app quando rispondono. Il controllo del mattino legge anche una città nuova al giorno (massimo 30 profili). Tetto: sotto 150 seguiti finché non si superano 100 follower; a 150 si chiede a Stefano.
 - Fonte dei follow (deciso il 2/11): dopo collaborazioni e chi interagisce con noi, il pubblico dei software per studi: chi commenta o mette like a @accasoftware (9K, italiano), @wethod.app (2K, italiano, solo studi tecnici) e @monographhq (18K, USA: solo italiani). Prima chi commenta, poi poche decine di follower al giorno. Mai commentare sotto i loro post.
 
-## Cosa dice il sito (controllato il 10/12) · i contenuti devono restare allineati
+## Cosa dice il sito (controllato il 17/12) · i contenuti devono restare allineati
+- **17/12:** nel menu di tutte le pagine la voce nuova «Letture di studio» (/letture-di-studio, con l'articolo «Lo studio è un'impresa»); nessun altro cambio di testo in home e /installa.
 - **10/12:** nessun cambio di sostanza; il 6/12 tolta dalla home una riga ripetuta «Gratis, senza carta.» (restano «Oggi è gratis.» e «Senza carta e senza limiti»). Pagina /costo-giornata-studio: esempio titolare 219 €, dipendente 226 € (RAL 30.000 × 1,38 + 6.000 € di spese ÷ 210), collaboratrice 143 €, media 196 € (usati nel documento n. 4).
 - **Cambi visti il 2/12 e il 5/12 (rispetto al 26/11):** tolti dal sito i prezzi e l'offerta "I primi 100 studi pagano la metà il primo anno". Ora: «Gratis, senza carta.»; «Senza carta e senza limiti: tutto il team, tutte le commesse.»; «Adesso Clepsi è gratis, senza carta, con tutte le funzioni. Prima che arrivi un abbonamento lo diciamo per tempo a ogni studio.» (anche su /installa: «Per ora è gratis, con tutte le funzioni.»). Il 5/12 solo il piè di pagina (titolare, indirizzo, email) e la pagina Termini. Nei social niente prezzi né offerte; si può dire «gratis, con tutte le funzioni».
 - **Cambi visti il 26/11 (rispetto al 19/11):** pagina nuova /chi-siamo (25/11): «Nasce dentro uno studio di architettura», «Così abbiamo costruito lo strumento che ci mancava: una domanda la sera, due tap, e ogni mattina la previsione»; i calcolatori seguono il D.M. 17/06/2016 e l'allegato I.13 del Codice dei contratti, «Ultima verifica: 25 novembre 2026» (nel piè di pagina "Chi siamo" e la partita IVA; nei post il fondatore non compare comunque). /funzioni/senza-timesheet: «Divisione avanzata», una mezza giornata divisa a quarti (¾ su una commessa, ¼ sull'altra), «Niente ore, solo quarti di mattina»; «Assente» (o «Attività di studio») anche insieme a una commessa nella stessa mezza giornata (/funzioni/settimana-studio). /installa: «È gratis, senza carta: crei lo studio dal computer, e la sera la domanda arriva sul telefono» (tolto "su iPhone e Android"). In home un link "Il gestionale per studi di architettura, in una pagina"; nella pagina Margine i link a "Quanto costa una giornata del tuo studio" e "Parti dalla parcella".
