@@ -2,7 +2,7 @@
 numero: 1
 slug: "lo-studio-e-un-impresa"
 bozza: false
-data: 2026-12-16
+data: 2026-12-17
 minuti: 6
 titolo: "Lo studio è un'impresa, anche se non ci piace dirlo."
 parola_evidenziata: "impresa"
