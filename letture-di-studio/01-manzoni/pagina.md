@@ -31,7 +31,7 @@ domanda_semplice: "La commessa su cui stiamo lavorando ci sta facendo guadagnare
 parola_domanda: "guadagnare"
 domanda_lettori: "Quando una commessa sfora, ve ne accorgete durante il lavoro o alla fine?"
 link_linkedin: "https://www.linkedin.com/pulse/lo-studio-%C3%A8-unimpresa-anche-se-non-ci-piace-dirlo-clepsi-app-esh5f"
-link_instagram: ""
+link_instagram: "https://www.instagram.com/p/DhDINJaBcnJ/"
 fonti:
   - { testo: "Manzoni, Caporarello e Saviozzi, «L'architetto. Sette sfide manageriali per la crescita professionale» (Egea, 2014, 2ª ed. 2019)", url: "https://iris.unibocconi.it/handle/11565/3880118" }
   - { testo: "Caporarello e Manzoni, «Un solo studio, ma due emisferi al lavoro» (Bocconi, 2011)", url: "https://www.unibocconi.it/it/news/un-solo-studio-ma-due-emisferi-al-lavoro" }

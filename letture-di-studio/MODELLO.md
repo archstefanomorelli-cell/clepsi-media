@@ -10,7 +10,7 @@ Ogni due settimane, il mercoledì. Si salta la settimana tra Natale e Capodanno.
 
 | N. | Uscita | Persona / opera | Gancio per | Stato |
 |---|---|---|---|---|
-| 1 | gio 17/12/2026 (spostata dal 16/12) | Beatrice Manzoni, Caporarello, Saviozzi · "L'architetto. Sette sfide manageriali" (Egea 2014, 2ª ed. 2019) | Beatrice Manzoni (nome A) | programmata il 17/12 (LinkedIn 9:00, Instagram 13:00 da Business Suite) |
+| 1 | gio 17/12/2026 (spostata dal 16/12) | Beatrice Manzoni, Caporarello, Saviozzi · "L'architetto. Sette sfide manageriali" (Egea 2014, 2ª ed. 2019) | Beatrice Manzoni (nome A) | uscita il 17/12 (LinkedIn 9:00, Instagram 13:00; link in pagina.md) |
 | 2 | mer 13/1/2027 | Daniele Devoti e Davide Zamuner (ArchiStrategy) · "Progetta lo studio non solo gli edifici. I 6 pilastri per uscire dal caos, difendere i margini e costruire uno studio che regge" (ZeL Edizioni, 2026). Stefano non ha letto il libro: si scrive solo da fonti pubbliche (scheda dell'editore, presentazioni, post e caroselli di ArchiStrategy su LinkedIn e Instagram, articoli del loro blog) e lo si dice nel messaggio | Devoti e Zamuner, ArchiStrategy (partner possibile: consulenti per studi, Padova) | da preparare |
 | 3 | mer 27/1/2027 | Filippo Bricolo intervistato da Emilio Faroldi · "La professione dell'architetto" (https://re.public.polimi.it/retrieve/e0c31c11-44d9-4599-e053-1705fe0aef77/La%20professione%20dell%e2%80%99architetto.%20Emilio%20Faroldi%20intervista%20Filippo%20Bricolo.pdf) | Bricolo Falsarella (nome A) | da preparare |
 | 4 | mer 10/2/2027 | Emilio Faroldi · l'architetto come "direttore d'orchestra" (EQUILIBRI 1/2018, https://re.public.polimi.it/bitstream/11311/1055458/1/emilio%20faroldi_EQUILIBRI.pdf) | Faroldi (nome C) e, di riflesso, Bricolo | da preparare |
