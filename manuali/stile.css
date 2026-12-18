@@ -16,8 +16,9 @@ p{margin:0}a{color:inherit}img{max-width:100%;display:block}
 .top .who b.on{background:var(--lime);color:var(--nero)}
 .top img{max-height:520px;margin-inline:auto;border-radius:28px;border:2px solid #34343a}
 .mark{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;margin-bottom:26px}
-nav.scroll{display:flex;gap:6px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);overflow-x:auto}
-nav.scroll a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line)}
+nav.scroll{display:flex;gap:5px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);overflow-x:auto}
+nav.scroll a{flex:none;text-decoration:none;font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
+nav.scroll span{flex:none;align-self:center;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);padding:0 4px 0 10px}
 nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--lime);color:var(--nero);border-color:var(--lime)}
 @media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2;flex-wrap:wrap;overflow:visible}}
 section{padding-block:clamp(26px,4vw,44px);border-bottom:1px solid var(--line)}
