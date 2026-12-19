@@ -82,6 +82,27 @@ Aggiornato il 19/12/2026. È il file che i controlli leggono sempre. Il resto si
 - Obiettivi LinkedIn (dal 27/11, studi di architettura dal 28/11): 31 società di ingegneria e 43 studi di architettura da 5-15 persone in collaborazioni.md, sezione "Obiettivi LinkedIn"; dei 6 commenti LinkedIn al giorno (3 al mattino, 3 alla sera) almeno uno per controllo e fino a 3 al giorno vanno sotto loro post recenti, con like (regole lì, deciso il 28/11).
 - Obiettivi Archi&Interiors (dal 22/11): studi delle città della rubrica, fascia A prima; 3-5 follow al giorno, poi commenti, poi il messaggio di prova dell'app quando rispondono. Una città nuova al giorno, massimo 30 profili. Tetto: 150 seguiti finché non si superano 100 follower. Al 6/12: 150 seguiti, 28 follower, 30 post: tetto raggiunto, niente follow finché non si superano 100 follower o Stefano alza il tetto.
 
+## Commenti più umani (deciso con Stefano il 19/12) · vale per Instagram, LinkedIn e Facebook
+
+I commenti di dicembre sembravano scritti da un'IA: tutti uguali (complimento → «in un esempio che abbiamo pubblicato, 27 giornate previste e 34 fatte…» → domanda che riporta al tempo), sempre gli stessi numeri, troppo lunghi. Da ora:
+
+1. **Corti**: in media 1–2 frasi, a volte mezza riga. Su LinkedIn al massimo 2–3 righe.
+2. **Da un dettaglio del post** (un materiale, una scelta, una foto, una frase scritta), non dal tema. Se il commento potrebbe stare sotto qualunque post, si riscrive.
+3. **Numeri di Clepsi al massimo in un commento su cinque**, mai con la formula «un esempio che abbiamo pubblicato», mai gli stessi numeri due volte nella stessa settimana. Tempo e giornate solo quando c'entrano davvero, con parole normali.
+4. **Domande al massimo in un commento su tre**, e solo se la risposta ci interessa davvero (anche se non riguarda il tempo).
+5. **Tipi alternati**: reazione secca, piccola esperienza di studio, opinione (anche in disaccordo, con garbo), consiglio pratico, battuta leggera.
+6. **Frasi vietate**: «Complimenti per…», «rende bene l'idea», «tra i colleghi», «In uno studio strutturato…», «darebbe un dato molto utile», «un esempio che abbiamo pubblicato».
+7. **Lingua parlata**, al plurale («noi»): frasi brevi, anche incomplete; niente struttura in tre parti, niente elenchi nei commenti.
+8. **Risposte prima dei commenti nuovi**: chi ci risponde riceve una seconda battuta corta. Meno commenti nuovi (4–5 al giorno su Instagram), ma veri.
+9. **Controllo prima di proporre**: rileggere il pacchetto intero; se due commenti hanno la stessa forma o la stessa chiusura, uno si riscrive.
+
+Esempi (prima → dopo):
+- «L'esempio dell'aula vuota climatizzata rende bene l'idea… 25 giornate su 33 e mezza… quale fase chiede più giornate?» → «L'aula vuota climatizzata è il simbolo perfetto. Quante ne abbiamo viste così.»
+- «Ogni modulo di facciata diverso dagli altri… 25 giornate… le contate a parte dal progetto?» → «Ogni modulo diverso dall'altro: chi ha fatto gli esecutivi ha tutta la nostra stima.»
+- «Complimenti per il riconoscimento… In uno studio strutturato, come proteggete il tempo di ricerca?» → «Meritatissimo. Il tempo per la ricerca è sempre il primo che si taglia, voi come fate a difenderlo?»
+
+Stefano ogni tanto scrive lui 2–3 commenti a settimana dal telefono: quando succede, i suoi diventano il modello di tono.
+
 ## Ogni mattina, oltre a commenti e follow (deciso con Stefano il 3/12)
 Dal 19/11 i controlli hanno smesso di proporre autopsie e messaggi di dialogo: questa parte è obbligatoria nel pacchetto del mattino. Il coordinatore la passa al sotto-agente insieme alle sue istruzioni, e il pacchetto ha una voce "Dialoghi" anche quando è vuota (con il motivo).
 - Autopsie: 1 proposta al giorno (al massimo 2) di autopsia di una commessa chiusa in Collab, solo a studi o colleghi che hanno già avuto uno scambio vero con noi (risposte ai commenti, like ripetuti, DM): prima da collaborazioni.md (fascia A, fascia B, prova dell'app, obiettivi già commentati che ci hanno risposto), poi dalla coda del registro. Messaggio scritto per quello studio, con l'aggancio allo scambio avuto, modello in "Messaggio · fascia A" o "Messaggio · fascia B" di collaborazioni.md, al "tu", come Clepsi, senza sconti.
