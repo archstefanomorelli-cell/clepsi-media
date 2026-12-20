@@ -162,12 +162,12 @@ Conteggio Metricool al 17/12: dicembre 12 non in bozza (1, 2, 4, 7, 8, 9, 11, 14
 Reel da condividere in storia dal telefono la sera stessa: dom 20/12.
 Dati al 17/12: «Passo un attimo in cantiere» 10 visualizzazioni, 8,9/17,7 s (50%), 29% oltre 3 s, 0 condivisioni e commenti; «Due numeri» 122 su Metricool (164 su Instagram), ~6/44 s, 35% oltre 3 s (Metricool dà un tempo medio di 425 s: dato sbagliato); carosello costo giornata 17 visualizzazioni, 0 salvataggi (Il conto a 0 salvataggi da tre settimane: proposto per gennaio il formato «scontrino» di «Ha un prezzo»); domanda 16/12 4 visualizzazioni, 0 risposte; nessun DM AUTOPSIA. Parcelle 12 dal 10/12 (81 in tutto). Studi veri 9 con 13 persone (nuovi l'11 e il 16/12), solo Officina Abitare risponde in almeno 5 giorni. Instagram 30 follower, LinkedIn 19. Facebook: arrivati solo i reel pubblicati a mano dal telefono (13 e 14/12), non quelli di Metricool.
 
-LinkedIn settimana 21–27/12 (testi approvati da Stefano il 17/12). Il PDF del 24/12 **non è ancora programmato**: la sessione del 17/12 era nel cloud, senza Claude in Chrome; si programma scrivendo «programma i post LinkedIn» nella chat principale di Clepsi.
+LinkedIn settimana 21–27/12 (testi approvati da Stefano il 17/12). Il PDF del 24/12 è stato programmato il 20/12.
 
 | Quando | Post | File | Titolo documento | Pagine da taggare | Stato |
 |---|---|---|---|---|---|
 | Lun 21/12, 9:00 | Sondaggio «fasi» (testo nella settimana 14–20/12) | — | — | — | Programmato (spostato dal 17/12 il 17/12 mattina) |
-| Gio 24/12, 9:00 | Dizionario dello studio (PDF, le 7 tavole del carosello) | linkedin/clepsi-dizionario-studio.pdf | Dizionario dello studio, edizione aggiornata | — | **Da programmare** |
+| Gio 24/12, 9:00 | Dizionario dello studio (PDF, le 7 tavole del carosello) | linkedin/clepsi-dizionario-studio.pdf | Dizionario dello studio, edizione aggiornata | — | **Programmato il 20/12** da Claude (Claude in Chrome, pagina Clepsi, OK di Stefano): PDF di 7 pagine, testo approvato, «Pubblicazione: gio, 24 dic - 09:00» verificata nell'elenco. Primo commento con il link: controllo del mattino del 24/12 |
 
 Primo commento dei due post, come Clepsi subito dopo l'uscita (controllo del mattino): "Prova l'app gratis: www.clepsi.it/installa".
 
