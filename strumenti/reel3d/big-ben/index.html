@@ -1,0 +1,56 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><style>
+@font-face{font-family:Bric;src:url(bricolage-grotesque-latin-opsz.woff2);font-weight:200 800}
+@font-face{font-family:DMS;src:url(DMSans-variable.ttf);font-weight:100 1000}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#101012;font-family:DMS;-webkit-font-smoothing:antialiased}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+.t{position:absolute;left:60px;right:60px;top:180px;text-align:center;font-family:Bric;font-weight:800;font-size:100px;line-height:1.02;letter-spacing:-.02em;color:#F6F5F1;opacity:0}
+.t i{font-style:normal;color:#D4FF3A}.t b{color:#FF4A2E;font-weight:800}.t small{display:block;font:500 42px/1.25 DMS;letter-spacing:0;margin-top:26px;color:#CFCDC6}
+#count{position:absolute;left:0;right:0;top:170px;text-align:center;opacity:0;color:#F6F5F1}#count span{display:block;font:600 48px DMS}#num{font:800 300px/0.95 Bric;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#lim{position:absolute;opacity:0;font:700 42px/1.1 Bric;color:#D4FF3A;white-space:nowrap}
+#app{position:absolute;left:0;top:470px;width:1080px;height:1450px;opacity:0;overflow:hidden}
+#scroll{position:absolute;left:100px;top:0;width:310px;}
+.in{transform-origin:0 0;transform:scale(2.84);width:310px;color:#121214;position:absolute;left:0}
+.card{background:#fff;border-radius:19px;padding:14px;position:relative}
+.pill{font-weight:700;font-size:11.5px;padding:5px 9px;border-radius:13px}
+.row{display:flex;align-items:center;height:25px}.row b{font-size:14px;font-weight:700;flex:1}.row em{font-style:normal;font-weight:600;font-size:12px;width:56px;text-align:right}
+.cells{display:flex;gap:3.2px;margin:7px 0 14.4px}.cell{width:12.8px;height:12.8px;border-radius:3px}
+.br{font-family:Bric;font-weight:800}.st{display:grid;grid-template-columns:95px 95px 1fr;margin-top:14px}.st b{display:block;font:800 23px/1.1 Bric;color:#D4FF3A}.st span{font-size:10.7px;line-height:1.3;color:#9A99A0;display:block;margin-top:5px}
+#t4{color:#121214;font-size:92px}#t4 i{color:#121214;background:#D4FF3A;border-radius:24px;padding:0 26px 6px;display:inline-block;margin-top:10px}
+#t1{font-size:84px;line-height:1.08;left:30px;right:30px}#t5{top:610px;font-size:150px;line-height:1.04}#marchio{position:absolute;left:0;right:0;top:1080px;text-align:center;opacity:0}#marchio div{display:flex;gap:24px;align-items:center;justify-content:center}#marchio b{font:800 92px/1 Bric;letter-spacing:-.02em;color:#F6F5F1}#marchio span{display:block;font:500 40px DMS;color:#9A99A0;margin-top:26px}#logo{display:flex;gap:20px;align-items:center;justify-content:center;font-size:62px;letter-spacing:-.01em;margin-top:34px}
+#lim span{font:500 36px DMS;color:#F6F5F1}#scrim{position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(#0c0c0ef2 0,#0c0c0ee0 55%,#0c0c0e00 100%)}
+#veil{position:absolute;inset:0;background:#0B0B0D;opacity:0}
+</style></head><body>
+<div id="app"><div id="scroll">
+ <div class="in" id="fasi"><div class="card" style="height:392px">
+  <div class="br" style="font-size:16.5px;font-weight:700;line-height:20px;">Fasi</div>
+  <div style="display:flex;gap:11px;font-size:11.6px;color:#5E5D66;margin-top:11px;align-items:center"><span><u style="background:#121214"></u>usata</span><span><u style="background:#DC2F18"></u>oltre budget</span><span><u style="background:#E0DED6"></u>libera</span></div>
+  <div style="font-size:11.4px;color:#5E5D66;margin:12px 0 12px">Ogni blocco è una giornata.</div>
+  <div id="rows"></div>
+  <div class="br" style="background:#121214;color:#F6F5F1;border-radius:24px;height:47px;display:flex;align-items:center;justify-content:center;font-size:14.5px;margin-top:-4px;font-weight:700">Aggiorna fasi e varianti&nbsp;&nbsp;→</div>
+ </div></div>
+ <div class="in" id="sopra"><div class="card" style="background:#121214;color:#F6F5F1;border-radius:22px;padding:16px;height:275px">
+   <span class="pill" style="background:#FFC0B4;color:#7A1405;display:inline-block">In perdita</span>
+   <div class="br" style="font-size:21px;line-height:25px;margin-top:13px;letter-spacing:-.01em">Di questo passo chiudi a<br>−667 €.</div>
+   <div style="font-size:12.4px;line-height:18px;color:#9A99A0;margin-top:6px">Il compenso copre ancora 5 giornate, ne servono 8,5.</div>
+   <div style="font-size:12.4px;line-height:18px;color:#FFB03A;font-weight:600;margin-top:5px">2 giornate di varianti (392 €): se il cliente le paga, chiudi a −275 €.</div>
+   <div class="st"><div><b>25</b><span>giornate usate</span></div><div><b>75%</b><span>lavoro fatto</span></div><div><b>5</b><span>giornate ancora coperte</span></div></div>
+  </div>
+  <div class="card" style="margin-top:18px;height:76px;padding:18px 14px"><div style="position:relative;height:13px;border-radius:0 0 0 0;background:repeating-linear-gradient(135deg,#DC2F18 0 1.6px,#F4EFE6 1.6px 5px)"><div style="position:absolute;inset:0 25.4% 0 0;background:#121214;border-radius:7px"></div><div style="position:absolute;left:89.6%;top:-3px;width:1.5px;height:19px;background:#121214"></div></div>
+  <div style="display:flex;justify-content:space-between;font-size:11.6px;color:#5E5D66;margin-top:14px"><span>Usate 25</span><span>Compenso 30</span><span>Previste 33,5</span></div></div>
+ </div></div></div>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="scrim"></div><div id="lim">6 anni<br><span>doveva finire qui</span></div>
+<div id="count"><span>Anno</span><div id="num">1</div></div>
+<div class="t" id="t1">Charles Barry,<br>l’architetto del Big Ben,<br>prevedeva <i>6 anni di lavoro.</i><small>E aveva una parcella fissa.</small></div>
+<div class="t" id="t2">Parcella fissata<br>su 6 anni.<br><b>Ne servirono 24.</b></div>
+<div class="t" id="t3">Nel tuo studio<br>ogni blocco è<br><i>una giornata.</i></div>
+<div class="t" id="t4">Lui non poteva<br>saperlo prima. <i>Tu sì.</i></div>
+<div id="veil"></div>
+<div class="t" id="t5">Ogni sera<br><i>due tap.</i></div>
+<div id="marchio"><div><svg width="96" height="96" viewBox="0 0 22 22"><circle cx="11" cy="11" r="9.5" fill="none" stroke="#D4FF3A" stroke-width="1.4"/><path d="M11 1.5A9.5 9.5 0 0 0 11 20.5Z" fill="#D4FF3A"/></svg><b>Clepsi</b></div><span>clepsi.it</span></div>
+<script>
+document.querySelectorAll('u').forEach(u=>u.style.cssText+='display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1.5px');
+const F=[['Rilievo','Fatta','#DDF5A9','#2B4300','10,5 di 3','#A31B0B','bbbrrrrrrrr'],['Concept','Fatta','#DDF5A9','#2B4300','0 di 5,5','#4A4A52','gggggg'],['Progetto','In chiusura','#CDEBFF','#0D3A5C','0 di 7,5','#4A4A52','gggggggg'],['Forniture e cantiere','Iniziata','#DED6FF','#2C1D6E','14,5 di 5,5','#A31B0B','bbbbbbrrrrrrrrr']];
+document.getElementById('rows').innerHTML=F.map(f=>`<div class="row"><b>${f[0]}</b><span class="pill" style="background:${f[2]};color:${f[3]}">${f[1]}</span><em style="color:${f[5]};${f[4].length>9?'width:62px':''}">${f[4]}</em></div><div class="cells">${[...f[6]].map(k=>`<span class="cell" data-k="${k}"></span>`).join('')}</div>`).join('');
+window.SCROLL=(275+18+76+18)*2.84; document.getElementById('sopra').style.top=-window.SCROLL+'px';
+</script><script src="bundle.js"></script></body></html>
