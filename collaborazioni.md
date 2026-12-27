@@ -484,7 +484,7 @@ Aggiunti il 28/11 su richiesta di Stefano: studi di architettura con 5-15 person
 | Studio MDW Architetti Associati | Milano | linkedin.com/company/studio-mdw-architetti-associati | 16 | attiva |
 | LDA.iMdA architetti associati | San Miniato (PI) | linkedin.com/company/lda-imda | 14 | attiva |
 | Consalez Rossi Architetti Associati | Milano | linkedin.com/company/consalez-rossi-architetti-associati | 8 | attiva |
-| Studio Bettini Architetti Associati | Bologna | linkedin.com/company/studio-bettini-architetti-associati | 6 | attiva |
+| Studio Bettini Architetti Associati | Bologna | linkedin.com/company/studio-bettini-architetti-associati | 6 | attiva; commentata come Clepsi il 27/12 sera (convegno sulle arenarie bolognesi), con like |
 | idaa architetti | Torino | linkedin.com/company/idaa-architetti | 6 | attiva |
 | studio wok | Milano | linkedin.com/company/studiowok | 8 | poco attiva |
 | De Amicis Architetti | Milano | linkedin.com/company/deamicisarchitetti | 16 | poco attiva |
