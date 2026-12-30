@@ -106,7 +106,7 @@ Primo lotto letto il 22/11 (43 profili: Roma, Napoli, inizio di Torino). Followe
 | Napoli | @kellerarchitettura | 6,1K | A | Antonio G. Martiniello · seguito il 24/11 |
 | Napoli | @studioarchitectonica | 233 | A | Studio Architectonica, profilo piccolo |
 | Napoli | @studio_maan_srl | 341 | A | Studio MAAN, architettura e paesaggio |
-| Napoli | @in_novastudio | 7,3K | A | IN-NOVA Studio · seguito il 24/11 |
+| Napoli | @in_novastudio | 7,3K | A | IN-NOVA Studio · seguito il 24/11; 29/12 like al nostro commento; 30/12 messaggio di partecipazione (dialogo); candidato alla prova dell'app a gennaio |
 | Napoli | @corvinoemultari | 3,1K | A | Corvino+Multari |
 | Napoli | @vulcanicaarchitettura | 1,4K | A | Vulcanica · seguito il 25/11; commentato il 27/11 mattina (scala di Harbin, DfsjLEZCPp1), ha risposto, nostra risposta il 27/11 sera; prova dell'app non ancora proposta |
 | Napoli | @rebuilt_studio | 1,4K | A | ReBuilt Studio |
