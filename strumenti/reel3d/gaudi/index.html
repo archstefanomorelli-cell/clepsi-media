@@ -7,16 +7,16 @@
 .t i{font-style:normal;color:#D4FF3A}.t b{color:#FF4A2E;font-weight:800}.t small{display:block;font:500 42px/1.25 DMS;letter-spacing:0;margin-top:26px;color:#CFCDC6}
 #count{position:absolute;left:0;right:0;top:165px;text-align:center;opacity:0;color:#F6F5F1}#count span{display:block;font:600 48px DMS}#num{font:800 280px/0.95 Bric;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 #lim{position:absolute;opacity:0;font:700 42px/1.1 Bric;color:#D4FF3A;white-space:nowrap}
-#app{position:absolute;left:0;top:470px;width:1080px;height:1450px;opacity:0;overflow:hidden}
-#scroll{position:absolute;left:100px;top:0;width:310px;}
-.in{transform-origin:0 0;transform:scale(2.84);width:310px;color:#121214;position:absolute;left:0}
+#app{position:absolute;left:0;top:440px;width:1080px;height:1450px;opacity:0;overflow:hidden}
+#scroll{position:absolute;left:145px;top:0;width:310px;}
+.in{transform-origin:0 0;transform:scale(2.55);width:310px;color:#121214;position:absolute;left:0}
 .card{background:#fff;border-radius:19px;padding:14px;position:relative}
 .pill{font-weight:700;font-size:11.5px;padding:5px 9px;border-radius:13px}
 .row{display:flex;align-items:center;height:25px}.row b{font-size:14px;font-weight:700;flex:1}.row em{font-style:normal;font-weight:600;font-size:12px;width:56px;text-align:right}
 .cells{display:flex;gap:3.2px;margin:7px 0 14.4px}.cell{width:12.8px;height:12.8px;border-radius:3px}
 .br{font-family:Bric;font-weight:800}.st{display:grid;grid-template-columns:95px 95px 1fr;margin-top:14px}.st b{display:block;font:800 23px/1.1 Bric;color:#D4FF3A}.st span{font-size:10.7px;line-height:1.3;color:#9A99A0;display:block;margin-top:5px}
 #t4{color:#121214;font-size:88px;left:30px;right:30px}#t4 i{color:#121214;background:#D4FF3A;border-radius:24px;padding:0 26px 6px;display:inline-block;margin-top:10px}
-#t1{font-size:104px}#t2{font-size:112px}#t3{font-size:170px}.n{position:absolute;left:50px;right:50px;top:440px;text-align:center;font:600 56px/1.2 DMS;color:#F6F5F1;opacity:0}#t5{top:610px;font-size:150px;line-height:1.04}#marchio{position:absolute;left:0;right:0;top:1080px;text-align:center;opacity:0}#marchio div{display:flex;gap:24px;align-items:center;justify-content:center}#marchio b{font:800 92px/1 Bric;letter-spacing:-.02em;color:#F6F5F1}#marchio span{display:block;font:500 40px DMS;color:#9A99A0;margin-top:26px}#logo{display:flex;gap:20px;align-items:center;justify-content:center;font-size:62px;letter-spacing:-.01em;margin-top:34px}
+#t1{font-size:104px}#t1b{font-size:124px}#t2{font-size:118px}#t3{font-size:170px}.n{position:absolute;left:50px;right:50px;top:440px;text-align:center;font:600 56px/1.2 DMS;color:#F6F5F1;opacity:0}#t5{top:610px;font-size:150px;line-height:1.04}#marchio{position:absolute;left:0;right:0;top:1080px;text-align:center;opacity:0}#marchio div{display:flex;gap:24px;align-items:center;justify-content:center}#marchio b{font:800 92px/1 Bric;letter-spacing:-.02em;color:#F6F5F1}#marchio span{display:block;font:500 40px DMS;color:#9A99A0;margin-top:26px}#logo{display:flex;gap:20px;align-items:center;justify-content:center;font-size:62px;letter-spacing:-.01em;margin-top:34px}
 #lim span{font:500 36px DMS;color:#F6F5F1}#scrim{position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(#0c0c0ef2 0,#0c0c0ee0 55%,#0c0c0e00 100%)}
 #veil{position:absolute;inset:0;background:#0B0B0D;opacity:0}
 </style></head><body>
@@ -39,12 +39,10 @@
   <div style="display:flex;justify-content:space-between;font-size:11.6px;color:#5E5D66;margin-top:14px"><span>Usate 25</span><span id="comp" style="padding:3px 7px;border-radius:8px;margin:-3px 0;color:#121214;font-weight:700">Compenso 30</span><span>Previste 33,5</span></div></div>
  </div></div></div>
 <canvas id="gl" width="1080" height="1920"></canvas>
-<div id="scrim"></div><div id="lim">L’unica torre<br>che vide finita</div>
-<div id="count"><div id="num">1883</div></div>
-<div class="n" id="n1">Meno di un quarto.</div><div class="n" id="n2">E il cantiere è ancora aperto.</div>
-<div class="t" id="t1">Gaudí lavorò<br>alla Sagrada Família<br><i>per 43 anni.</i><small>Quanta ne vide finita?</small></div>
+<div id="scrim"></div><div class="t" id="t1">Gaudí lavorò<br>alla Sagrada Família<br><i>per 43 anni.</i></div>
+<div class="t" id="t1b">Ne vide finita<br><i>una sola torre.</i></div>
 <div class="t" id="t2">«Il mio cliente<br>non ha fretta.»<small>Così, si racconta, rispondeva Gaudí.</small></div>
-<div class="t" id="t3"><i>Il tuo sì.</i><small>E ogni blocco è una giornata.</small></div>
+<div class="t" id="t3"><i>Il tuo sì.</i></div>
 <div class="t" id="t4">Lui aveva tutto il tempo.<br><i>Tu hai 30 giornate.</i></div>
 <div id="veil"></div>
 <div class="t" id="t5">Ogni sera<br><i>due tap.</i></div>
@@ -53,5 +51,5 @@
 document.querySelectorAll('u').forEach(u=>u.style.cssText+='display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1.5px');
 const F=[['Rilievo','Fatta','#DDF5A9','#2B4300','10,5 di 3','#A31B0B','bbbrrrrrrrr'],['Concept','Fatta','#DDF5A9','#2B4300','0 di 5,5','#4A4A52','gggggg'],['Progetto','In chiusura','#CDEBFF','#0D3A5C','0 di 7,5','#4A4A52','gggggggg'],['Forniture e cantiere','Iniziata','#DED6FF','#2C1D6E','14,5 di 5,5','#A31B0B','bbbbbbrrrrrrrrr']];
 document.getElementById('rows').innerHTML=F.map(f=>`<div class="row"><b>${f[0]}</b><span class="pill" style="background:${f[2]};color:${f[3]}">${f[1]}</span><em style="color:${f[5]};${f[4].length>9?'width:62px':''}">${f[4]}</em></div><div class="cells">${[...f[6]].map(k=>`<span class="cell" data-k="${k}"></span>`).join('')}</div>`).join('');
-window.SCROLL=(275+18+76+18)*2.84; document.getElementById('sopra').style.top=-window.SCROLL+'px';
+window.SCROLL=(275+18+76+18)*2.55; document.getElementById('scroll').style.transform=`translateY(${(76+18)*2.55}px)`; document.getElementById('sopra').style.top=-window.SCROLL+'px';
 </script><script src="bundle.js"></script></body></html>

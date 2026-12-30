@@ -1,7 +1,7 @@
 import numpy as np, subprocess, json
 from playwright.sync_api import sync_playwright
 from shot import open_page
-SR=48000; D=13.7; mix=np.zeros((int(SR*(D+.01)),),np.float32)
+SR=48000; D=15.1; mix=np.zeros((int(SR*(D+.01)),),np.float32)
 def load(f,sp=1.0): 
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af',f'asetrate={int((44100 if "clepsi" in f else 48000)*sp)},aresample={SR}','-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32).copy(); return x
 def put(x,t,g): 
@@ -15,9 +15,9 @@ m=load('snd/clepsi_tocco_mattina.wav'); m/=np.abs(m).max(); put(m,0,.5)
 rng=np.random.default_rng(3)
 for k,(s,late) in enumerate(steps):
     put(tic,s+.04,.24 if late else .32); put(thud((88+k*2.2) if not late else 70+k*.9),s+.04,.26 if late else .34)
-t15=load('snd/tic.wav',1.5)
-for i in range(16): put(t15,T['rew0']+.08+(T['rew1']-T['rew0']-.12)*(i+.5)/16,.5)
-b=load('snd/clepsi_tocco_pomeriggio.wav'); b/=np.abs(b).max(); put(b,T['g1']+.02,.4)
+t15=load('snd/tic.wav',1.25)
+for i in range(9): put(t15,T['x0']+.12+(T['x1']-T['x0']-.3)*i/8,.38)
+b=load('snd/clepsi_tocco_pomeriggio.wav'); b/=np.abs(b).max(); put(b,T['x1']-.05,.4)
 put(thud(58,.3),T['morph']+.02,.7)
 for i in range(18): put(tic,T['logo']-.42+.022*i,.12)
 t2=load('snd/tic.wav',1.25); t2/=np.abs(t2).max()

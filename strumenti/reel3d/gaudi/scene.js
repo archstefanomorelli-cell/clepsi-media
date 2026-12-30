@@ -3,7 +3,7 @@ import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeom
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 const W=1080,H=1920;
 const CREAM=new THREE.Color('#EFEDE6'), RED=new THREE.Color('#DC2F18'), BLACK=new THREE.Color('#121214'), GREY=new THREE.Color('#E0DED6'), LIME=new THREE.Color('#D4FF3A');
-const T={ hookEnd:2.05, rew0:1.75, rew1:2.2, g0:2.25, g1:3.45, r0:4.4, r1:5.3, q0:6.05, morph:7.6, logo:8.6, land0:9.05, land1:10.1, scr0:10.75, scr1:11.2, close:12.4, end:13.7 };
+const T={ hookEnd:2.85, x0:2.95, x1:4.15, q0:5.65, morph:7.85, logo:9.1, land0:9.8, land1:10.95, close:13.5, end:15.1 };
 window.T=T;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,k)=>a+(b-a)*k, seg=(t,a,b)=>cl((t-a)/(b-a));
 const ss=k=>k*k*(3-2*k), io=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2, out=k=>1-Math.pow(1-k,3), back=k=>{const c=1.4;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2);};
@@ -45,24 +45,20 @@ mkPortal(0,6.2,13.4,1.15,2.6,5.6,11); mkPortal(-4.55,4.3,9.4,1.0,1.7,4.1,57); mk
 portal.add(sh(mergeGeometries([box(12.6,6.6,1.9,0,3.3,-.2),box(13.4,.3,4.6,0,.15,1.2),box(14.2,.18,5.6,0,.06,1.4)]),matC));
 
 // cento cubi rossi: uno per anno, 1927-2026
-const NW=100, NT=40, CUBE=1.28, WC=2.3; const bodyG=new RoundedBoxGeometry(1,1,1,3,.07), blocks=[];
-const wallPos=i=>new THREE.Vector3((i%10-4.5)*WC,(Math.floor(i/10)+.5)*WC,-6.2);
-const pick=[...Array(NW).keys()].sort((a,b)=>((a*37+11)%NW)-((b*37+11)%NW));
-for(let i=0;i<NW;i++){ const m=std('#DC2F18',{transparent:true}); const b=sh(bodyG,m); scene.add(b); blocks.push({b,m,w:pick[i],p:wallPos(pick[i])}); }
+const NW=40, NT=40, CUBE=1.28; const bodyG=new RoundedBoxGeometry(1,1,1,3,.07), blocks=[];
+for(let i=0;i<NW;i++){ const m=std('#EFEDE6',{transparent:true}); const b=sh(bodyG,m); scene.add(b); const k=i%4, up=i%3===0; blocks.push({b,m,p:new THREE.Vector3(up?TW[k].x:(rnd(i)-.5)*12.5, up?(k===0?8+rnd(i+4)*12:6+rnd(i+4)*6):.8+rnd(i+4)*8, up?0:1.6+rnd(i+8)*1.6)}); }
 // logo
 const logo=[]; { const p=(x,y)=>logo.push(new THREE.Vector3((x-3.5)*CUBE,(y+.5)*CUBE+.25,0)); const hw=[2,3,4,4,4,4,3,2], ar=[[0,1],[1,2],[2,3],[3],[3],[2,3],[1,2],[0,1]]; for(let y=0;y<8;y++){ for(let i=0;i<hw[y];i++) p(3-i,y); ar[y].forEach(i=>p(4+i,y)); } }
 const cells=[...document.querySelectorAll('.cell')], kind=cells.map(c=>c.dataset.k), hs=[...Array(40).keys()].sort((a,b)=>((a*17+5)%40)-((b*17+5)%40));
 
-const build=t=>{ // g: fase Gaudi' 0..1, r: dopo il 1926 0..1
-  if(t<T.rew0) return {g:1,r:0,all:1}; if(t<T.g0){ const k=1-io(seg(t,T.rew0,T.rew1)); return {g:k,r:0,all:k}; }
-  return {g:seg(t,T.g0,T.g1),r:seg(t,T.r0,T.r1),all:0}; };
-window.steps=[]; { const n=22; for(let i=0;i<n;i++) steps.push([T.g0+i*(T.g1-T.g0)/n,0]); const m=30; for(let i=0;i<m;i++) steps.push([T.r0+(T.r1-T.r0)*Math.pow(i/m,.85),1]); }
+const build=t=>({g:1,r:1-io(seg(t,T.x0,T.x1)),all:0});
+window.steps=[];
 
 function frame(t){ const mix=(a,b,k)=>({d:Math.exp(lerp(Math.log(a.d),Math.log(b.d),k)),y:lerp(a.y,b.y,k),az:lerp(a.az,b.az,k),el:lerp(a.el,b.el,k),x:lerp(a.x,b.x,k)});
   const full=Ht=>{ const h=Ht/.9; return {d:h/Math.tan(Math.PI/12)+3,y:.5625*h*.98,az:0,el:5,x:0}; };
-  const gk=t<T.rew0?1:t<T.g0?1-.55*io(seg(t,T.rew0,T.g0)):.45+.55*ss(seg(t,T.g0,T.g1-.2)); let c=full(24.8*gk); c.az=lerp(26,-24,ss(seg(t,.4,7.8)));
-  const tip={d:lerp(13.2,16,seg(t,0,.6)),y:21.55,az:lerp(-20,-6,seg(t,0,.9)),el:-6,x:-5.3}; c=mix(tip,c,io(seg(t,.1,1.45)));
-  const L={d:74,y:6.6,az:lerp(40,13,out(seg(t,7.7,9.0)))+lerp(5,-5,seg(t,8.3,10.1)),el:6,x:0}; return mix(c,L,io(seg(t,T.morph-.1,T.logo-.05))); }
+  let c=full(24.8); c.az=lerp(24,-20,ss(seg(t,.4,8.2)));
+  const tip={d:lerp(13.2,16,seg(t,0,.6)),y:21.55,az:lerp(-20,-6,seg(t,0,.9)),el:-6,x:-5.3}; c=mix(tip,c,io(seg(t,.15,2.3)));
+  const L={d:74,y:6.6,az:lerp(40,13,out(seg(t,T.morph+.1,T.morph+1.8)))+lerp(5,-5,seg(t,T.morph+.8,T.land1)),el:6,x:0}; return mix(c,L,io(seg(t,T.morph-.1,T.logo-.05))); }
 const v=new THREE.Vector3(), q=new THREE.Quaternion(), e=new THREE.Euler(), tC=new THREE.Color(), $=id=>document.getElementById(id);
 const show=(el,t,a,b,fi=.22,fo=.18,dy=26)=>{ const i=fi?out(seg(t,a,a+fi)):(t>=a?1:0), o=fo?seg(t,b-fo,b):(t>=b?1:0); el.style.opacity=(t<a&&fi)||t>=b?0:i*(1-o); el.style.transform=`translateY(${(1-i)*dy}px)`; };
 
@@ -71,29 +67,25 @@ window.seek=function(t){
   const B=build(t), landed=t>=T.land1&&t<T.close, closing=t>=T.close-.01; const gone=io(seg(t,T.morph,T.morph+.75));
   temple.visible=gone<.999&&!closing; temple.scale.y=Math.max(1-gone,.001); temple.position.y=-gone*2;
   if(temple.visible){ const pp=B.all?B.all:ss(seg(B.g,0,.5)); portal.scale.y=Math.max(pp,.002); portal.visible=pp>.004;
-    towers.forEach((w,k)=>{ const total=w.n; const nG=B.all?total*B.all:w.g*cl(B.g*1.04); const extra=(total-w.g)*cl(B.r*1.9-k*.12); const n=B.all?nG:nG+extra;
-      w.ds.forEach(d=>{ const p=cl(n-d.i); d.g.visible=p>.01; if(!d.g.visible) return; d.g.scale.set(1+.08*(1-p),p,1+.08*(1-p)); const red=!B.all&&d.i>=w.g; d.a.material=red?matR:matC; if(d.b) d.b.material=red?darkR:dark; });
-      const done=B.all?B.all:cl((n-(total-.2))/.2); const pk=B.all?ss(seg(B.all,.55,1)):back(cl(k===0?seg(B.g,.93,1):seg(B.r,.55+k*.06,.72+k*.06))); w.pin.visible=done>.01&&pk>.01; w.pin.scale.setScalar(Math.max(pk,.001)*(k===1||k===2?1.05:.98)); w.pin.position.y=Math.min(n,total)*DH-.05;
-      const redTip=!B.all&&k>0; w.pm.color.copy(redTip?RED:CREAM); w.sm.color.copy(redTip?RED:LIME); w.sm.emissive.copy(redTip?RED:LIME); }); }
+    towers.forEach((w,k)=>{ const total=w.n; const nG=B.all?total*B.all:w.g*cl(B.g*1.04); const extra=(total-w.g)*cl(B.r); const n=B.all?nG:nG+extra;
+      w.ds.forEach(d=>{ const p=cl(n-d.i); d.g.visible=p>.01; if(!d.g.visible) return; d.g.scale.set(1+.08*(1-p),p,1+.08*(1-p)); const red=false; d.a.material=red?matR:matC; if(d.b) d.b.material=red?darkR:dark; });
+      const done=1; const pk=B.all?ss(seg(B.all,.55,1)):(k===0?1:ss(seg(B.r,.8,1))); w.pin.visible=done>.01&&pk>.01; w.pin.scale.setScalar(Math.max(pk,.001)*(k===1||k===2?1.05:.98)); w.pin.position.y=Math.min(n,total)*DH-.05;
+      const redTip=false; w.pm.color.copy(redTip?RED:CREAM); w.sm.color.copy(redTip?RED:LIME); w.sm.emissive.copy(redTip?RED:LIME); }); }
   const light=ss(seg(t,T.land0+.32,T.land1-.42)); ground.material.opacity=1-ss(seg(t,T.land0,T.land0+.4)); ground.visible=ground.material.opacity>.01&&!closing;
   let bg=tC.set('#101012').lerp(new THREE.Color('#F3F2EE'),light); if(t>=T.close-.22) bg.lerp(new THREE.Color('#0B0B0D'),seg(t,T.close-.22,T.close)); document.body.style.background='#'+bg.getHexString();
   const D=60, hh=D*Math.tan(cam.fov*Math.PI/360), pw=2*hh/H;
-  blocks.forEach((bl,i)=>{ const {b,m}=bl; const born=B.all?0:cl((B.r*1.06*NW-bl.w)/7); if(closing||landed||born<=.01){ b.visible=false; return; } b.visible=true; m.opacity=1; m.emissive.set(0); m.color.copy(RED); b.castShadow=b.receiveShadow=true;
-    if(t<T.morph){ const k=back(born); b.position.copy(bl.p); b.position.y+=(1-born)*2.4; b.quaternion.identity(); b.scale.setScalar(WC*.955*Math.max(k,.01)); return; }
-    if(i>=NT){ const a=cl((t-T.morph-rnd(i)*.25)/.6); b.position.copy(bl.p); b.position.y=Math.max(bl.p.y-26*a*a,0); b.scale.setScalar(WC*.955*(1-ss(a))+.001); b.rotation.set(a*2*(rnd(i)-.5),0,a*3*(rnd(i+1)-.5)); b.visible=a<.99; return; }
+  blocks.forEach((bl,i)=>{ const {b,m}=bl; if(closing||landed||t<T.morph){ b.visible=false; return; } b.visible=true; m.opacity=1; m.emissive.set(0); m.color.copy(CREAM); b.castShadow=b.receiveShadow=true;
     const lp=logo[hs[i]]; const a=cl((t-T.morph-rnd(i)*.32)/(T.logo-T.morph-.35)), ka=io(a), arc=Math.sin(a*Math.PI), an=i*2.4;
     b.position.set(lerp(bl.p.x,lp.x,ka)+Math.cos(an)*arc*4,lerp(bl.p.y,lp.y,ka)+arc*2,lerp(bl.p.z,lp.z,ka)+Math.sin(an)*arc*4); e.set(arc*(rnd(i)*4-2),arc*(rnd(i+5)*4-2),arc*(rnd(i+7)*3-1.5)); b.quaternion.setFromEuler(e);
-    const cz=CUBE*.965; let S=[0,0,0].fill(lerp(WC*.955,cz,out(cl(a*1.6)))); let col=tC.copy(RED).lerp(LIME,ss(cl(ka*1.2))), fl=0; const cell=i, kd=kind[cell], fin=kd==='r'?RED:kd==='b'?BLACK:GREY;
+    const cz=CUBE*.965; let S=[0,0,0].fill(lerp(1.6,cz,out(cl(a*1.6)))*out(cl((t-T.morph)/.16+.25))); let col=tC.copy(CREAM).lerp(LIME,ss(cl(ka*1.2))), fl=0; const cell=i, kd=kind[cell], fin=kd==='r'?RED:kd==='b'?BLACK:GREY;
     const r=cells[cell].getBoundingClientRect(), dl=(cell/40)*.38, k0=cl((t-T.land0-dl)/(T.land1-T.land0-.42));
     if(k0>0){ const kb=io(k0); const tg=new THREE.Vector3((r.left+r.width/2-W/2)*pw,-(r.top+r.height/2-H/2)*pw,-D).applyMatrix4(cam.matrixWorld); const ar2=Math.sin(k0*Math.PI); b.position.lerp(tg,kb); b.position.addScaledVector(v.set(0,0,1).applyQuaternion(cam.quaternion),ar2*5*(.4+rnd(i+2))); b.quaternion.slerp(q.copy(cam.quaternion),kb); b.quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(rnd(i)-.5,rnd(i+1)-.5,0).normalize(),(1-kb)*k0*5)); const sz=r.width*pw; S=[lerp(cz,sz,kb),lerp(cz,sz,kb),lerp(cz,sz*.06,kb**3)]; col.lerp(fin,ss(seg(k0,.45,.9))); fl=ss(seg(k0,.6,1)); }
     b.scale.set(...S); b.castShadow=k0<.3; b.receiveShadow=k0<.6; m.color.copy(col).multiplyScalar(1-fl); m.emissive.copy(col).multiplyScalar(Math.max(fl,.3*ss(ka)*(1-fl))); });
   renderer.render(scene,cam); $('gl').style.opacity=landed||closing?0:1;
   const ap=closing?0:ss(seg(t,T.land0+.55,T.land1-.1)); $('app').style.opacity=ap*(1-seg(t,T.close-.22,T.close)); cells.forEach(c=>c.style.background=landed?({r:'#DC2F18',b:'#121214',g:'#E0DED6'})[c.dataset.k]:'transparent');
-  $('scroll').style.transform=`translateY(${io(seg(t,T.scr0,T.scr1))*window.SCROLL}px)`; $('comp').style.background=t>T.scr1-.1?`rgba(212,255,58,${out(seg(t,T.scr1-.1,T.scr1+.2))})`:'transparent';
+  $('comp').style.background=`rgba(212,255,58,${out(seg(t,T.land1+.35,T.land1+.65))})`;
   // testi
-  show($('t1'),t,0,T.hookEnd,0,.2); $('scrim').style.opacity=1-seg(t,.8,1.4);
-  const inG=t>=T.g0&&t<T.q0-.05, yr=t<T.r0?Math.round(1883+43*cl(B.g*1.02)):Math.round(1926+100*B.r); $('num').textContent=yr; $('num').style.color=yr>1926?'#FF4A2E':'#D4FF3A'; $('count').style.opacity=inG?out(seg(t,T.g0,T.g0+.15))*(1-seg(t,T.q0-.25,T.q0-.05)):0;
-  show($('n1'),t,T.g1+.05,T.r0+.05); show($('n2'),t,T.r1+.02,T.q0-.05);
-  const P=v.set(TW[0].x+1.3,19*DH+3.4,0).project(cam); const la=out(seg(t,T.g1+.15,T.g1+.4))*(1-seg(t,T.r0+.1,T.r0+.3)); $('lim').style.opacity=la; $('lim').style.left=((P.x+1)/2*W+14)+'px'; $('lim').style.top=((1-P.y)/2*H-40)+'px';
+  show($('t1'),t,0,T.hookEnd,0,.2); $('scrim').style.opacity=1-seg(t,1.3,2.2);
+  show($('t1b'),t,T.x0+.1,T.q0-.03);
   show($('t2'),t,T.q0,T.morph-.02); show($('t3'),t,T.morph+.1,T.land0+.35); show($('t4'),t,T.land1-.25,T.close-.02); show($('t5'),t,T.close+.02,T.end+9,.28,0); show($('marchio'),t,T.close+.2,T.end+9,.3,0); $('veil').style.opacity=closing&&t>=T.close?1:0;
   return true; };
