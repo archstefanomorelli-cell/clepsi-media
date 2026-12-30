@@ -3,7 +3,7 @@ import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeom
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 const W=1080,H=1920;
 const CREAM=new THREE.Color('#EFEDE6'), RED=new THREE.Color('#DC2F18'), BLACK=new THREE.Color('#121214'), GREY=new THREE.Color('#E0DED6'), LIME=new THREE.Color('#D4FF3A');
-const T={ hookEnd:2.85, rew0:2.55, rew1:3.3, g0:3.4, g1:5.6, r0:7.0, r1:9.1, q0:10.3, morph:12.4, logo:13.65, land0:14.35, land1:15.5, scr0:16.25, scr1:16.8, close:18.3, end:19.9 };
+const T={ hookEnd:2.05, rew0:1.75, rew1:2.2, g0:2.25, g1:3.45, r0:4.4, r1:5.3, q0:6.05, morph:7.6, logo:8.6, land0:9.05, land1:10.1, scr0:10.75, scr1:11.2, close:12.4, end:13.7 };
 window.T=T;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,k)=>a+(b-a)*k, seg=(t,a,b)=>cl((t-a)/(b-a));
 const ss=k=>k*k*(3-2*k), io=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2, out=k=>1-Math.pow(1-k,3), back=k=>{const c=1.4;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2);};
@@ -60,9 +60,9 @@ window.steps=[]; { const n=22; for(let i=0;i<n;i++) steps.push([T.g0+i*(T.g1-T.g
 
 function frame(t){ const mix=(a,b,k)=>({d:Math.exp(lerp(Math.log(a.d),Math.log(b.d),k)),y:lerp(a.y,b.y,k),az:lerp(a.az,b.az,k),el:lerp(a.el,b.el,k),x:lerp(a.x,b.x,k)});
   const full=Ht=>{ const h=Ht/.9; return {d:h/Math.tan(Math.PI/12)+3,y:.5625*h*.98,az:0,el:5,x:0}; };
-  const gk=t<T.rew0?1:t<T.g0?1-.55*io(seg(t,T.rew0,T.g0)):.45+.55*ss(seg(t,T.g0,T.g1-.2)); let c=full(24.8*gk); c.az=lerp(26,-24,ss(seg(t,.6,12.2)));
-  const tip={d:lerp(13.2,16,seg(t,0,.6)),y:21.55,az:lerp(-20,-6,seg(t,0,.9)),el:-6,x:-5.3}; c=mix(tip,c,io(seg(t,.15,2.0)));
-  const L={d:74,y:6.6,az:lerp(40,13,out(seg(t,12.5,14.2)))+lerp(5,-5,seg(t,13.2,15.5)),el:6,x:0}; return mix(c,L,io(seg(t,T.morph-.1,T.logo-.05))); }
+  const gk=t<T.rew0?1:t<T.g0?1-.55*io(seg(t,T.rew0,T.g0)):.45+.55*ss(seg(t,T.g0,T.g1-.2)); let c=full(24.8*gk); c.az=lerp(26,-24,ss(seg(t,.4,7.8)));
+  const tip={d:lerp(13.2,16,seg(t,0,.6)),y:21.55,az:lerp(-20,-6,seg(t,0,.9)),el:-6,x:-5.3}; c=mix(tip,c,io(seg(t,.1,1.45)));
+  const L={d:74,y:6.6,az:lerp(40,13,out(seg(t,7.7,9.0)))+lerp(5,-5,seg(t,8.3,10.1)),el:6,x:0}; return mix(c,L,io(seg(t,T.morph-.1,T.logo-.05))); }
 const v=new THREE.Vector3(), q=new THREE.Quaternion(), e=new THREE.Euler(), tC=new THREE.Color(), $=id=>document.getElementById(id);
 const show=(el,t,a,b,fi=.22,fo=.18,dy=26)=>{ const i=fi?out(seg(t,a,a+fi)):(t>=a?1:0), o=fo?seg(t,b-fo,b):(t>=b?1:0); el.style.opacity=(t<a&&fi)||t>=b?0:i*(1-o); el.style.transform=`translateY(${(1-i)*dy}px)`; };
 
@@ -91,7 +91,7 @@ window.seek=function(t){
   const ap=closing?0:ss(seg(t,T.land0+.55,T.land1-.1)); $('app').style.opacity=ap*(1-seg(t,T.close-.22,T.close)); cells.forEach(c=>c.style.background=landed?({r:'#DC2F18',b:'#121214',g:'#E0DED6'})[c.dataset.k]:'transparent');
   $('scroll').style.transform=`translateY(${io(seg(t,T.scr0,T.scr1))*window.SCROLL}px)`; $('comp').style.background=t>T.scr1-.1?`rgba(212,255,58,${out(seg(t,T.scr1-.1,T.scr1+.2))})`:'transparent';
   // testi
-  show($('t1'),t,0,T.hookEnd,0,.2); $('scrim').style.opacity=1-seg(t,1.2,2);
+  show($('t1'),t,0,T.hookEnd,0,.2); $('scrim').style.opacity=1-seg(t,.8,1.4);
   const inG=t>=T.g0&&t<T.q0-.05, yr=t<T.r0?Math.round(1883+43*cl(B.g*1.02)):Math.round(1926+100*B.r); $('num').textContent=yr; $('num').style.color=yr>1926?'#FF4A2E':'#D4FF3A'; $('count').style.opacity=inG?out(seg(t,T.g0,T.g0+.15))*(1-seg(t,T.q0-.25,T.q0-.05)):0;
   show($('n1'),t,T.g1+.05,T.r0+.05); show($('n2'),t,T.r1+.02,T.q0-.05);
   const P=v.set(TW[0].x+1.3,19*DH+3.4,0).project(cam); const la=out(seg(t,T.g1+.15,T.g1+.4))*(1-seg(t,T.r0+.1,T.r0+.3)); $('lim').style.opacity=la; $('lim').style.left=((P.x+1)/2*W+14)+'px'; $('lim').style.top=((1-P.y)/2*H-40)+'px';

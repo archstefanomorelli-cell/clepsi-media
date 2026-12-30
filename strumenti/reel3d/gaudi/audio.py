@@ -1,7 +1,7 @@
 import numpy as np, subprocess, json
 from playwright.sync_api import sync_playwright
 from shot import open_page
-SR=48000; D=19.9; mix=np.zeros((int(SR*(D+.01)),),np.float32)
+SR=48000; D=13.7; mix=np.zeros((int(SR*(D+.01)),),np.float32)
 def load(f,sp=1.0): 
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af',f'asetrate={int((44100 if "clepsi" in f else 48000)*sp)},aresample={SR}','-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32).copy(); return x
 def put(x,t,g): 
