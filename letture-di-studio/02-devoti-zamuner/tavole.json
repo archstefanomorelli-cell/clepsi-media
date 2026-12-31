@@ -1,0 +1,82 @@
+{
+  "numero": 2,
+  "data": "13/1/2027",
+  "tavole": [
+    {
+      "tipo": "copertina",
+      "nome": "copertina",
+      "etichetta": "Una lettura per lo studio",
+      "titolo": "Il margine si <span class=\"o\">progetta</span>.",
+      "sottotitolo": "Come un edificio.",
+      "piede": "Da «Progetta lo studio non solo gli edifici» di Zamuner e Devoti (ZeL Edizioni).",
+      "px": 190
+    },
+    {
+      "tipo": "testo",
+      "nome": "belluno",
+      "etichetta": "Belluno, maggio 2026",
+      "grande": "«Rincorsa di attività, impegni e scadenze»",
+      "px": 118,
+      "paragrafi": [
+        "È uno degli errori tipici di chi guida uno studio, nel programma di un pomeriggio di formazione all’Ordine degli Architetti.",
+        "I relatori sono Daniele Devoti e Davide Zamuner di ArchiStrategy. Hanno scritto anche un libro su come si progetta uno studio."
+      ],
+      "piede": "Dal programma del seminario «Progetta il tuo studio e non solo edifici», Ordine degli Architetti di Belluno."
+    },
+    {
+      "tipo": "elenco",
+      "nome": "sei-pilastri",
+      "etichetta": "Il libro",
+      "titolo": "Sei pilastri per uno studio che regge.",
+      "px": 76,
+      "voci": ["Identità", "Organizzazione", "Valore", "Commerciale", "Comunicazione", "Leadership"],
+      "evidenza": [2, 4],
+      "nota": "Per noi il margine si decide in due punti: cosa si è promesso, e a quanto, e come si lavora a commessa aperta.",
+      "piede": "Zamuner e Devoti, «Progetta lo studio non solo gli edifici», ZeL Edizioni."
+    },
+    {
+      "tipo": "numeri",
+      "nome": "allora",
+      "etichetta": "Allora · 2012",
+      "righe": [
+        { "valore": "33.412 €", "testo": "il fatturato medio di un iscritto a Inarcassa.", "px": 118 },
+        { "valore": "26.400 €", "testo": "il suo reddito medio.", "px": 118 },
+        { "valore": "79 su 100", "testo": "gli euro che restano, su 100 fatturati.", "px": 118 }
+      ],
+      "piede": "Fonte: Inarcassa, Bilancio consuntivo 2014. Il rapporto è un nostro calcolo."
+    },
+    {
+      "tipo": "numeri",
+      "nome": "oggi",
+      "etichetta": "Oggi · 2024",
+      "righe": [
+        { "valore": "63.570 €", "testo": "il fatturato medio di un iscritto a Inarcassa.", "px": 118 },
+        { "valore": "50.524 €", "testo": "il suo reddito medio.", "px": 118 },
+        { "valore": "79 su 100", "colore": "#4A5A00", "testo": "gli euro che restano, su 100 fatturati. Come nel 2012.", "px": 118 }
+      ],
+      "nota": "E da lì vanno ancora pagate le giornate del titolare.",
+      "piede": "Fonte: Inarcassa, Bilancio consuntivo 2025. Il rapporto è un nostro calcolo. Importi di ciascun anno, senza togliere l’inflazione."
+    },
+    {
+      "tipo": "testo",
+      "nome": "domanda-semplice",
+      "etichetta": "La domanda più semplice",
+      "grande": "Quante <span class=\"o\">giornate</span> può pagare questo compenso?",
+      "px": 112,
+      "paragrafi": [
+        "Il compenso, tolte le spese, diviso per quanto costa una giornata dello studio. Mettiamo che venga trenta.",
+        "Se al definitivo ne sono già andate ventiquattro, si può ancora fare qualcosa. A consegna fatta, no."
+      ],
+      "piede": "Una divisione da fare prima del primo disegno."
+    },
+    {
+      "tipo": "domanda",
+      "nome": "domanda",
+      "sopra": "E nel tuo studio?",
+      "domanda": "Dopo la consegna, quante giornate ti chiede ancora una commessa?",
+      "px": 100,
+      "sotto": "Rispondi nei commenti. Ci interessano i numeri veri, anche a occhio.",
+      "piede": "L’articolo completo è su LinkedIn: link in bio."
+    }
+  ]
+}
