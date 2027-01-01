@@ -1,7 +1,7 @@
 ---
 numero: 2
 slug: "il-margine-si-progetta"
-bozza: true
+bozza: false
 data: 2027-01-13
 minuti: 4
 titolo: "Il margine si progetta, come un edificio."
