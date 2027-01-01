@@ -442,7 +442,7 @@ Come si interagisce, sempre come pagina Clepsi (deciso con Stefano il 28/11): il
 | MTS Engineering | Lecco | linkedin.com/company/mts-engineering-srl | attiva |
 | IGS | Trieste | linkedin.com/company/igs-srl | attiva; commentata come Clepsi il 12/12 sera (monitoraggio in cantiere), con like |
 | eos | Milano | linkedin.com/company/eos-progettazione-civile-ambiente-sicurezza | attiva |
-| Perillo Ingegneria | Palo del Colle (BA) | linkedin.com/company/perillo-ingegneria | attiva |
+| Perillo Ingegneria | Palo del Colle (BA) | linkedin.com/company/perillo-ingegneria | attiva; commentata come Clepsi il 1/1/2027 sera (il 2026, polo scolastico di Lodi), con like |
 | Urti Group | Salerno | linkedin.com/company/urtigroup | attiva; commentata come Clepsi il 16/12 (deroga acustica) e il 30/12 sera (data center, servitù) |
 | Abacus | Perugia | linkedin.com/company/abacus-s-r-l | attiva |
 | Astra Engineering | Galatina (LE) | linkedin.com/company/astra-engineering-srl | attiva |
